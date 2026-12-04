@@ -14,7 +14,6 @@ if(!ehimeName)throw new Error('latest Ehime audit missing');
 const ehime=JSON.parse(await readFile(resolve(auditDir,ehimeName),'utf8'));
 if(municipal.reference_at!==national.reference_at)throw new Error('municipal/national reference_at mismatch');
 if(municipal.release_id!==national.release_id)throw new Error('municipal/national release_id mismatch');
-if(Date.parse(ehime.reference_at)>Date.parse(national.reference_at))throw new Error('Ehime audit newer than page reference');
 
 let html=await readFile(source,'utf8');
 if(html!==await readFile(publicPath,'utf8'))throw new Error('source/public parity required');
@@ -31,7 +30,12 @@ removeBlock('/* CURRENT_STATE_REFRESH_20260915_START */','/* CURRENT_STATE_REFRE
 removeBlock('/* EHIME_CURRENT_20260915_START */','/* EHIME_CURRENT_20260915_END */');
 
 const sourceUrl=ehime.source_url;
-const asOf='愛媛県 9月24日12時';
+const dateMatch=ehime.source_as_of.match(/^(\d{4})-(\d{2})-(\d{2})T(\d{2}):(\d{2})/u);
+if(!dateMatch)throw new Error('Ehime source_as_of is invalid');
+const [,year,month,day,hour,minute]=dateMatch;
+const displayDate=`${Number(month)}月${Number(day)}日${Number(hour)}時${minute==='00'?'':minute+'分'}`;
+const asOf=`愛媛県 ${displayDate}`;
+const sourceLabel=`愛媛県 本県の支援状況（${year}年${displayDate}）`;
 const total=ehime.human_support.total;
 const counter=ehime.human_support.counterpart_support;
 const health=ehime.human_support.public_health;
@@ -39,7 +43,7 @@ const dwat=ehime.human_support.dwat;
 const p=ehime.programs||{};
 const truck=ehime.material_support?.prefectural_large_toilet_truck;
 const housing=ehime.material_support?.consultation_housing;
-const updates={
+const updates=Object.fromEntries(Object.entries(ehime.dashboard_record_updates ?? {
   'ehime-management':{status:'現行派遣（9月24日12時資料）',scale:`${counter.persons}人／延${Number(counter.person_days).toLocaleString('ja-JP')}人日`,period:'8月1日～終期未定（9月24日12時確認）',detail:'氷川町への災害応急対策職員等を継続。第1～10陣、後続第13陣まで準備済み。住家被害認定調査の二次調査を9月7日から実施。',asOf},
   'ehime-health':{status:'派遣継続（9月30日まで予定）',scale:`${health.persons}人（延${Number(health.person_days).toLocaleString('ja-JP')}人日）`,period:'8月2日～9月30日予定',detail:'保健師等第1～12班を氷川町健康センター等へ派遣。',asOf},
   'ehime-dwat':{status:'派遣継続（9月30日まで予定）',scale:`${dwat.persons}人（延${Number(dwat.person_days).toLocaleString('ja-JP')}人日）`,period:'8月12日～9月30日予定',detail:'DWAT第1～17班を八代市・宇城市内避難所等へ派遣。',asOf},
@@ -53,15 +57,16 @@ const updates={
   'ehime-redcross-mental':{status:'活動終了（8月27日）',scale:`${p.redcross_mental_care?.persons??4}人（延${Number(p.redcross_mental_care?.person_days??20).toLocaleString('ja-JP')}人日）`,period:'8月23日～8月27日',detail:'こころのケア班は活動終了。',asOf},
   'ehime-jrat':{status:'第1～5班派遣（9月25日まで予定）',scale:`${p.jrat?.persons??15}人（延${Number(p.jrat?.person_days??63).toLocaleString('ja-JP')}人日）`,period:'8月17日～9月25日予定',detail:'JRAT第1～5班を八代市・氷川町を中心とした被災地域へ派遣。',asOf},
   'ehime-social-welfare':{status:'第1～7班派遣（10月15日まで予定）',scale:`${p.social_welfare_council_staff?.persons??15}人（延${Number(p.social_welfare_council_staff?.person_days??75).toLocaleString('ja-JP')}人日）`,period:'8月16日～10月15日予定',detail:'県・市町社会福祉協議会職員を宇城市災害ボランティアセンター等へ派遣。',asOf}
-};
+}).map(([id,record])=>[id,{...record,asOf}]));
 const additions=[
- {id:'ehime-volunteer-dispatch',provider:'ehime',category:'volunteer',hubIds:['uki','yatsushiro'],title:'愛媛県災害ボランティア派遣',providers:['愛媛県'],status:'活動終了（9月22日）',scale:`${p.volunteer_dispatch?.persons??55}人（延${Number(p.volunteer_dispatch?.person_days??110).toLocaleString('ja-JP')}人日）`,period:'8月27日～9月22日',detail:'愛媛県の災害ボランティア第1～3陣は宇城市・八代市での活動を終了。',asOf,sourceLabel:'愛媛県 本県の支援状況（2026年9月24日12時）',sourceUrl},
- {id:'ehime-social-welfare-facility',provider:'ehime',category:'health',hubIds:['kumamoto-hq'],title:'社会福祉施設職員派遣',providers:['愛媛県'],status:'派遣継続予定を含む（9月28日まで）',scale:`${p.social_welfare_facility_staff?.persons??7}人（延${Number(p.social_welfare_facility_staff?.person_days??29).toLocaleString('ja-JP')}人日）`,period:'9月5日～9月28日予定',detail:'社会福祉施設職員第1班以降を被災地へ派遣。',asOf,sourceLabel:'愛媛県 本県の支援状況（2026年9月24日12時）',sourceUrl}
-];
+ {id:'ehime-volunteer-dispatch',provider:'ehime',category:'volunteer',hubIds:['uki','yatsushiro'],title:'愛媛県災害ボランティア派遣',providers:['愛媛県'],status:'活動終了（9月22日）',scale:`${p.volunteer_dispatch?.persons??55}人（延${Number(p.volunteer_dispatch?.person_days??110).toLocaleString('ja-JP')}人日）`,period:'8月27日～9月22日',detail:'愛媛県の災害ボランティア第1～3陣は宇城市・八代市での活動を終了。',asOf,sourceLabel,sourceUrl},
+ {id:'ehime-social-welfare-facility',provider:'ehime',category:'health',hubIds:['kumamoto-hq'],title:'社会福祉施設職員派遣',providers:['愛媛県'],status:'派遣継続予定を含む（9月28日まで）',scale:`${p.social_welfare_facility_staff?.persons??7}人（延${Number(p.social_welfare_facility_staff?.person_days??29).toLocaleString('ja-JP')}人日）`,period:'9月5日～9月28日予定',detail:'社会福祉施設職員第1班以降を被災地へ派遣。',asOf,sourceLabel,sourceUrl}
+].map(record=>({...record,...updates[record.id],sourceLabel,sourceUrl}));
+additions.push(...(ehime.dashboard_record_additions ?? []).map(record=>({...record,asOf,sourceLabel,sourceUrl})));
 const overlay=`/* EHIME_CURRENT_20260915_START */
 const EHIME_CURRENT_AUDIT=${JSON.stringify({referenceAt:ehime.reference_at,sourceAsOf:ehime.source_as_of,total})};
 const EHIME_CURRENT_RECORD_UPDATES=${JSON.stringify(updates)};
-Object.entries(EHIME_CURRENT_RECORD_UPDATES).forEach(([id,v])=>{const r=RECORDS.find(x=>x.id===id);if(r)Object.assign(r,v,{sourceLabel:'愛媛県 本県の支援状況（2026年9月24日12時）',sourceUrl:${JSON.stringify(sourceUrl)}});});
+Object.entries(EHIME_CURRENT_RECORD_UPDATES).forEach(([id,v])=>{const r=RECORDS.find(x=>x.id===id);if(r)Object.assign(r,v,{sourceLabel:${JSON.stringify(sourceLabel)},sourceUrl:${JSON.stringify(sourceUrl)}});});
 const EHIME_CURRENT_RECORD_ADDITIONS=${JSON.stringify(additions)};
 EHIME_CURRENT_RECORD_ADDITIONS.forEach(r=>{if(!RECORDS.some(x=>x.id===r.id))RECORDS.push(r);});
 /* EHIME_CURRENT_20260915_END */`;

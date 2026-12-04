@@ -75,6 +75,9 @@ const ehimeDwat = ehimeAudit.human_support?.dwat;
 const toiletTruck = ehimeAudit.material_support?.prefectural_large_toilet_truck;
 const ehimeAsOf = ehimeAudit.source_as_of || ehimeAudit.checked_at || ehimeAudit.reference_at;
 const ehimeLabel = mdhm(ehimeAsOf);
+const ehimeHealthNote = ehimeHealth?.ended_on && ehimeDwat?.ended_on
+  ? `保健師等${ehimeHealth.persons}人・DWAT${ehimeDwat.persons}人は活動終了（愛媛県${ehimeLabel}資料）`
+  : `保健師等${ehimeHealth?.persons}人・DWAT${ehimeDwat?.persons}人を${ehimeLabel}資料で確認`;
 if (!ehimeTotal || !ehimeCounterpart || !ehimeHealth || !ehimeDwat || !toiletTruck) throw new Error("Ehime executive summary data missing");
 
 const pageCheckedAt = national.reference_at;
@@ -105,7 +108,7 @@ const rows = [
     section: "愛媛県支援", status: "差分あり",
     current: `${ehimeLabel}版：対口支援${ehimeCounterpart.persons}人・延${Number(ehimeCounterpart.person_days).toLocaleString("ja-JP")}人日、人的支援総計${ehimeTotal.persons}人・延${Number(ehimeTotal.person_days).toLocaleString("ja-JP")}人日`,
     previous: "9月7日12時版",
-    difference: `保健師等${ehimeHealth.persons}人・DWAT${ehimeDwat.persons}人を${ehimeLabel}資料で確認。県大型トイレカーは${toiletTruck.location}で9月7日に運用終了。`,
+    difference: `${ehimeHealthNote}。県大型トイレカーは${toiletTruck.location}で9月7日に運用終了。`,
     source: "愛媛県 本県の支援状況", url: ehimeAudit.source_url,
   },
   {
@@ -185,7 +188,7 @@ html = replaceOnce(html, /(<div class="page-recheck-meta"><span>サイト確認�
 const municipalActor = `<button class="overview-actor" data-overview-provider="municipal" type="button"><div class="overview-actor-head"><i class="dot municipal"></i>他自治体等</div><ul><li>${mdhm(municipal.reference_at)}基準で対口支援・他自治体支援を全件再監査</li><li>CURRENT直接確認：${esc(confirmedProviders.length ? confirmedProviders.join("、") : "なし")}</li><li>8月19日行政応援971人などの旧集計は履歴スナップショットとして分離</li></ul><span class="overview-more">支援全体を確認 →</span></button>`;
 html = replaceOnce(html, /<button class="overview-actor" data-overview-provider="municipal" type="button">[\s\S]*?<\/button>/u, municipalActor, "municipal actor");
 
-const ehimeActor = `<button class="overview-actor" data-overview-provider="ehime" type="button"><div class="overview-actor-head"><i class="dot ehime"></i>愛媛県</div><ul><li>対口支援${ehimeCounterpart.persons}人、延${Number(ehimeCounterpart.person_days).toLocaleString("ja-JP")}人日。${ehimeLabel}資料で継続確認</li><li>保健師等${ehimeHealth.persons}人・DWAT${ehimeDwat.persons}人を${ehimeLabel}資料で確認</li><li>県大型トイレカーは${esc(toiletTruck.location)}で9月7日に運用終了。人的支援総計${ehimeTotal.persons}人・延${Number(ehimeTotal.person_days).toLocaleString("ja-JP")}人日</li></ul><span class="overview-more">支援全体を確認 →</span></button>`;
+const ehimeActor = `<button class="overview-actor" data-overview-provider="ehime" type="button"><div class="overview-actor-head"><i class="dot ehime"></i>愛媛県</div><ul><li>対口支援${ehimeCounterpart.persons}人、延${Number(ehimeCounterpart.person_days).toLocaleString("ja-JP")}人日。${ehimeLabel}資料で継続確認</li><li>${esc(ehimeHealthNote)}</li><li>県大型トイレカーは${esc(toiletTruck.location)}で9月7日に運用終了。人的支援総計${ehimeTotal.persons}人・延${Number(ehimeTotal.person_days).toLocaleString("ja-JP")}人日</li></ul><span class="overview-more">支援全体を確認 →</span></button>`;
 html = replaceOnce(html, /<button class="overview-actor" data-overview-provider="ehime" type="button">[\s\S]*?<\/button>/u, ehimeActor, "Ehime actor");
 
 html = replaceJsonConst(html, "PAGE_RECHECK_META", (meta) => {

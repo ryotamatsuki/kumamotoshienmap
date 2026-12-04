@@ -334,14 +334,14 @@
       {
         "municipality": "八代市",
         "source": "yatsushiro",
-        "notice": "12/3 第13弾個人募集。12/11・12/12活動、受付9～10時。12月から団体受付終了。フォームの空き枠は未確認。",
-        "state": "NOTICE_CONFIRMED_CAPACITY_UNKNOWN"
+        "notice": "フォーム表示の残枠：12月11日 60、12月12日 37（11:47確認）",
+        "state": "REGISTRATION_FORM_OPEN"
       },
       {
         "municipality": "氷川町",
         "source": "hikawa",
-        "notice": "12/1に12/5活動募集、受付9～9:30。フォームの空き枠未確認。",
-        "state": "NOTICE_CONFIRMED_CAPACITY_UNKNOWN"
+        "notice": "12月5日分の事前登録フォームは回答の受付終了を表示。",
+        "state": "REGISTRATION_FORM_CLOSED"
       },
       {
         "municipality": "宇城市",
@@ -400,16 +400,12 @@
     ]
   },
   "blocking_unresolved": [
-    "熊本県内45市町村の支援・受援状況個別監査未完了（第74報の市町別被害表確認のみ）",
-    "愛媛20市町の個別検索は実施済み。全支援分野・直接一次情報の精査と最終裁定は未完了",
-    "全国47都道府県の初期個別検索を実施済み。横断資料全件精読・全支援分野・全sender裁定未完了",
-    "Institution CoverageおよびSource Mention Closure全パス未完了",
-    "municipal/national旧名簿の全主体・各指標再裁定未完了",
-    "Pages deployとDesktop/Mobile smoke未実施",
-    "全体ビルドは市町村・国の監査時点が旧時点のため停止。全体 validator、Release Gate 最終合格、final-head CI 未完了。",
-    "八代市・氷川町の募集告知と申込導線は確認済み。空き枠は未確認で、現行受入数へ算入していない。"
+    "熊本県内45市町村の支援・受援状況の分野別裁定が未完了。公式入口・個別検索は45/45を確認。",
+    "愛媛20市町・全国47都道府県の初期探索を実施。発見した全支援主体の一次情報による最終裁定とSource Mention Closureが未完了。",
+    "municipal/national旧名簿の全主体・各指標の再裁定とInstitution Coverage全パスが未完了。",
+    "全体ビルドは監査基準時点の不一致を検出して停止。Release Gate・final-head CIの合格が未完了。"
   ],
-  "release_policy": "canonical audit/ledgerではない。reference_atを更新せず、mainへのmerge・公開は全Gate合格まで禁止。",
+  "release_policy": "作業ブランチに確認済みデータを反映。ページ全体の基準時点、main、本番サイトは、すべての必須監査・Gate完了後に更新する。",
   "additional_audit_path": "operations/drafts/sender-discovery-20261204-partial.json",
   "initial_discovery": {
     "ehime_municipalities_searched": 20,
@@ -425,8 +421,17 @@
     "Map",
     "幹部サマリーの県計・避難所",
     "PAGE_RECHECK_METAの県計・避難所",
-    "source/public HTML"
+    "source/public HTML",
+    "愛媛県人的支援・中長期派遣の別掲",
+    "災害ボランティア11センター",
+    "dist ルートと source/public 一致"
   ],
   "volunteer_audit": "operations/audits/volunteer-source-recheck-20261204-1107.json",
-  "recipient_initial_source_discovery": "operations/drafts/recipient-source-discovery-20261204.json"
+  "recipient_initial_source_discovery": "operations/drafts/recipient-source-discovery-20261204.json",
+  "staged_ehime_audit": "operations/audits/ehime-source-recheck-20261204-1107.json",
+  "recipient_discovery_coverage": {
+    "official_homepages_checked": 45,
+    "report_74_damage_rows_verified": 45,
+    "support_reception_final_adjudication": "PENDING"
+  }
 }

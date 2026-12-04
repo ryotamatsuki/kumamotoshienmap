@@ -10,7 +10,37 @@
       "url": "https://www.city.matsuyama.ehime.jp/bosyu/kumamotojishinn.html",
       "note": "義援金受付を2027-03-31まで延長（10/7公表）",
       "facet_state_candidate": "CURRENT",
-      "evidence_level": "本文確認"
+      "evidence_level": "本文確認",
+      "followup": {
+        "queries": [
+          "site:www.city.matsuyama.ehime.jp \"熊本地震\" 令和8年 (派遣 OR 消防 OR 給水 OR 水道 OR 復旧 OR 支援 OR 社協)",
+          "松山市 愛媛 令和8年熊本地震 (医療 OR 物資 OR ボランティア OR 寄附 OR 派遣 OR 義援金) 2026年"
+        ],
+        "result_candidates": [
+          {
+            "title": "令和8年熊本地震災害義援金の募集期間を延長します　松山市公式ホームページ PCサイト",
+            "url": "https://www.city.matsuyama.ehime.jp/bosyu/kumamotojishinn.html"
+          },
+          {
+            "title": "令和8年熊本地震に伴う松山市の対応　松山市公式ホームページ PCサイト",
+            "url": "https://aec9db7de9c349338e37f904bf62abc5.cdnext.stream.ne.jp/kurashi/bosai/bousai/kouhou/r8kumamoto/taiouzyoukyou.html"
+          },
+          {
+            "title": "令和8年熊本地震の被災地を支援します　松山市公式ホームページ PCサイト",
+            "url": "https://aec9db7de9c349338e37f904bf62abc5.cdnext.stream.ne.jp/kurashi/bosai/bousai/kouhou/r8kumamoto/kumamotohaken.html"
+          },
+          {
+            "title": "令和8年 熊本地震の被災地に災害廃棄物運搬用車両を派遣します　松山市公式ホームページ PCサイト",
+            "url": "https://www.city.matsuyama.ehime.jp/hodo/202608/seisoukumamoto.html"
+          },
+          {
+            "title": "令和8年熊本地震の被災地を支援します　松山市公式ホームページ PCサイト",
+            "url": "https://www.city.matsuyama.ehime.jp/kurashi/bosai/bousai/kouhou/r8kumamoto/kumamotohaken.html"
+          }
+        ],
+        "checked_at": "2026-12-04T11:45:24+09:00",
+        "status": "DISCOVERY_ONLY"
+      }
     },
     {
       "entity": "今治市",
@@ -18,7 +48,33 @@
       "url": "https://www.city.imabari.ehime.jp/fukusis/gienkin/R8-kumamoto.html",
       "note": "市の募金箱設置は2027-03-30まで、日赤受付とは区別",
       "facet_state_candidate": "CURRENT",
-      "evidence_level": "本文確認"
+      "evidence_level": "本文確認",
+      "followup": {
+        "queries": [
+          "site:www.city.imabari.ehime.jp \"熊本地震\" 令和8年 (派遣 OR 消防 OR 給水 OR 水道 OR 復旧 OR 支援 OR 社協)",
+          "今治市 愛媛 令和8年熊本地震 (医療 OR 物資 OR ボランティア OR 寄附 OR 派遣 OR 義援金) 2026年"
+        ],
+        "result_candidates": [
+          {
+            "title": "令和8年熊本地震に伴う災害ボランティア活動情報・寄付金の情報について | 今治市社会福祉協議会",
+            "url": "https://www.imabari-shakyo.jp/info/003/"
+          },
+          {
+            "title": "「令和8年熊本地震」に対する義援金の寄付について | SWECO 四国溶材株式会社 | 愛媛県今治市",
+            "url": "https://www.sweco.co.jp/news/2026/09/2935/"
+          },
+          {
+            "title": "「令和8年熊本地震災害義援金」の受付について | 福祉政策課 | 今治市",
+            "url": "https://www.city.imabari.ehime.jp/fukusis/gienkin/R8-kumamoto.html"
+          },
+          {
+            "title": "更新情報 | 防災危機管理課 | 今治市",
+            "url": "https://www.city.imabari.ehime.jp/bousai/new.html"
+          }
+        ],
+        "checked_at": "2026-12-04T11:45:24+09:00",
+        "status": "DISCOVERY_ONLY"
+      }
     },
     {
       "entity": "宇和島市",
@@ -26,7 +82,25 @@
       "url": "https://www.city.uwajima.ehime.jp/life/12/96/426/",
       "note": "10/15更新の義援金ページを発見。受付期間・派遣の現況は未確認",
       "facet_state_candidate": "UNKNOWN",
-      "evidence_level": "候補のみ"
+      "evidence_level": "候補のみ",
+      "followup": {
+        "queries": [
+          "site:www.city.uwajima.ehime.jp \"熊本地震\" 令和8年 (派遣 OR 消防 OR 給水 OR 水道 OR 復旧 OR 支援 OR 社協)",
+          "宇和島市 愛媛 令和8年熊本地震 (医療 OR 物資 OR ボランティア OR 寄附 OR 派遣 OR 義援金) 2026年"
+        ],
+        "result_candidates": [
+          {
+            "title": "義援金の受付 - 宇和島市ホームページ　｜　四国・愛媛　伊達十万石の城下町",
+            "url": "https://www.city.uwajima.ehime.jp/life/12/96/426/"
+          },
+          {
+            "title": "令和８年熊本地震 災害ボランティアをお考えの方へ - お知らせ - News & Topics - 社会福祉法人 宇和島市社会福祉協議会",
+            "url": "https://www.uwajima-shakyo.or.jp/news/info/000311.html"
+          }
+        ],
+        "checked_at": "2026-12-04T11:45:24+09:00",
+        "status": "DISCOVERY_ONLY"
+      }
     },
     {
       "entity": "八幡浜市",
@@ -34,7 +108,29 @@
       "url": "https://www.city.yawatahama.ehime.jp/gikai/2026112700025/",
       "note": "9月定例会の会議録。DMAT実働・氷川町への派遣実績候補。現在の活動を意味しない",
       "facet_state_candidate": "UNKNOWN",
-      "evidence_level": "候補のみ"
+      "evidence_level": "候補のみ",
+      "followup": {
+        "queries": [
+          "site:www.city.yawatahama.ehime.jp \"熊本地震\" 令和8年 (派遣 OR 消防 OR 給水 OR 水道 OR 復旧 OR 支援 OR 社協)",
+          "八幡浜市 愛媛 令和8年熊本地震 (医療 OR 物資 OR ボランティア OR 寄附 OR 派遣 OR 義援金) 2026年"
+        ],
+        "result_candidates": [
+          {
+            "title": "防災に関するお知らせ | 八幡浜市",
+            "url": "https://www.city.yawatahama.ehime.jp/category/bunya/anshin/oshirase/"
+          },
+          {
+            "title": "ニュース | 八幡浜市社会福祉協議会",
+            "url": "https://yawatahamashi-syakyo.jp/wp/news/"
+          },
+          {
+            "title": "令和８年熊本地震で被災した熊本県益城町の復興支援をする 〖代理:愛媛県八幡浜市〗 ｜ふるさとチョイス災害支援",
+            "url": "https://www.furusato-tax.jp/saigai/detail/3144"
+          }
+        ],
+        "checked_at": "2026-12-04T11:45:24+09:00",
+        "status": "DISCOVERY_ONLY"
+      }
     },
     {
       "entity": "新居浜市",
@@ -42,7 +138,25 @@
       "url": "https://www.city.niihama.lg.jp/soshiki/kikikanri/notogiennkinn.html",
       "note": "本庁募金箱設置を12/25まで実施と記載",
       "facet_state_candidate": "CURRENT",
-      "evidence_level": "本文確認"
+      "evidence_level": "本文確認",
+      "followup": {
+        "queries": [
+          "site:www.city.niihama.lg.jp \"熊本地震\" 令和8年 (派遣 OR 消防 OR 給水 OR 水道 OR 復旧 OR 支援 OR 社協)",
+          "新居浜市 愛媛 令和8年熊本地震 (医療 OR 物資 OR ボランティア OR 寄附 OR 派遣 OR 義援金) 2026年"
+        ],
+        "result_candidates": [
+          {
+            "title": "令和８年熊本地震義援金の受付について - 愛媛県新居浜市ホームページ｜四国屈指の臨海工業都市",
+            "url": "https://www.city.niihama.lg.jp/soshiki/kikikanri/notogiennkinn.html"
+          },
+          {
+            "title": "新居浜市ボランティア・市民活動センター",
+            "url": "https://niihama-vc.com/archives/10402"
+          }
+        ],
+        "checked_at": "2026-12-04T11:45:24+09:00",
+        "status": "DISCOVERY_ONLY"
+      }
     },
     {
       "entity": "西条市",
@@ -50,7 +164,37 @@
       "url": "https://www.city.saijo.ehime.jp/soshiki/kikikanri/kumamotohaken7.html",
       "note": "11/30付、住家被害認定調査のための対口支援派遣発表。実働は未確認",
       "facet_state_candidate": "PLANNED",
-      "evidence_level": "本文確認"
+      "evidence_level": "本文確認",
+      "followup": {
+        "queries": [
+          "site:www.city.saijo.ehime.jp \"熊本地震\" 令和8年 (派遣 OR 消防 OR 給水 OR 水道 OR 復旧 OR 支援 OR 社協)",
+          "西条市 愛媛 令和8年熊本地震 (医療 OR 物資 OR ボランティア OR 寄附 OR 派遣 OR 義援金) 2026年"
+        ],
+        "result_candidates": [
+          {
+            "title": "プレスリリース：令和8年熊本地震の被災地へ当市職員を派遣します - 愛媛県西条市ホームページ",
+            "url": "https://www.city.saijo.ehime.jp/soshiki/kikikanri/kumamotohaken3.html"
+          },
+          {
+            "title": "## 令和８年熊本地震の被災地へ当市職員を",
+            "url": "https://www.city.saijo.ehime.jp/uploaded/attachment/88466.pdf#page=1"
+          },
+          {
+            "title": "プレスリリース：令和8年熊本地震の被災地へ当市職員を派遣します - 愛媛県西条市ホームページ",
+            "url": "https://www.city.saijo.ehime.jp/soshiki/kikikanri/kumamotohaken7.html"
+          },
+          {
+            "title": "令和8年熊本地震における悪質商法・詐欺に関する注意喚起 - 愛媛県西条市ホームページ",
+            "url": "https://www.city.saijo.ehime.jp/soshiki/chiikishinko/sagi.html"
+          },
+          {
+            "title": "プレスリリース：令和8年熊本地震の被災地へ当市職員を派遣します - 愛媛県西条市ホームページ",
+            "url": "https://www.city.saijo.ehime.jp/soshiki/kikikanri/kumamotohaken2.html"
+          }
+        ],
+        "checked_at": "2026-12-04T11:45:24+09:00",
+        "status": "DISCOVERY_ONLY"
+      }
     },
     {
       "entity": "大洲市",
@@ -58,7 +202,25 @@
       "url": "https://www.city.ozu.ehime.jp/soshiki/kikakujoho/74527.html",
       "note": "9/30更新の支援ページ候補。時点別の受付・派遣状況は未確認",
       "facet_state_candidate": "UNKNOWN",
-      "evidence_level": "候補のみ"
+      "evidence_level": "候補のみ",
+      "followup": {
+        "queries": [
+          "site:www.city.ozu.ehime.jp \"熊本地震\" 令和8年 (派遣 OR 消防 OR 給水 OR 水道 OR 復旧 OR 支援 OR 社協)",
+          "大洲市 愛媛 令和8年熊本地震 (医療 OR 物資 OR ボランティア OR 寄附 OR 派遣 OR 義援金) 2026年"
+        ],
+        "result_candidates": [
+          {
+            "title": "令和８年熊本地震災害義援金の受付を開始しました - 大洲市ホームページ",
+            "url": "https://www.city.ozu.ehime.jp/soshiki/syakaifukushi/74478.html"
+          },
+          {
+            "title": "令和8年熊本地震被災地への大洲市の支援について - 大洲市ホームページ",
+            "url": "https://www.city.ozu.ehime.jp/soshiki/kikakujoho/74527.html"
+          }
+        ],
+        "checked_at": "2026-12-04T11:45:24+09:00",
+        "status": "DISCOVERY_ONLY"
+      }
     },
     {
       "entity": "伊予市",
@@ -66,7 +228,25 @@
       "url": "https://www.city.iyo.lg.jp/soumukikaku/enjo/2026kumamoto.html",
       "note": "職員派遣の実績あり。募金箱は旧日程10/30まで。現在の派遣・延長は未確認",
       "facet_state_candidate": "UNKNOWN",
-      "evidence_level": "本文確認"
+      "evidence_level": "本文確認",
+      "followup": {
+        "queries": [
+          "site:www.city.iyo.lg.jp \"熊本地震\" 令和8年 (派遣 OR 消防 OR 給水 OR 水道 OR 復旧 OR 支援 OR 社協)",
+          "伊予市 愛媛 令和8年熊本地震 (医療 OR 物資 OR ボランティア OR 寄附 OR 派遣 OR 義援金) 2026年"
+        ],
+        "result_candidates": [
+          {
+            "title": "伊予市／令和8年熊本地震災害義援金について",
+            "url": "https://www.city.iyo.lg.jp/gikai/shise/gikai/oshirase/2026_9_gienkin.html"
+          },
+          {
+            "title": "伊予市／令和8年熊本地震被災地支援情報",
+            "url": "https://www.city.iyo.lg.jp/soumukikaku/enjo/2026kumamoto.html"
+          }
+        ],
+        "checked_at": "2026-12-04T11:45:24+09:00",
+        "status": "DISCOVERY_ONLY"
+      }
     },
     {
       "entity": "四国中央市",
@@ -74,7 +254,21 @@
       "url": "https://www.city.shikokuchuo.ehime.jp/life/sub/2/index-2.html",
       "note": "10/5義援金受付延長ページを発見。本文未確認",
       "facet_state_candidate": "UNKNOWN",
-      "evidence_level": "候補のみ"
+      "evidence_level": "候補のみ",
+      "followup": {
+        "queries": [
+          "site:www.city.shikokuchuo.ehime.jp \"熊本地震\" 令和8年 (派遣 OR 消防 OR 給水 OR 水道 OR 復旧 OR 支援 OR 社協)",
+          "四国中央市 愛媛 令和8年熊本地震 (医療 OR 物資 OR ボランティア OR 寄附 OR 派遣 OR 義援金) 2026年"
+        ],
+        "result_candidates": [
+          {
+            "title": "令和８年熊本地震で被災した熊本県益城町の復興支援をする 〖代理:愛媛県四国中央市〗 ｜ふるさとチョイス災害支援",
+            "url": "https://www.furusato-tax.jp/saigai/detail/3132"
+          }
+        ],
+        "checked_at": "2026-12-04T11:45:24+09:00",
+        "status": "DISCOVERY_ONLY"
+      }
     },
     {
       "entity": "西予市",
@@ -82,7 +276,37 @@
       "url": "https://www.city.seiyo.ehime.jp/shisei/kumamotozisinnsien/18755.html",
       "note": "義援金・職員派遣ページ候補。現況未確認",
       "facet_state_candidate": "UNKNOWN",
-      "evidence_level": "候補のみ"
+      "evidence_level": "候補のみ",
+      "followup": {
+        "queries": [
+          "site:www.city.seiyo.ehime.jp \"熊本地震\" 令和8年 (派遣 OR 消防 OR 給水 OR 水道 OR 復旧 OR 支援 OR 社協)",
+          "西予市 愛媛 令和8年熊本地震 (医療 OR 物資 OR ボランティア OR 寄附 OR 派遣 OR 義援金) 2026年"
+        ],
+        "result_candidates": [
+          {
+            "title": "義援金の受付／西予市",
+            "url": "https://www.city.seiyo.ehime.jp/shisei/kumamotozisinnsien/18755.html"
+          },
+          {
+            "title": "令和8年熊本地震被害にあった熊本県熊本市に市職員を派遣／西予市",
+            "url": "https://www.city.seiyo.ehime.jp/shisei/kumamotozisinnsien/18757.html"
+          },
+          {
+            "title": "市政のこと／西予市",
+            "url": "https://www.city.seiyo.ehime.jp/shisei/index.html"
+          },
+          {
+            "title": "熊本地震資機材提供／西予市",
+            "url": "https://www.city.seiyo.ehime.jp/kakuka/soumu/kiki_kanri/saigaiboranntexia/18759.html"
+          },
+          {
+            "title": "被災地ボランティア情報／西予市",
+            "url": "https://www.city.seiyo.ehime.jp/kakuka/soumu/kiki_kanri/saigaiboranntexia/index.html"
+          }
+        ],
+        "checked_at": "2026-12-04T11:45:24+09:00",
+        "status": "DISCOVERY_ONLY"
+      }
     },
     {
       "entity": "東温市",
@@ -90,7 +314,29 @@
       "url": "https://www.city.toon.ehime.jp/soshiki/8/14509.html",
       "note": "市公式の義援金受付ページ。検索結果では2027/3/24まで、本文該当箇所は再確認必要",
       "facet_state_candidate": "UNKNOWN",
-      "evidence_level": "一部本文確認"
+      "evidence_level": "一部本文確認",
+      "followup": {
+        "queries": [
+          "site:www.city.toon.ehime.jp \"熊本地震\" 令和8年 (派遣 OR 消防 OR 給水 OR 水道 OR 復旧 OR 支援 OR 社協)",
+          "東温市 愛媛 令和8年熊本地震 (医療 OR 物資 OR ボランティア OR 寄附 OR 派遣 OR 義援金) 2026年"
+        ],
+        "result_candidates": [
+          {
+            "title": "令和8年熊本地震の被災地支援に係る派遣職員の激励式を行いました - 東温市公式ホームページ",
+            "url": "https://www.city.toon.ehime.jp/soshiki/5/33683.html"
+          },
+          {
+            "title": "令和８年熊本地震で被災した熊本県益城町の復興支援をする 〖代理:愛媛県東温市〗 ｜ふるさとチョイス災害支援",
+            "url": "https://www.furusato-tax.jp/saigai/detail/3052"
+          },
+          {
+            "title": "危機管理課 - 東温市公式ホームページ",
+            "url": "https://www.city.toon.ehime.jp/soshiki/5/"
+          }
+        ],
+        "checked_at": "2026-12-04T11:45:24+09:00",
+        "status": "DISCOVERY_ONLY"
+      }
     },
     {
       "entity": "上島町",
@@ -98,7 +344,21 @@
       "url": null,
       "note": "個別検索では直接一次情報を今回取得できず。愛媛県資料に全20市町の代理寄附実施中と記載あり。",
       "facet_state_candidate": "UNKNOWN",
-      "evidence_level": "検索済み・個別証拠不足"
+      "evidence_level": "検索済み・個別証拠不足",
+      "followup": {
+        "queries": [
+          "site:www.town.kamijima.lg.jp \"熊本地震\" 令和8年 (派遣 OR 消防 OR 給水 OR 水道 OR 復旧 OR 支援 OR 社協)",
+          "上島町 愛媛 令和8年熊本地震 (医療 OR 物資 OR ボランティア OR 寄附 OR 派遣 OR 義援金) 2026年"
+        ],
+        "result_candidates": [
+          {
+            "title": "令和８年熊本地震で被災した熊本県益城町の復興支援をする 〖代理:愛媛県上島町〗 ｜ふるさとチョイス災害支援",
+            "url": "https://www.furusato-tax.jp/saigai/detail/3184"
+          }
+        ],
+        "checked_at": "2026-12-04T11:45:24+09:00",
+        "status": "DISCOVERY_ONLY"
+      }
     },
     {
       "entity": "久万高原町",
@@ -106,7 +366,29 @@
       "url": "https://www.kumakogen.jp/soshiki/3/26836.html",
       "note": "日赤義援金案内候補。町独自受付・派遣は未確認",
       "facet_state_candidate": "UNKNOWN",
-      "evidence_level": "候補のみ"
+      "evidence_level": "候補のみ",
+      "followup": {
+        "queries": [
+          "site:www.kumakogen.jp \"熊本地震\" 令和8年 (派遣 OR 消防 OR 給水 OR 水道 OR 復旧 OR 支援 OR 社協)",
+          "久万高原町 愛媛 令和8年熊本地震 (医療 OR 物資 OR ボランティア OR 寄附 OR 派遣 OR 義援金) 2026年"
+        ],
+        "result_candidates": [
+          {
+            "title": "本日、ここに第４回の久万高原町議会定例会を招集させていただきましたところ、議員各位におかれま",
+            "url": "https://www.kumakogen.jp/uploaded/attachment/15485.pdf#page=5"
+          },
+          {
+            "title": "令和８年熊本地震で被災した熊本県益城町の復興支援をする 〖代理:愛媛県久万高原町〗 ｜ふるさとチョイス災害支援",
+            "url": "https://www.furusato-tax.jp/saigai/detail/3124"
+          },
+          {
+            "title": "お知らせ - 久万高原町ホームページ",
+            "url": "https://www.kumakogen.jp/soshiki/list1-3.html"
+          }
+        ],
+        "checked_at": "2026-12-04T11:45:24+09:00",
+        "status": "DISCOVERY_ONLY"
+      }
     },
     {
       "entity": "松前町",
@@ -114,7 +396,29 @@
       "url": "https://www.town.masaki.ehime.jp/soshiki/2/36255.html",
       "note": "町公式義援金受付候補。現況未確認",
       "facet_state_candidate": "UNKNOWN",
-      "evidence_level": "候補のみ"
+      "evidence_level": "候補のみ",
+      "followup": {
+        "queries": [
+          "site:www.town.masaki.ehime.jp \"熊本地震\" 令和8年 (派遣 OR 消防 OR 給水 OR 水道 OR 復旧 OR 支援 OR 社協)",
+          "松前町 愛媛 令和8年熊本地震 (医療 OR 物資 OR ボランティア OR 寄附 OR 派遣 OR 義援金) 2026年"
+        ],
+        "result_candidates": [
+          {
+            "title": "令和8年熊本地震災害義援金を受け付けています - 松前町公式ホームページ｜四国・愛媛　まさき",
+            "url": "https://www.town.masaki.ehime.jp/soshiki/2/36255.html"
+          },
+          {
+            "title": "令和８年熊本地震で被災した熊本県益城町の復興支援をする 〖代理:愛媛県松前町〗 ｜ふるさとチョイス災害支援",
+            "url": "https://www.furusato-tax.jp/saigai/detail/3122"
+          },
+          {
+            "title": "くらしの情報 - 松前町公式ホームページ｜四国・愛媛　まさき",
+            "url": "https://www.town.masaki.ehime.jp/life/1/index-2.html"
+          }
+        ],
+        "checked_at": "2026-12-04T11:45:24+09:00",
+        "status": "DISCOVERY_ONLY"
+      }
     },
     {
       "entity": "砥部町",
@@ -122,7 +426,25 @@
       "url": "https://www.town.tobe.ehime.jp/kurashi_tetsuzuki/sumai_machizukuri/6/5724.html",
       "note": "7/31付募金箱は10/23まで設置予定。予定経過のみで終了確定しない",
       "facet_state_candidate": "UNKNOWN",
-      "evidence_level": "本文確認"
+      "evidence_level": "本文確認",
+      "followup": {
+        "queries": [
+          "site:www.town.tobe.ehime.jp \"熊本地震\" 令和8年 (派遣 OR 消防 OR 給水 OR 水道 OR 復旧 OR 支援 OR 社協)",
+          "砥部町 愛媛 令和8年熊本地震 (医療 OR 物資 OR ボランティア OR 寄附 OR 派遣 OR 義援金) 2026年"
+        ],
+        "result_candidates": [
+          {
+            "title": "令和8年熊本地震災害義援金を受け付けています／砥部町公式ホームページ",
+            "url": "https://www.town.tobe.ehime.jp/kurashi_tetsuzuki/sumai_machizukuri/6/5724.html"
+          },
+          {
+            "title": "令和８年熊本地震で被災した熊本県益城町の復興支援をする 〖代理:愛媛県砥部町〗 ｜ふるさとチョイス災害支援",
+            "url": "https://www.furusato-tax.jp/saigai/detail/3242"
+          }
+        ],
+        "checked_at": "2026-12-04T11:45:24+09:00",
+        "status": "DISCOVERY_ONLY"
+      }
     },
     {
       "entity": "内子町",
@@ -130,7 +452,29 @@
       "url": "https://cms2021.town.uchiko.ehime.jp/soshiki/53/furusatoouenkifukin2.html",
       "note": "代理寄附ページ候補。直接取得失敗",
       "facet_state_candidate": "UNKNOWN",
-      "evidence_level": "取得不可"
+      "evidence_level": "取得不可",
+      "followup": {
+        "queries": [
+          "site:cms2021.town.uchiko.ehime.jp \"熊本地震\" 令和8年 (派遣 OR 消防 OR 給水 OR 水道 OR 復旧 OR 支援 OR 社協)",
+          "内子町 愛媛 令和8年熊本地震 (医療 OR 物資 OR ボランティア OR 寄附 OR 派遣 OR 義援金) 2026年"
+        ],
+        "result_candidates": [
+          {
+            "title": "「令和８年熊本地震災害義援金」の受付を開始しています。 - 内子町ホームページ",
+            "url": "https://cms2021.town.uchiko.ehime.jp/soshiki/6/146981.html"
+          },
+          {
+            "title": "エコロジータウン内子ふるさと応援寄附金 - 内子町ホームページ",
+            "url": "https://www.town.uchiko.ehime.jp/soshiki/53/furusatoouenkifukin2.html"
+          },
+          {
+            "title": "令和８年熊本地震で被災した熊本県益城町の復興支援をする 〖代理:愛媛県内子町〗 ｜ふるさとチョイス災害支援",
+            "url": "https://www.furusato-tax.jp/saigai/detail/3130"
+          }
+        ],
+        "checked_at": "2026-12-04T11:45:24+09:00",
+        "status": "DISCOVERY_ONLY"
+      }
     },
     {
       "entity": "伊方町",
@@ -138,7 +482,25 @@
       "url": "https://www.town.ikata.ehime.jp/soshiki/1/27491.html",
       "note": "町義援金箱設置候補。現況未確認",
       "facet_state_candidate": "UNKNOWN",
-      "evidence_level": "候補のみ"
+      "evidence_level": "候補のみ",
+      "followup": {
+        "queries": [
+          "site:www.town.ikata.ehime.jp \"熊本地震\" 令和8年 (派遣 OR 消防 OR 給水 OR 水道 OR 復旧 OR 支援 OR 社協)",
+          "伊方町 愛媛 令和8年熊本地震 (医療 OR 物資 OR ボランティア OR 寄附 OR 派遣 OR 義援金) 2026年"
+        ],
+        "result_candidates": [
+          {
+            "title": "令和８年熊本地震について | 伊方町社会福祉協議会",
+            "url": "https://ikata-shakyo.or.jp/%E4%BB%A4%E5%92%8C%EF%BC%98%E5%B9%B4%E7%86%8A%E6%9C%AC%E5%9C%B0%E9%9C%87%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6/"
+          },
+          {
+            "title": "令和8年熊本地震義援金へのご協力のお願い - 伊方町公式ホームページ｜四国最西端・愛媛・南予・佐田岬",
+            "url": "https://www.town.ikata.ehime.jp/soshiki/1/27491.html"
+          }
+        ],
+        "checked_at": "2026-12-04T11:45:24+09:00",
+        "status": "DISCOVERY_ONLY"
+      }
     },
     {
       "entity": "松野町",
@@ -146,7 +508,21 @@
       "url": "https://www.town.matsuno.ehime.jp/uploaded/attachment/7483.pdf",
       "note": "11月末の広報PDFに氷川町対口派遣の記述候補。ページ目視未完了",
       "facet_state_candidate": "UNKNOWN",
-      "evidence_level": "候補のみ"
+      "evidence_level": "候補のみ",
+      "followup": {
+        "queries": [
+          "site:www.town.matsuno.ehime.jp \"熊本地震\" 令和8年 (派遣 OR 消防 OR 給水 OR 水道 OR 復旧 OR 支援 OR 社協)",
+          "松野町 愛媛 令和8年熊本地震 (医療 OR 物資 OR ボランティア OR 寄附 OR 派遣 OR 義援金) 2026年"
+        ],
+        "result_candidates": [
+          {
+            "title": "令和８年熊本地震で被災した熊本県益城町の復興支援をする 〖代理:愛媛県松野町〗 ｜ふるさとチョイス災害支援",
+            "url": "https://www.furusato-tax.jp/saigai/detail/3172"
+          }
+        ],
+        "checked_at": "2026-12-04T11:45:24+09:00",
+        "status": "DISCOVERY_ONLY"
+      }
     },
     {
       "entity": "鬼北町",
@@ -154,7 +530,37 @@
       "url": "https://www.town.kihoku.ehime.jp/soshiki/bousai/35733.html",
       "note": "氷川町へ8月・9月の派遣各2名の記載。12月現況未確認",
       "facet_state_candidate": "UNKNOWN",
-      "evidence_level": "本文確認"
+      "evidence_level": "本文確認",
+      "followup": {
+        "queries": [
+          "site:www.town.kihoku.ehime.jp \"熊本地震\" 令和8年 (派遣 OR 消防 OR 給水 OR 水道 OR 復旧 OR 支援 OR 社協)",
+          "鬼北町 愛媛 令和8年熊本地震 (医療 OR 物資 OR ボランティア OR 寄附 OR 派遣 OR 義援金) 2026年"
+        ],
+        "result_candidates": [
+          {
+            "title": "令和8年熊本地震被災地への支援 - 鬼北町ホームページ | き（ほ）おくにのこるまち",
+            "url": "https://www.town.kihoku.ehime.jp/soshiki/bousai/35733.html"
+          },
+          {
+            "title": "令和8年熊本地震被災地への支援 - 鬼北町ホームページ | き（ほ）おくにのこるまち",
+            "url": "https://www.town.kihoku.ehime.jp/soshiki/bousai/36160.html"
+          },
+          {
+            "title": "危機管理課（内線　2421へのお問い合わせ - 鬼北町ホームページ | き（ほ）おくにのこるまち",
+            "url": "https://www.town.kihoku.ehime.jp/form/detail.php?check=&inq=03&lif_id=36160&sec_sec1=42"
+          },
+          {
+            "title": "9月27日放送分 - 鬼北町ホームページ | き（ほ）おくにのこるまち",
+            "url": "https://www.town.kihoku.ehime.jp/soshiki/soumu/36177.html"
+          },
+          {
+            "title": "9月14日放送分 - 鬼北町ホームページ | き（ほ）おくにのこるまち",
+            "url": "https://www.town.kihoku.ehime.jp/soshiki/soumu/36028.html"
+          }
+        ],
+        "checked_at": "2026-12-04T11:45:24+09:00",
+        "status": "DISCOVERY_ONLY"
+      }
     },
     {
       "entity": "愛南町",
@@ -162,7 +568,29 @@
       "url": "https://www.town.ainan.ehime.jp/kurashi/tetsuduki/anshin/bosai/",
       "note": "義援金募金箱設置の案内候補。現況未確認",
       "facet_state_candidate": "UNKNOWN",
-      "evidence_level": "候補のみ"
+      "evidence_level": "候補のみ",
+      "followup": {
+        "queries": [
+          "site:www.town.ainan.ehime.jp \"熊本地震\" 令和8年 (派遣 OR 消防 OR 給水 OR 水道 OR 復旧 OR 支援 OR 社協)",
+          "愛南町 愛媛 令和8年熊本地震 (医療 OR 物資 OR ボランティア OR 寄附 OR 派遣 OR 義援金) 2026年"
+        ],
+        "result_candidates": [
+          {
+            "title": "愛南町公式ホームページ／防災・災害",
+            "url": "https://www.town.ainan.ehime.jp/kurashi/tetsuduki/anshin/bosai/"
+          },
+          {
+            "title": "愛南町公式ホームページ／ 備蓄食料・物資および避難所資機材の整備状況を公表します",
+            "url": "https://www.town.ainan.ehime.jp/kurashi/tetsuduki/anshin/bosai/bitiku20230401.html"
+          },
+          {
+            "title": "令和８年熊本地震で被災した熊本県益城町の復興支援をする 〖代理:愛媛県愛南町〗 ｜ふるさとチョイス災害支援",
+            "url": "https://www.furusato-tax.jp/saigai/detail/3207"
+          }
+        ],
+        "checked_at": "2026-12-04T11:45:24+09:00",
+        "status": "DISCOVERY_ONLY"
+      }
     }
   ],
   "nationwide_initial_discovery": {

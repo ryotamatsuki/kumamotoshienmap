@@ -2,7 +2,7 @@ globalThis.VOLUNTEER_DATA = Object.freeze({
   "meta": {
     "reference_at": "2026-12-04T11:38:25+09:00",
     "reference_date": "2026-12-04",
-    "checked_at": "2026-12-04T11:38:25+09:00",
+    "checked_at": "2026-12-04T11:47:06+09:00",
     "oldest_checked_at": "2026-09-02T16:35:00+09:00",
     "initial_snapshot": false,
     "next_review_required": true,
@@ -201,7 +201,7 @@ globalThis.VOLUNTEER_DATA = Object.freeze({
       "municipality": "八代市",
       "district": null,
       "center_status": "開設",
-      "recruitment_status": "募集告知あり・空き枠は詳細要確認",
+      "recruitment_status": "募集受付中（第13弾・個人）",
       "activity_start_date": "2026-12-11",
       "activity_end_date": "2026-12-12",
       "activity_dates_text": "12月11日・12日、当日受付9:00～10:00。事前予約を要する個人参加。団体受付は11月で終了。",
@@ -247,13 +247,13 @@ globalThis.VOLUNTEER_DATA = Object.freeze({
       "official_source_url": "https://www.yatsushiro-shakyo.jp/homepage_new/R08_saigai_vc_volunteer.html",
       "source_published_at": null,
       "source_updated_at": "2026-12-03",
-      "checked_at": "2026-12-04T11:38:25+09:00",
+      "checked_at": "2026-12-04T11:47:06+09:00",
       "change_status": "個人第6弾・団体第5弾へ更新",
       "remarks": "団体は5人以上。申込フォーム入力だけでは参加確定ではない",
       "outside_kyushu_allowed": null,
       "ehime_participation_allowed": null,
       "outside_prefecture_note": null,
-      "application_form_status": "申込導線確認・受付枠未確認",
+      "application_form_status": "フォーム表示の残枠：12月11日 60、12月12日 37（11:47確認）",
       "safety_note": null,
       "infrastructure_note": null,
       "priority_note": null,
@@ -294,10 +294,18 @@ globalThis.VOLUNTEER_DATA = Object.freeze({
       "portal_coverage_checked_at": null,
       "recheck_status": "一次情報確認",
       "recheck_note": "2026年9月15日、公式一次情報をゼロベース再確認。予定期間経過だけで現況を推定しない。",
-      "eligibility_currently_applicable": false,
+      "eligibility_currently_applicable": true,
       "researched": true,
       "activity_dates_confirmed": true,
-      "calendar_overrides": {}
+      "calendar_overrides": {},
+      "remaining_slots_observed": {
+        "checked_at": "2026-12-04T11:47:06+09:00",
+        "source_url": "https://forms.gle/kiWmbGgjQXLNzHKL7",
+        "by_date": {
+          "2026-12-11": 60,
+          "2026-12-12": 37
+        }
+      }
     },
     {
       "municipality": "人吉市",
@@ -2856,10 +2864,10 @@ globalThis.VOLUNTEER_DATA = Object.freeze({
       "municipality": "氷川町",
       "district": "町内全域",
       "center_status": "開設",
-      "recruitment_status": "募集告知あり・空き枠は詳細要確認",
+      "recruitment_status": "事前申込受付終了（12月5日分）",
       "activity_start_date": "2026-12-05",
       "activity_end_date": "2026-12-05",
-      "activity_dates_text": "12月5日、当日受付9:00～9:30。事前登録。中学生以上で、未成年者は公式告知の同伴・同意書要件を確認。",
+      "activity_dates_text": "12月5日、当日受付9:00～9:30。事前登録。中学生以上で、未成年者は公式告知の同伴・同意書要件を確認。 事前登録フォームは回答の受付終了を表示。",
       "daily_capacity": null,
       "total_capacity": null,
       "capacity_unit": null,
@@ -2909,13 +2917,13 @@ globalThis.VOLUNTEER_DATA = Object.freeze({
       "official_source_url": "https://hikawa-syakyo.jp/news/%E3%80%90%E6%B0%B7%E5%B7%9D%E7%94%BA%E7%81%BD%E5%AE%B3%EF%BD%96%EF%BD%83%E3%80%91%E7%81%BD%E5%AE%B3%E3%83%9C%E3%83%A9%E3%83%B3%E3%83%86%E3%82%A3%E3%82%A2%E5%8B%9F%E9%9B%86%E3%81%AE%E3%81%8A-15/",
       "source_published_at": null,
       "source_updated_at": "2026-12-01",
-      "checked_at": "2026-12-04T11:38:25+09:00",
+      "checked_at": "2026-12-04T11:46:11+09:00",
       "change_status": "旧日程を現況扱いせず要確認へ更新",
       "remarks": "確認できた公表日程は9月3日まで",
       "outside_kyushu_allowed": null,
       "ehime_participation_allowed": null,
       "outside_prefecture_note": "現行記事では対象地域・県外参加条件の明記なし。団体受入条件は別途確認が必要。",
-      "application_form_status": "申込導線確認・受付枠未確認",
+      "application_form_status": "12月5日分のフォームは回答受付終了",
       "safety_note": "熱中症警戒アラート発表時は活動内容の変更又は中止の場合あり",
       "infrastructure_note": null,
       "priority_note": null,
@@ -4911,7 +4919,7 @@ globalThis.VOLUNTEER_DATA = Object.freeze({
       "municipality": "八代市",
       "district": null,
       "center_status": "開設",
-      "recruitment_status": "募集告知あり・空き枠は詳細要確認",
+      "recruitment_status": "募集受付中（第13弾・個人）",
       "activity_start_date": "2026-12-11",
       "activity_end_date": "2026-12-12",
       "activity_dates_text": "12月11日・12日、当日受付9:00～10:00。事前予約を要する個人参加。団体受付は11月で終了。",
@@ -4957,13 +4965,13 @@ globalThis.VOLUNTEER_DATA = Object.freeze({
       "official_source_url": "https://www.yatsushiro-shakyo.jp/homepage_new/R08_saigai_vc_volunteer.html",
       "source_published_at": null,
       "source_updated_at": "2026-12-03",
-      "checked_at": "2026-12-04T11:38:25+09:00",
+      "checked_at": "2026-12-04T11:47:06+09:00",
       "change_status": "個人第6弾・団体第5弾へ更新",
       "remarks": "団体は5人以上。申込フォーム入力だけでは参加確定ではない",
       "outside_kyushu_allowed": null,
       "ehime_participation_allowed": null,
       "outside_prefecture_note": null,
-      "application_form_status": "申込導線確認・受付枠未確認",
+      "application_form_status": "フォーム表示の残枠：12月11日 60、12月12日 37（11:47確認）",
       "safety_note": null,
       "infrastructure_note": null,
       "priority_note": null,
@@ -5004,19 +5012,27 @@ globalThis.VOLUNTEER_DATA = Object.freeze({
       "portal_coverage_checked_at": null,
       "recheck_status": "一次情報確認",
       "recheck_note": "2026年9月15日、公式一次情報をゼロベース再確認。予定期間経過だけで現況を推定しない。",
-      "eligibility_currently_applicable": false,
+      "eligibility_currently_applicable": true,
       "researched": true,
       "activity_dates_confirmed": true,
-      "calendar_overrides": {}
+      "calendar_overrides": {},
+      "remaining_slots_observed": {
+        "checked_at": "2026-12-04T11:47:06+09:00",
+        "source_url": "https://forms.gle/kiWmbGgjQXLNzHKL7",
+        "by_date": {
+          "2026-12-11": 60,
+          "2026-12-12": 37
+        }
+      }
     },
     {
       "municipality": "氷川町",
       "district": "町内全域",
       "center_status": "開設",
-      "recruitment_status": "募集告知あり・空き枠は詳細要確認",
+      "recruitment_status": "事前申込受付終了（12月5日分）",
       "activity_start_date": "2026-12-05",
       "activity_end_date": "2026-12-05",
-      "activity_dates_text": "12月5日、当日受付9:00～9:30。事前登録。中学生以上で、未成年者は公式告知の同伴・同意書要件を確認。",
+      "activity_dates_text": "12月5日、当日受付9:00～9:30。事前登録。中学生以上で、未成年者は公式告知の同伴・同意書要件を確認。 事前登録フォームは回答の受付終了を表示。",
       "daily_capacity": null,
       "total_capacity": null,
       "capacity_unit": null,
@@ -5066,13 +5082,13 @@ globalThis.VOLUNTEER_DATA = Object.freeze({
       "official_source_url": "https://hikawa-syakyo.jp/news/%E3%80%90%E6%B0%B7%E5%B7%9D%E7%94%BA%E7%81%BD%E5%AE%B3%EF%BD%96%EF%BD%83%E3%80%91%E7%81%BD%E5%AE%B3%E3%83%9C%E3%83%A9%E3%83%B3%E3%83%86%E3%82%A3%E3%82%A2%E5%8B%9F%E9%9B%86%E3%81%AE%E3%81%8A-15/",
       "source_published_at": null,
       "source_updated_at": "2026-12-01",
-      "checked_at": "2026-12-04T11:38:25+09:00",
+      "checked_at": "2026-12-04T11:46:11+09:00",
       "change_status": "旧日程を現況扱いせず要確認へ更新",
       "remarks": "確認できた公表日程は9月3日まで",
       "outside_kyushu_allowed": null,
       "ehime_participation_allowed": null,
       "outside_prefecture_note": "現行記事では対象地域・県外参加条件の明記なし。団体受入条件は別途確認が必要。",
-      "application_form_status": "申込導線確認・受付枠未確認",
+      "application_form_status": "12月5日分のフォームは回答受付終了",
       "safety_note": "熱中症警戒アラート発表時は活動内容の変更又は中止の場合あり",
       "infrastructure_note": null,
       "priority_note": null,
@@ -5404,79 +5420,79 @@ globalThis.VOLUNTEER_DATA = Object.freeze({
     },
     {
       "municipality": "熊本市",
-      "checked_at": "2026-12-04T11:38:25+09:00",
+      "checked_at": "2026-12-04T11:47:06+09:00",
       "official_source_url": "https://www.city.kumamoto.jp/kiji00373157/index.html",
       "result": "募集終了",
       "source": "最新ボランティア一次情報監査"
     },
     {
       "municipality": "美里町",
-      "checked_at": "2026-12-04T11:38:25+09:00",
+      "checked_at": "2026-12-04T11:47:06+09:00",
       "official_source_url": "https://www.pref.kumamoto.jp/soshiki/27/275523.html",
       "result": "募集終了",
       "source": "最新ボランティア一次情報監査"
     },
     {
       "municipality": "御船町",
-      "checked_at": "2026-12-04T11:38:25+09:00",
+      "checked_at": "2026-12-04T11:47:06+09:00",
       "official_source_url": "https://www.pref.kumamoto.jp/soshiki/27/275523.html",
       "result": "募集終了",
       "source": "最新ボランティア一次情報監査"
     },
     {
       "municipality": "嘉島町",
-      "checked_at": "2026-12-04T11:38:25+09:00",
+      "checked_at": "2026-12-04T11:47:06+09:00",
       "official_source_url": "https://www.pref.kumamoto.jp/soshiki/27/275523.html",
       "result": "募集終了",
       "source": "最新ボランティア一次情報監査"
     },
     {
       "municipality": "益城町",
-      "checked_at": "2026-12-04T11:38:25+09:00",
+      "checked_at": "2026-12-04T11:47:06+09:00",
       "official_source_url": "https://www.mashiki-shakyo.or.jp/news/2111/",
       "result": "募集終了",
       "source": "最新ボランティア一次情報監査"
     },
     {
       "municipality": "甲佐町",
-      "checked_at": "2026-12-04T11:38:25+09:00",
+      "checked_at": "2026-12-04T11:47:06+09:00",
       "official_source_url": "https://www.town.kosa.lg.jp/q/aview/51/13538.html",
       "result": "募集終了",
       "source": "最新ボランティア一次情報監査"
     },
     {
       "municipality": "芦北町",
-      "checked_at": "2026-12-04T11:38:25+09:00",
+      "checked_at": "2026-12-04T11:47:06+09:00",
       "official_source_url": "https://www.pref.kumamoto.jp/soshiki/27/275523.html",
       "result": "募集終了",
       "source": "最新ボランティア一次情報監査"
     },
     {
       "municipality": "宇土市",
-      "checked_at": "2026-12-04T11:38:25+09:00",
+      "checked_at": "2026-12-04T11:47:06+09:00",
       "official_source_url": "https://www.utoshakyou.jp/volunteer_2026.html",
       "result": "第9期は終了・後続の募集は要確認",
       "source": "最新ボランティア一次情報監査"
     },
     {
       "municipality": "宇城市",
-      "checked_at": "2026-12-04T11:38:25+09:00",
+      "checked_at": "2026-12-04T11:47:06+09:00",
       "official_source_url": "https://www.shakyou-uki.jp/oshirase/12239-2-2-2-2-2-2/",
       "result": "一時休止",
       "source": "最新ボランティア一次情報監査"
     },
     {
       "municipality": "八代市",
-      "checked_at": "2026-12-04T11:38:25+09:00",
+      "checked_at": "2026-12-04T11:47:06+09:00",
       "official_source_url": "https://www.yatsushiro-shakyo.jp/homepage_new/R08_saigai_vc_volunteer.html",
-      "result": "募集告知あり・空き枠は詳細要確認",
+      "result": "募集受付中（第13弾・個人）",
       "source": "最新ボランティア一次情報監査"
     },
     {
       "municipality": "氷川町",
-      "checked_at": "2026-12-04T11:38:25+09:00",
+      "checked_at": "2026-12-04T11:47:06+09:00",
       "official_source_url": "https://hikawa-syakyo.jp/news/%E3%80%90%E6%B0%B7%E5%B7%9D%E7%94%BA%E7%81%BD%E5%AE%B3%EF%BD%96%EF%BD%83%E3%80%91%E7%81%BD%E5%AE%B3%E3%83%9C%E3%83%A9%E3%83%B3%E3%83%86%E3%82%A3%E3%82%A2%E5%8B%9F%E9%9B%86%E3%81%AE%E3%81%8A-15/",
-      "result": "募集告知あり・空き枠は詳細要確認",
+      "result": "事前申込受付終了（12月5日分）",
       "source": "最新ボランティア一次情報監査"
     }
   ],
@@ -5924,27 +5940,27 @@ globalThis.VOLUNTEER_DATA = Object.freeze({
   ],
   "update_history": [
     {
-      "changed_at": "2026-12-04T11:38:25+09:00",
+      "changed_at": "2026-12-04T11:47:06+09:00",
       "municipality": "氷川町",
       "before": null,
-      "after": "募集告知あり・空き枠は詳細要確認",
+      "after": "事前申込受付終了（12月5日分）",
       "change_type": "時点修正",
       "publisher": "氷川町社会福祉協議会",
       "official_updated_at": "2026-12-01",
       "official_url": "https://hikawa-syakyo.jp/news/%E3%80%90%E6%B0%B7%E5%B7%9D%E7%94%BA%E7%81%BD%E5%AE%B3%EF%BD%96%EF%BD%83%E3%80%91%E7%81%BD%E5%AE%B3%E3%83%9C%E3%83%A9%E3%83%B3%E3%83%86%E3%82%A3%E3%82%A2%E5%8B%9F%E9%9B%86%E3%81%AE%E3%81%8A-15/"
     },
     {
-      "changed_at": "2026-12-04T11:38:25+09:00",
+      "changed_at": "2026-12-04T11:47:06+09:00",
       "municipality": "八代市",
       "before": null,
-      "after": "募集告知あり・空き枠は詳細要確認",
+      "after": "募集受付中（第13弾・個人）",
       "change_type": "時点修正",
       "publisher": "八代市社会福祉協議会",
       "official_updated_at": "2026-12-03",
       "official_url": "https://www.yatsushiro-shakyo.jp/homepage_new/R08_saigai_vc_volunteer.html"
     },
     {
-      "changed_at": "2026-12-04T11:38:25+09:00",
+      "changed_at": "2026-12-04T11:47:06+09:00",
       "municipality": "宇城市",
       "before": null,
       "after": "一時休止",
@@ -5954,7 +5970,7 @@ globalThis.VOLUNTEER_DATA = Object.freeze({
       "official_url": "https://www.shakyou-uki.jp/oshirase/12239-2-2-2-2-2-2/"
     },
     {
-      "changed_at": "2026-12-04T11:38:25+09:00",
+      "changed_at": "2026-12-04T11:47:06+09:00",
       "municipality": "宇土市",
       "before": null,
       "after": "第9期は終了・後続の募集は要確認",
@@ -5964,7 +5980,7 @@ globalThis.VOLUNTEER_DATA = Object.freeze({
       "official_url": "https://www.utoshakyou.jp/volunteer_2026.html"
     },
     {
-      "changed_at": "2026-12-04T11:38:25+09:00",
+      "changed_at": "2026-12-04T11:47:06+09:00",
       "municipality": "芦北町",
       "before": null,
       "after": "募集終了",
@@ -5974,7 +5990,7 @@ globalThis.VOLUNTEER_DATA = Object.freeze({
       "official_url": "https://www.pref.kumamoto.jp/soshiki/27/275523.html"
     },
     {
-      "changed_at": "2026-12-04T11:38:25+09:00",
+      "changed_at": "2026-12-04T11:47:06+09:00",
       "municipality": "甲佐町",
       "before": null,
       "after": "募集終了",
@@ -5984,7 +6000,7 @@ globalThis.VOLUNTEER_DATA = Object.freeze({
       "official_url": "https://www.town.kosa.lg.jp/q/aview/51/13538.html"
     },
     {
-      "changed_at": "2026-12-04T11:38:25+09:00",
+      "changed_at": "2026-12-04T11:47:06+09:00",
       "municipality": "益城町",
       "before": null,
       "after": "募集終了",
@@ -5994,7 +6010,7 @@ globalThis.VOLUNTEER_DATA = Object.freeze({
       "official_url": "https://www.mashiki-shakyo.or.jp/news/2111/"
     },
     {
-      "changed_at": "2026-12-04T11:38:25+09:00",
+      "changed_at": "2026-12-04T11:47:06+09:00",
       "municipality": "嘉島町",
       "before": null,
       "after": "募集終了",
@@ -6004,7 +6020,7 @@ globalThis.VOLUNTEER_DATA = Object.freeze({
       "official_url": "https://www.pref.kumamoto.jp/soshiki/27/275523.html"
     },
     {
-      "changed_at": "2026-12-04T11:38:25+09:00",
+      "changed_at": "2026-12-04T11:47:06+09:00",
       "municipality": "御船町",
       "before": null,
       "after": "募集終了",
@@ -6014,7 +6030,7 @@ globalThis.VOLUNTEER_DATA = Object.freeze({
       "official_url": "https://www.pref.kumamoto.jp/soshiki/27/275523.html"
     },
     {
-      "changed_at": "2026-12-04T11:38:25+09:00",
+      "changed_at": "2026-12-04T11:47:06+09:00",
       "municipality": "美里町",
       "before": null,
       "after": "募集終了",
@@ -6024,7 +6040,7 @@ globalThis.VOLUNTEER_DATA = Object.freeze({
       "official_url": "https://www.pref.kumamoto.jp/soshiki/27/275523.html"
     },
     {
-      "changed_at": "2026-12-04T11:38:25+09:00",
+      "changed_at": "2026-12-04T11:47:06+09:00",
       "municipality": "熊本市",
       "before": null,
       "after": "募集終了",
@@ -6800,7 +6816,7 @@ globalThis.VOLUNTEER_DATA = Object.freeze({
       "title": "災害ボランティアセンターの閉所",
       "url": "https://www.city.kumamoto.jp/kiji00373157/index.html",
       "published_at": null,
-      "checked_at": "2026-12-04T11:38:25+09:00",
+      "checked_at": "2026-12-04T11:47:06+09:00",
       "category": "municipal_current"
     },
     {
@@ -6808,7 +6824,7 @@ globalThis.VOLUNTEER_DATA = Object.freeze({
       "title": "災害ボランティアセンターの閉所",
       "url": "https://www.mashiki-shakyo.or.jp/news/2111/",
       "published_at": null,
-      "checked_at": "2026-12-04T11:38:25+09:00",
+      "checked_at": "2026-12-04T11:47:06+09:00",
       "category": "municipal_current"
     },
     {
@@ -6816,7 +6832,7 @@ globalThis.VOLUNTEER_DATA = Object.freeze({
       "title": "災害ボランティアセンターの閉所",
       "url": "https://www.town.kosa.lg.jp/q/aview/51/13538.html",
       "published_at": null,
-      "checked_at": "2026-12-04T11:38:25+09:00",
+      "checked_at": "2026-12-04T11:47:06+09:00",
       "category": "municipal_current"
     },
     {
@@ -6824,7 +6840,7 @@ globalThis.VOLUNTEER_DATA = Object.freeze({
       "title": "災害ボランティアセンター一時休止のお知らせ",
       "url": "https://www.shakyou-uki.jp/oshirase/12239-2-2-2-2-2-2/",
       "published_at": "2026-11-26",
-      "checked_at": "2026-12-04T11:38:25+09:00",
+      "checked_at": "2026-12-04T11:47:06+09:00",
       "category": "municipal_current"
     },
     {
@@ -6832,7 +6848,7 @@ globalThis.VOLUNTEER_DATA = Object.freeze({
       "title": "災害ボランティア募集 12月5日",
       "url": "https://hikawa-syakyo.jp/news/%E3%80%90%E6%B0%B7%E5%B7%9D%E7%94%BA%E7%81%BD%E5%AE%B3%EF%BD%96%EF%BD%83%E3%80%91%E7%81%BD%E5%AE%B3%E3%83%9C%E3%83%A9%E3%83%B3%E3%83%86%E3%82%A3%E3%82%A2%E5%8B%9F%E9%9B%86%E3%81%AE%E3%81%8A-15/",
       "published_at": "2026-12-01",
-      "checked_at": "2026-12-04T11:38:25+09:00",
+      "checked_at": "2026-12-04T11:47:06+09:00",
       "category": "municipal_current"
     }
   ]

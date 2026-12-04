@@ -11,6 +11,7 @@
   "expected_changed_files": [
     "current-shelters.json",
     "ehime_kumamoto_support_geocoded_shelters_20260802.html",
+    "operations/audits/ehime-source-recheck-20261204-1107.json",
     "operations/audits/needs-kpi-source-recheck-20261204-1107.json",
     "operations/audits/volunteer-source-recheck-20261204-1107.json",
     "operations/drafts/current-shelters-candidate-20261204.json",
@@ -21,9 +22,11 @@
     "operations/ledgers/refresh-20261204-1107.json",
     "public/dashboard.html",
     "scripts/sync-current-overview-summary.mjs",
+    "scripts/sync-current-release.mjs",
     "scripts/sync-executive-summary.mjs",
     "scripts/sync-needs-kpis.mjs",
     "scripts/validate-current-state-audit.mjs",
+    "scripts/validate-currentness-surfaces.mjs",
     "scripts/validate-volunteer-data.mjs",
     "volunteer-data.js"
   ],
@@ -44,6 +47,27 @@
       "source_updated_at": "2026-12-04T08:40:40+09:00",
       "fetched_at": "2026-12-04T11:30:27+09:00",
       "checked_at": "2026-12-04T11:30:27+09:00"
+    },
+    {
+      "source_id": "ehime-20261127",
+      "publisher": "愛媛県",
+      "url": "https://www.pref.ehime.jp/uploaded/attachment/195652.pdf",
+      "source_as_of": "2026-11-27T12:00:00+09:00",
+      "checked_at": "2026-12-04T11:40:19+09:00"
+    },
+    {
+      "source_id": "yatsushiro-vc-20261203",
+      "publisher": "八代市社会福祉協議会",
+      "url": "https://www.yatsushiro-shakyo.jp/homepage_new/R08_saigai_vc_volunteer.html",
+      "source_published_date": "2026-12-03",
+      "checked_at": "2026-12-04T11:45:24+09:00"
+    },
+    {
+      "source_id": "hikawa-vc-20261201",
+      "publisher": "氷川町社会福祉協議会",
+      "url": "https://hikawa-syakyo.jp/news/%E3%80%90%E6%B0%B7%E5%B7%9D%E7%94%BA%E7%81%BD%E5%AE%B3%EF%BD%96%EF%BD%83%E3%80%91%E7%81%BD%E5%AE%B3%E3%83%9C%E3%83%A9%E3%83%B3%E3%83%86%E3%82%A3%E3%82%A2%E5%8B%9F%E9%9B%86%E3%81%AE%E3%81%8A-15/",
+      "source_published_date": "2026-12-01",
+      "checked_at": "2026-12-04T11:45:24+09:00"
     }
   ],
   "coverage": {
@@ -72,14 +96,10 @@
     "reported_shelters": 17
   },
   "blocking_unresolved": [
-    "熊本県内45市町村の支援・受援状況個別監査未完了（第74報の市町別被害表確認のみ）",
-    "愛媛20市町の個別検索は実施済み。全支援分野・直接一次情報の精査と最終裁定は未完了",
-    "全国47都道府県の初期個別検索を実施済み。横断資料全件精読・全支援分野・全sender裁定未完了",
-    "Institution CoverageおよびSource Mention Closure全パス未完了",
-    "municipal/national旧名簿の全主体・各指標再裁定未完了",
-    "Pages deployとDesktop/Mobile smoke未実施",
-    "全体ビルドは市町村・国の監査時点が旧時点のため停止。全体 validator、Release Gate 最終合格、final-head CI 未完了。",
-    "八代市・氷川町の募集告知と申込導線は確認済み。空き枠は未確認で、現行受入数へ算入していない。"
+    "熊本県内45市町村の支援・受援状況の分野別裁定が未完了。公式入口・個別検索は45/45を確認。",
+    "愛媛20市町・全国47都道府県の初期探索を実施。発見した全支援主体の一次情報による最終裁定とSource Mention Closureが未完了。",
+    "municipal/national旧名簿の全主体・各指標の再裁定とInstitution Coverage全パスが未完了。",
+    "全体ビルドは監査基準時点の不一致を検出して停止。Release Gate・final-head CIの合格が未完了。"
   ],
   "accepted_unresolved": []
 }

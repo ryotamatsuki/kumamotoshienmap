@@ -143,6 +143,14 @@ const overlaySources = extractAssignedObject(overlay, ',SRC=', 'runtime currentn
 assert.equal(overlaySources.prefecture?.url, prefectureSource.url, 'runtime prefecture source URL mismatch');
 assert.equal(overlaySources.water?.url, waterSource.url, 'runtime water source URL mismatch');
 assert.equal(overlaySources.waste?.url, wasteSource.url, 'runtime waste source URL mismatch');
+if (snapshot.damage_report) {
+  const report = `熊本県第${snapshot.damage_report}報`;
+  assert.ok(damageRowText.includes(report), 'PAGE_RECHECK_META report number mismatch');
+  assert.ok(overlay.includes(report), 'runtime timeline report number mismatch');
+  const expectedMap = `県報スナップショットは${report}（${mdhm(snapshot.as_of)}）の避難所${n(snapshot.shelters)}か所・避難者${n(snapshot.evacuees)}人`;
+  assert.ok(html.includes(expectedMap), 'Map prefectural report snapshot mismatch');
+}
+
 for (const value of [String(snapshot.evacuees), String(snapshot.human_damage), String(snapshot.housing_damage)]) {
   assert.ok(overlay.includes(value) || JSON.stringify(overlaySnapshot).includes(value), `runtime overlay snapshot value missing: ${value}`);
 }

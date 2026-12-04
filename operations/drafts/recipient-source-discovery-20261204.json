@@ -293,7 +293,29 @@
       "scope": "市町村の公式サイトと個別検索の候補抽出",
       "adjudication": "PENDING",
       "homepage_http_status": 200,
-      "candidate_pages": []
+      "candidate_pages": [],
+      "targeted_followup": {
+        "query": "site:www.town.nankan.lg.jp \"熊本地震\" (被災 OR 支援 OR 罹災 OR 復旧) 令和8年",
+        "result_candidates": [
+          {
+            "title": "令和８年熊本地震に伴うインターネット上の偽・誤情報や災害に乗じた詐欺関連投稿にご注意ください - 南関町",
+            "url": "https://www.town.nankan.lg.jp/kurashi/kurashisodan/shohisodan/5155.html"
+          },
+          {
+            "title": "町政情報 - 南関町",
+            "url": "https://www.town.nankan.lg.jp/oshirase/tyosei/"
+          },
+          {
+            "title": "〖町長室〗令和８年９月定例会挨拶 - 南関町",
+            "url": "https://www.town.nankan.lg.jp/tyosei/chochoshitsu/goaisatsu/5221.html"
+          },
+          {
+            "title": "消費生活相談 - 南関町",
+            "url": "https://www.town.nankan.lg.jp/kurashi/kurashisodan/shohisodan/"
+          }
+        ],
+        "checked_at": "2026-12-04T11:45:24+09:00"
+      }
     },
     {
       "entity": "長洲町",
@@ -303,7 +325,29 @@
       "scope": "市町村の公式サイトと個別検索の候補抽出",
       "adjudication": "PENDING",
       "homepage_http_status": 200,
-      "candidate_pages": []
+      "candidate_pages": [],
+      "targeted_followup": {
+        "query": "site:www.town.nagasu.lg.jp \"熊本地震\" (被災 OR 支援 OR 罹災 OR 復旧) 令和8年",
+        "result_candidates": [
+          {
+            "title": "「令和8年熊本地震」災害義援金の受付について｜お知らせ｜くらしの情報｜くらし・手続き｜長洲町",
+            "url": "https://www.town.nagasu.lg.jp/kurashi/kurashi/oshirase/17863282654790/"
+          },
+          {
+            "title": "り災証明書の受付けを行っています｜お知らせ｜危機管理対策室｜担当課から探す｜長洲町",
+            "url": "https://www.town.nagasu.lg.jp/soshiki/kiki/oshirase/bousai0032084/"
+          },
+          {
+            "title": "町長あいさつ｜町長あいさつ｜町長室｜行政情報｜長洲町",
+            "url": "https://www.town.nagasu.lg.jp/gyosei/mayor/aisatsu/17761282993670/"
+          },
+          {
+            "title": "被災により入浴できない方は 無料入浴サービスを受けることができます！｜お知らせ｜危機管理対策室｜担当課から探す｜長洲町",
+            "url": "https://www.town.nagasu.lg.jp/soshiki/kiki/oshirase/178547997810143/"
+          }
+        ],
+        "checked_at": "2026-12-04T11:45:24+09:00"
+      }
     },
     {
       "entity": "和水町",
@@ -313,7 +357,29 @@
       "scope": "市町村の公式サイトと個別検索の候補抽出",
       "adjudication": "PENDING",
       "homepage_http_status": 200,
-      "candidate_pages": []
+      "candidate_pages": [],
+      "targeted_followup": {
+        "query": "site:www.town.nagomi.lg.jp \"熊本地震\" (被災 OR 支援 OR 罹災 OR 復旧) 令和8年",
+        "result_candidates": [
+          {
+            "title": "第１２回夏祭り盆踊り大会の花火打ち上げについて｜観光｜まちづくり課｜組織から探す｜和水町",
+            "url": "https://www.town.nagomi.lg.jp/soshiki/machidukuri/kanko/17918699023025876/"
+          },
+          {
+            "title": "くらしの情報｜建設課｜組織から探す｜和水町",
+            "url": "https://www.town.nagomi.lg.jp/soshiki/kensetsu/kurashi/"
+          },
+          {
+            "title": "〖江田船山古墳の復旧完了！〗関連する動画やパネルもご覧ください。｜歴史・文化のお知らせ｜歴史・文化｜教育・スポーツ・文化｜和水町",
+            "url": "https://www.town.nagomi.lg.jp/kyoikusportsbunka/rekishibunka/oshirase/1775119532207063"
+          },
+          {
+            "title": "令和8年9月定例会一般質問の動画配信｜一般質問動画｜議会事務局｜組織から探す｜和水町",
+            "url": "https://www.town.nagomi.lg.jp/soshiki/gikaijimukyoku/douga/17912511851945939/"
+          }
+        ],
+        "checked_at": "2026-12-04T11:45:24+09:00"
+      }
     },
     {
       "entity": "山鹿市",
@@ -555,7 +621,29 @@
       "scope": "市町村の公式サイトと個別検索の候補抽出",
       "adjudication": "PENDING",
       "homepage_http_status": 200,
-      "candidate_pages": []
+      "candidate_pages": [],
+      "targeted_followup": {
+        "query": "site:www.town.kumamoto-oguni.lg.jp \"熊本地震\" (被災 OR 支援 OR 罹災 OR 復旧) 令和8年",
+        "result_candidates": [
+          {
+            "title": "のほうには、国、県、日赤、共同募金会のほうからいただいております。そういったところにつきましては、大規模半壊が１件、重症が２名ということで、この方のほうに配分、きた金額をお支払いをしているというような状況でございます。",
+            "url": "https://www.town.kumamoto-oguni.lg.jp/resource.php?e=4178ccfa70b0a65201d099cdae121f8d20ba04a4de13a567601dd7574d48878d36e5fc9495041e1e9b1cd0191cdc8212#page=78"
+          },
+          {
+            "title": "おぐに町民センター / 小国町",
+            "url": "https://www.town.kumamoto-oguni.lg.jp/gyoseijyoho/gyosei_kakukanojyoho/gyosei_kyoikuiinkai/gyosei_kyoikuiinkai_shisetsu/21687"
+          },
+          {
+            "title": "小国町では、今後の大地震に備え、町民の皆様が安心して住み",
+            "url": "https://www.town.kumamoto-oguni.lg.jp/resource.php?e=e1e7dd74104ad456617825d219ff902ee54ac84102001a6860774d31bc11659daac0283e16910ecbcfe75e45ec9f14e6#page=12"
+          },
+          {
+            "title": "「総合計画に",
+            "url": "https://www.town.kumamoto-oguni.lg.jp/resource.php?e=76125b82a8a3edc6e38dd9896008082803e6b8ada53c169bddbb6d2273b177701a0d0e3daad276e1660f873fd1d05fa9#page=4"
+          }
+        ],
+        "checked_at": "2026-12-04T11:45:24+09:00"
+      }
     },
     {
       "entity": "産山村",
@@ -565,7 +653,29 @@
       "scope": "市町村の公式サイトと個別検索の候補抽出",
       "adjudication": "PENDING",
       "homepage_http_status": 200,
-      "candidate_pages": []
+      "candidate_pages": [],
+      "targeted_followup": {
+        "query": "site:www.ubuyama-v.jp \"熊本地震\" (被災 OR 支援 OR 罹災 OR 復旧) 令和8年",
+        "result_candidates": [
+          {
+            "title": "支援・助成／産山村",
+            "url": "https://www.ubuyama-v.jp/soshikikarasagasu/kenkofukushika/kaigo_fukushi/2/index.html"
+          },
+          {
+            "title": "阿蘇郡市市町村長共同宣言について／産山村",
+            "url": "https://www.ubuyama-v.jp/soshikikarasagasu/kikakushinkoka/events/information/1583.html"
+          },
+          {
+            "title": "地域おこし協力隊通信(星山)皆様、はじめまして。10月より産山村地域おこし協力隊として移住してきました、星山泰和と申します。",
+            "url": "https://www.ubuyama-v.jp/material/files/group/3/cca9b069b732c3a4be63752e7ae66b38.pdf#page=5"
+          },
+          {
+            "title": "介護・福祉／産山村",
+            "url": "https://www.ubuyama-v.jp/soshikikarasagasu/kenkofukushika/kaigo_fukushi/index.html"
+          }
+        ],
+        "checked_at": "2026-12-04T11:45:24+09:00"
+      }
     },
     {
       "entity": "高森町",
@@ -575,7 +685,29 @@
       "scope": "市町村の公式サイトと個別検索の候補抽出",
       "adjudication": "PENDING",
       "homepage_http_status": 200,
-      "candidate_pages": []
+      "candidate_pages": [],
+      "targeted_followup": {
+        "query": "site:www.town.kumamoto-takamori.lg.jp \"熊本地震\" (被災 OR 支援 OR 罹災 OR 復旧) 令和8年",
+        "result_candidates": [
+          {
+            "title": "被災事業者向け支援策のご案内 - 高森町ホームページ（政策推進課）",
+            "url": "https://www.town.kumamoto-takamori.lg.jp/page/11075.html"
+          },
+          {
+            "title": "休暇村南阿蘇からのお知らせ - 高森町ホームページ（政策推進課）",
+            "url": "https://www.town.kumamoto-takamori.lg.jp/page/10883.html"
+          },
+          {
+            "title": "新着更新情報 - 高森町ホームページ",
+            "url": "https://www.town.kumamoto-takamori.lg.jp/soshiki/list1-2.html"
+          },
+          {
+            "title": "政策推進課 - 高森町ホームページ",
+            "url": "https://www.town.kumamoto-takamori.lg.jp/soshiki/3/"
+          }
+        ],
+        "checked_at": "2026-12-04T11:45:24+09:00"
+      }
     },
     {
       "entity": "西原村",
@@ -585,7 +717,29 @@
       "scope": "市町村の公式サイトと個別検索の候補抽出",
       "adjudication": "PENDING",
       "homepage_http_status": 200,
-      "candidate_pages": []
+      "candidate_pages": [],
+      "targeted_followup": {
+        "query": "site:www.vill.nishihara.kumamoto.jp \"熊本地震\" (被災 OR 支援 OR 罹災 OR 復旧) 令和8年",
+        "result_candidates": [
+          {
+            "title": "阿蘇郡市市町村長共同宣言について / 西原村",
+            "url": "https://www.vill.nishihara.kumamoto.jp/kiji0032013/index.html"
+          },
+          {
+            "title": "令和8年熊本地震により被災された住宅の応急修理制度について / 西原村",
+            "url": "https://www.vill.nishihara.kumamoto.jp/kiji0032000/"
+          },
+          {
+            "title": "総務課 / 西原村",
+            "url": "https://www.vill.nishihara.kumamoto.jp/list00003.html"
+          },
+          {
+            "title": "〖令和8年熊本地震〗住民票など各種証明書の交付手数料の免除について / 西原村",
+            "url": "https://www.vill.nishihara.kumamoto.jp/kiji0032008/index.html"
+          }
+        ],
+        "checked_at": "2026-12-04T11:45:24+09:00"
+      }
     },
     {
       "entity": "南阿蘇村",
@@ -595,7 +749,29 @@
       "scope": "市町村の公式サイトと個別検索の候補抽出",
       "adjudication": "PENDING",
       "homepage_http_status": 200,
-      "candidate_pages": []
+      "candidate_pages": [],
+      "targeted_followup": {
+        "query": "site:www.vill.minamiaso.lg.jp \"熊本地震\" (被災 OR 支援 OR 罹災 OR 復旧) 令和8年",
+        "result_candidates": [
+          {
+            "title": "広報みなみあそ2026年9月号（8月28日発行） / 南阿蘇村ホームページ",
+            "url": "https://www.vill.minamiaso.lg.jp/kiji0034855/index.html"
+          },
+          {
+            "title": "〖情報〗小規模事業者持続化補助金に係る証明書の発行について（令和8年熊本地震） / 南阿蘇村ホームページ",
+            "url": "https://www.vill.minamiaso.lg.jp/kiji0034952/index.html"
+          },
+          {
+            "title": "〖情報〗令和8年熊本地震の被災市町任期付職員合同採用試験について / 南阿蘇村ホームページ",
+            "url": "https://www.vill.minamiaso.lg.jp/kiji0035090/index.html"
+          },
+          {
+            "title": "令和8年第3回（9月）議会定例会一般質問動画 / 議会 / 南阿蘇村ホームページ",
+            "url": "https://www.vill.minamiaso.lg.jp/gikai/kiji0034940/index.html"
+          }
+        ],
+        "checked_at": "2026-12-04T11:45:24+09:00"
+      }
     },
     {
       "entity": "御船町",
@@ -739,7 +915,29 @@
       "scope": "市町村の公式サイトと個別検索の候補抽出",
       "adjudication": "PENDING",
       "homepage_http_status": 200,
-      "candidate_pages": []
+      "candidate_pages": [],
+      "targeted_followup": {
+        "query": "site:www.town.kumamoto-yamato.lg.jp \"熊本地震\" (被災 OR 支援 OR 罹災 OR 復旧) 令和8年",
+        "result_candidates": [
+          {
+            "title": "議会た<3099>より山都 第62号.indd",
+            "url": "https://www.town.kumamoto-yamato.lg.jp/gikai/kiji00310911/3_10911_30487_up_8ppuobdw.pdf#page=4"
+          },
+          {
+            "title": "中小企業への支援策(国・県・各機関）について / 山都町",
+            "url": "https://www.town.kumamoto-yamato.lg.jp/kiji00310779/index.html"
+          },
+          {
+            "title": "〖広報やまと10月号〗 / 山都町",
+            "url": "https://www.town.kumamoto-yamato.lg.jp/kiji00310858/index.html"
+          },
+          {
+            "title": "令和8年熊本地震に伴う山都町体育施設等の利用者（青少年団体）への支援について（生涯学習課） / 山都町",
+            "url": "https://www.town.kumamoto-yamato.lg.jp/kiji00310778/index.html"
+          }
+        ],
+        "checked_at": "2026-12-04T11:45:24+09:00"
+      }
     },
     {
       "entity": "八代市",
@@ -920,7 +1118,29 @@
       "scope": "市町村の公式サイトと個別検索の候補抽出",
       "adjudication": "PENDING",
       "homepage_http_status": 200,
-      "candidate_pages": []
+      "candidate_pages": [],
+      "targeted_followup": {
+        "query": "site:www.town.kumamoto-nishiki.lg.jp \"熊本地震\" (被災 OR 支援 OR 罹災 OR 復旧) 令和8年",
+        "result_candidates": [
+          {
+            "title": "剣豪「丸目蔵人」顕彰第57回少年剣道選手権大会の中止について / 錦町",
+            "url": "https://www.town.kumamoto-nishiki.lg.jp/kiji0031245/index.html"
+          },
+          {
+            "title": "令和8年熊本地震義援金の受付について / 錦町",
+            "url": "https://www.town.kumamoto-nishiki.lg.jp/kiji0031246/index.html"
+          },
+          {
+            "title": "令和8年熊本地震義援金の受付について / 防災サイト / 錦町",
+            "url": "https://www.town.kumamoto-nishiki.lg.jp/bousai/kiji0031246/index.html"
+          },
+          {
+            "title": "〖10月21日〆〗第42回錦町民ゴルフ大会・第38回錦町分館親善ゴルフ大会参加者・協賛品募集中！ / 錦町",
+            "url": "https://www.town.kumamoto-nishiki.lg.jp/kiji0031254/index.html"
+          }
+        ],
+        "checked_at": "2026-12-04T11:45:24+09:00"
+      }
     },
     {
       "entity": "多良木町",
@@ -930,7 +1150,29 @@
       "scope": "市町村の公式サイトと個別検索の候補抽出",
       "adjudication": "PENDING",
       "homepage_http_status": 200,
-      "candidate_pages": []
+      "candidate_pages": [],
+      "targeted_followup": {
+        "query": "site:www.town.taragi.lg.jp \"熊本地震\" (被災 OR 支援 OR 罹災 OR 復旧) 令和8年",
+        "result_candidates": [
+          {
+            "title": "「令和8年熊本地震災害支援」募金箱の設置について／多良木町",
+            "url": "https://www.town.taragi.lg.jp/gyousei/chosei_gikai/gyosei/oshirase/3433.html"
+          },
+          {
+            "title": "多良木町議会議長　宇佐　信行",
+            "url": "https://www.town.taragi.lg.jp/material/files/group/12/situmon9.pdf#page=1"
+          },
+          {
+            "title": "花火大会翌日に行われる清掃",
+            "url": "https://www.town.taragi.lg.jp/material/files/group/3/202610kouhoutaragi.pdf#page=11"
+          },
+          {
+            "title": "熊本コネクションプロジェクト／多良木町",
+            "url": "https://www.town.taragi.lg.jp/gyousei/soshiki/kikakukanko/mati_osirase/2878.html"
+          }
+        ],
+        "checked_at": "2026-12-04T11:45:24+09:00"
+      }
     },
     {
       "entity": "湯前町",
@@ -956,7 +1198,29 @@
       "scope": "市町村の公式サイトと個別検索の候補抽出",
       "adjudication": "PENDING",
       "homepage_http_status": 200,
-      "candidate_pages": []
+      "candidate_pages": [],
+      "targeted_followup": {
+        "query": "site:www.vill.mizukami.lg.jp \"熊本地震\" (被災 OR 支援 OR 罹災 OR 復旧) 令和8年",
+        "result_candidates": [
+          {
+            "title": "〖ふるさと納税〗令和8年熊本地震に関するお知らせ / 熊本県水上村公式サイト",
+            "url": "https://www.vill.mizukami.lg.jp/kiji0031340/index.html"
+          },
+          {
+            "title": "18.09月号.indd",
+            "url": "https://www.vill.mizukami.lg.jp/kiji003436/3_436_6_dl_q_2608_filelib_6fcacd6241561c25a12acbf906cf7caf.pdf#page=24"
+          },
+          {
+            "title": "16.10月号.indd",
+            "url": "https://www.vill.mizukami.lg.jp/kiji003452/3_452_7_dl_q_688_filelib_d03c83fa5121c25c63488c02c7ce8d6b.pdf#page=20"
+          },
+          {
+            "title": "地方創生推進課 / 熊本県水上村公式サイト",
+            "url": "https://www.vill.mizukami.lg.jp/list00008.html"
+          }
+        ],
+        "checked_at": "2026-12-04T11:45:24+09:00"
+      }
     },
     {
       "entity": "相良村",
@@ -966,7 +1230,29 @@
       "scope": "市町村の公式サイトと個別検索の候補抽出",
       "adjudication": "PENDING",
       "homepage_http_status": 200,
-      "candidate_pages": []
+      "candidate_pages": [],
+      "targeted_followup": {
+        "query": "site:www.vill.sagara.lg.jp \"熊本地震\" (被災 OR 支援 OR 罹災 OR 復旧) 令和8年",
+        "result_candidates": [
+          {
+            "title": "令和8年熊本地震災害義援金のお礼とご報告 - 防災・防犯・災害｜相良村",
+            "url": "https://www.vill.sagara.lg.jp/q/aview/34/3176.html"
+          },
+          {
+            "title": "熊本地震災害　義援金の受付について - 防災・防犯・災害｜相良村",
+            "url": "https://www.vill.sagara.lg.jp/q/aview/34/207.html"
+          },
+          {
+            "title": "つたわる、つながる情報誌",
+            "url": "https://www.vill.sagara.lg.jp/dl?q=6103_filelib_39fed7633eb040a03684714cf104c991.pdf#page=5"
+          },
+          {
+            "title": "広報さがら６月号",
+            "url": "https://www.vill.sagara.lg.jp/dl?q=970_filelib_f30e77a31ae2dc2106a77f4e17c23feb.pdf#page=5"
+          }
+        ],
+        "checked_at": "2026-12-04T11:45:24+09:00"
+      }
     },
     {
       "entity": "五木村",
@@ -976,7 +1262,29 @@
       "scope": "市町村の公式サイトと個別検索の候補抽出",
       "adjudication": "PENDING",
       "homepage_http_status": 200,
-      "candidate_pages": []
+      "candidate_pages": [],
+      "targeted_followup": {
+        "query": "site:www.vill.itsuki.lg.jp \"熊本地震\" (被災 OR 支援 OR 罹災 OR 復旧) 令和8年",
+        "result_candidates": [
+          {
+            "title": "INFORMATION",
+            "url": "https://www.vill.itsuki.lg.jp/kiji003269/3_269_3_dl_q%3D5127_filelib_63ade110a91ec9cfd067e0297a7f3004.pdf#page=13"
+          },
+          {
+            "title": "表紙-表4（5月）",
+            "url": "https://www.vill.itsuki.lg.jp/kiji003242/3_242_3_dl_q%3D4345_filelib_cbb51d2d1feeb82f0d14ac6dce89fda1.pdf#page=18"
+          },
+          {
+            "title": "266-5月号.indd",
+            "url": "https://www.vill.itsuki.lg.jp/kiji003242/3_242_2_dl_q%3D4344_filelib_c70f899b90353e60b7cb55ca47b530ae.pdf#page=10"
+          },
+          {
+            "title": "267-7月号.indd",
+            "url": "https://www.vill.itsuki.lg.jp/kiji003244/3_244_2_dl_q%3D4381_filelib_d2c3fcebcba902d4169bfadc1c852399.pdf#page=11"
+          }
+        ],
+        "checked_at": "2026-12-04T11:45:24+09:00"
+      }
     },
     {
       "entity": "山江村",
@@ -986,7 +1294,29 @@
       "scope": "市町村の公式サイトと個別検索の候補抽出",
       "adjudication": "PENDING",
       "homepage_http_status": 200,
-      "candidate_pages": []
+      "candidate_pages": [],
+      "targeted_followup": {
+        "query": "site:www.vill.yamae.lg.jp \"熊本地震\" (被災 OR 支援 OR 罹災 OR 復旧) 令和8年",
+        "result_candidates": [
+          {
+            "title": "第22回やまえ栗まつり / やまえ観光ナビ / 山江村公式ホームページ",
+            "url": "https://www.vill.yamae.lg.jp/kankou/kiji0031093/index.html"
+          },
+          {
+            "title": "1",
+            "url": "https://www.vill.yamae.lg.jp/kiji00359/3_59_8_maruoka-No64.pdf#page=2"
+          },
+          {
+            "title": "九州山江村の挑戦　　が元気、",
+            "url": "https://www.vill.yamae.lg.jp/kiji0031523/3_1523_shiryou1_ebitop28.pdf#page=1"
+          },
+          {
+            "title": "企画調整係",
+            "url": "https://www.vill.yamae.lg.jp/kiji003432/3_432_3_03kikaku2016.pdf#page=12"
+          }
+        ],
+        "checked_at": "2026-12-04T11:45:24+09:00"
+      }
     },
     {
       "entity": "球磨村",
@@ -996,7 +1326,29 @@
       "scope": "市町村の公式サイトと個別検索の候補抽出",
       "adjudication": "PENDING",
       "homepage_http_status": 200,
-      "candidate_pages": []
+      "candidate_pages": [],
+      "targeted_followup": {
+        "query": "site:www.kumamura.com \"熊本地震\" (被災 OR 支援 OR 罹災 OR 復旧) 令和8年",
+        "result_candidates": [
+          {
+            "title": "税金 / 球磨村公式サイト",
+            "url": "https://www.kumamura.com/list00108.html"
+          },
+          {
+            "title": "保健福祉課 / 球磨村公式サイト",
+            "url": "https://www.kumamura.com/list00006.html"
+          },
+          {
+            "title": "# 急流と鍾乳洞の里まつり",
+            "url": "https://www.kumamura.com/kiji003356/3_356_3_9ba8c34ef6f45ccd73f3ba02261d2ce9.pdf#page=8"
+          },
+          {
+            "title": "被災者の生活の支援",
+            "url": "https://www.kumamura.com/gyousei/wp-content/uploads/2021/05/fef772831c2b0d6aa4b0d87fa12dc601.pdf#page=23"
+          }
+        ],
+        "checked_at": "2026-12-04T11:45:24+09:00"
+      }
     },
     {
       "entity": "あさぎり町",
@@ -1006,7 +1358,29 @@
       "scope": "市町村の公式サイトと個別検索の候補抽出",
       "adjudication": "PENDING",
       "homepage_http_status": 200,
-      "candidate_pages": []
+      "candidate_pages": [],
+      "targeted_followup": {
+        "query": "site:www.town.asagiri.lg.jp \"熊本地震\" (被災 OR 支援 OR 罹災 OR 復旧) 令和8年",
+        "result_candidates": [
+          {
+            "title": "令和８年熊本地震に伴う「罹災（りさい）証明書」及び「被災証明書」の発行について / 熊本県あさぎり町公式サイト",
+            "url": "https://www.town.asagiri.lg.jp/kiji0035203/index.html"
+          },
+          {
+            "title": "熊本県移住イベント「よかこつだらけでくまったもんだ」出展のお知らせ / 熊本県あさぎり町公式サイト",
+            "url": "https://www.town.asagiri.lg.jp/kiji0035204/index.html"
+          },
+          {
+            "title": "税務課 / 熊本県あさぎり町公式サイト",
+            "url": "https://www.town.asagiri.lg.jp/list00008.html"
+          },
+          {
+            "title": "広報あさぎりH28年6月号.indd",
+            "url": "https://www.town.asagiri.lg.jp/kiji0033915/3_3915_37_dl_q_18977_filelib_d545551840f6ddd225f64b5b568df4df.pdf#page=7"
+          }
+        ],
+        "checked_at": "2026-12-04T11:45:24+09:00"
+      }
     },
     {
       "entity": "上天草市",
@@ -1083,7 +1457,29 @@
       "scope": "市町村の公式サイトと個別検索の候補抽出",
       "adjudication": "PENDING",
       "homepage_http_status": 200,
-      "candidate_pages": []
+      "candidate_pages": [],
+      "targeted_followup": {
+        "query": "site:reihoku-kumamoto.jp \"熊本地震\" (被災 OR 支援 OR 罹災 OR 復旧) 令和8年",
+        "result_candidates": [
+          {
+            "title": "# 広報れいほく 2018年3月号（12・13ページ）",
+            "url": "https://reihoku-kumamoto.jp/kiji0031035/3_1035_shiryo1_reihoku1803.pdf#page=7"
+          },
+          {
+            "title": "1608_01",
+            "url": "https://reihoku-kumamoto.jp/kiji0031016/3_1016_shiryo1_reihoku1608.pdf#page=3"
+          },
+          {
+            "title": "苓北町",
+            "url": "https://reihoku-kumamoto.jp/default.html?site=1"
+          },
+          {
+            "title": "1612_01",
+            "url": "https://reihoku-kumamoto.jp/kiji0031020/3_1020_shiryo1_reihoku1612.pdf#page=6"
+          }
+        ],
+        "checked_at": "2026-12-04T11:45:24+09:00"
+      }
     }
   ]
 }
