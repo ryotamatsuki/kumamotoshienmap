@@ -1,6 +1,8 @@
 {
   "region": "ehime",
-  "reference_at": "2026-09-25T16:11:00+09:00",
+  "reference_at": "2026-12-04T13:04:58+09:00",
+  "checked_at": "2026-12-04T13:12:31+09:00",
+  "rechecked_at": "2026-12-04T13:12:31+09:00",
   "entities": [
     {
       "entity": "上島町",
@@ -18,15 +20,29 @@
       "source_ids": [
         "ehime-proxy-discovery"
       ],
-      "evidence_note": "愛媛県9月24日12時版の市町支援一覧に現行支援を直接確認できず、個別一次情報でも9月24日時点のCURRENT根拠を今回確定できないためUNKNOWN。非掲載を終了とは推定しない。",
-      "checked_at": "2026-09-25T16:11:00+09:00",
-      "next_review_at": "2026-09-26T09:00:00+09:00",
-      "reason": "愛媛県9月24日12時版の市町支援一覧に現行支援を直接確認できず、個別一次情報でも9月24日時点のCURRENT根拠を今回確定できないためUNKNOWN。非掲載を終了とは推定しない。",
+      "evidence_note": "12月4日に送出主体名で公式情報を再探索。過去の支援・代理寄附、期間だけの記載から現在の実働・受付を推定しない。",
+      "checked_at": "2026-12-04T13:12:31+09:00",
+      "next_review_at": "2026-12-06T13:12:31+09:00",
+      "reason": "12月4日に送出主体名で公式情報を再探索。過去の支援・代理寄附、期間だけの記載から現在の実働・受付を推定しない。",
       "source_as_of": null,
       "sources_checked": [
         "ehime-proxy-discovery"
       ],
-      "rechecked_at": "2026-09-25T16:11:00+09:00"
+      "rechecked_at": "2026-12-04T13:12:31+09:00",
+      "previous_adjudication": {
+        "state": "UNKNOWN",
+        "checked_at": "2026-09-25T16:11:00+09:00",
+        "source_ids": [
+          "ehime-proxy-discovery"
+        ],
+        "evidence_note": "愛媛県9月24日12時版の市町支援一覧に現行支援を直接確認できず、個別一次情報でも9月24日時点のCURRENT根拠を今回確定できないためUNKNOWN。非掲載を終了とは推定しない。"
+      },
+      "search_evidence": {
+        "query": "\"上島町\" \"愛媛県\" \"熊本地震\" 2026 (災害支援代理寄附 OR 義援金 OR 代理寄附 OR 職員派遣) 公式",
+        "error": false,
+        "candidate_count": 4,
+        "retrievals": []
+      }
     },
     {
       "entity": "久万高原町",
@@ -34,7 +50,7 @@
       "municipality_type": "town",
       "kind": "basic_municipality_sender",
       "required": true,
-      "state": "CURRENT",
+      "state": "UNKNOWN",
       "support_types": [
         "愛媛県公表の市町支援"
       ],
@@ -44,16 +60,29 @@
       "source_ids": [
         "ehime-support-0924"
       ],
-      "evidence_note": "愛媛県9月24日12時版の市町支援一覧で支援実施を直接確認。",
-      "checked_at": "2026-09-25T16:11:00+09:00",
-      "next_review_at": "2026-09-26T09:00:00+09:00",
-      "reason": "愛媛県9月24日12時版の市町支援一覧で支援実施を直接確認。",
+      "evidence_note": "12月4日に送出主体名で公式情報を再探索。過去の支援・代理寄附、期間だけの記載から現在の実働・受付を推定しない。",
+      "checked_at": "2026-12-04T13:12:31+09:00",
+      "next_review_at": "2026-12-06T13:12:31+09:00",
+      "reason": "12月4日に送出主体名で公式情報を再探索。過去の支援・代理寄附、期間だけの記載から現在の実働・受付を推定しない。",
       "source_as_of": "2026-09-24T12:00:00+09:00",
       "sources_checked": [
         "ehime-support-0924"
       ],
-      "rechecked_at": "2026-09-25T16:11:00+09:00",
-      "current_evidence_type": "explicit_current_activity"
+      "rechecked_at": "2026-12-04T13:12:31+09:00",
+      "previous_adjudication": {
+        "state": "CURRENT",
+        "checked_at": "2026-09-25T16:11:00+09:00",
+        "source_ids": [
+          "ehime-support-0924"
+        ],
+        "evidence_note": "愛媛県9月24日12時版の市町支援一覧で支援実施を直接確認。"
+      },
+      "search_evidence": {
+        "query": "\"久万高原町\" \"愛媛県\" \"熊本地震\" 2026 (愛媛県公表の市町支援 OR 義援金 OR 代理寄附 OR 職員派遣) 公式",
+        "error": false,
+        "candidate_count": 4,
+        "retrievals": []
+      }
     },
     {
       "entity": "今治市",
@@ -63,24 +92,43 @@
       "required": true,
       "state": "CURRENT",
       "support_types": [
-        "愛媛県公表の市町支援"
+        "災害義援金の受付"
       ],
       "destinations": [
         "熊本県内"
       ],
       "source_ids": [
-        "ehime-support-0924"
+        "ehime-imabari-donation"
       ],
-      "evidence_note": "愛媛県9月24日12時版の市町支援一覧で支援実施を直接確認。",
-      "checked_at": "2026-09-25T16:11:00+09:00",
-      "next_review_at": "2026-09-26T09:00:00+09:00",
-      "current_evidence_type": "explicit_current_activity",
-      "source_as_of": "2026-09-24T12:00:00+09:00",
+      "evidence_note": "市の募金箱設置は2027年3月30日まで。日赤の受付期限は別。",
+      "checked_at": "2026-12-04T13:12:31+09:00",
+      "next_review_at": "2026-12-06T13:12:31+09:00",
+      "source_as_of": null,
       "sources_checked": [
-        "ehime-support-0924"
+        "ehime-imabari-donation"
       ],
-      "rechecked_at": "2026-09-25T16:11:00+09:00",
-      "reason": "愛媛県9月24日12時版の市町支援一覧で支援実施を直接確認。"
+      "rechecked_at": "2026-12-04T13:12:31+09:00",
+      "previous_adjudication": {
+        "state": "CURRENT",
+        "checked_at": "2026-09-25T16:11:00+09:00",
+        "source_ids": [
+          "ehime-support-0924"
+        ],
+        "evidence_note": "愛媛県9月24日12時版の市町支援一覧で支援実施を直接確認。"
+      },
+      "search_evidence": {
+        "query": "\"今治市\" \"愛媛県\" \"熊本地震\" 2026 (愛媛県公表の市町支援 OR 義援金 OR 代理寄附 OR 職員派遣) 公式",
+        "error": false,
+        "candidate_count": 5,
+        "retrievals": [
+          {
+            "url": "https://onmaku.jp/kumamoto-earthquake-donation/",
+            "status": 200,
+            "error": null
+          }
+        ]
+      },
+      "current_evidence_type": "active_collection_explicit"
     },
     {
       "entity": "伊予市",
@@ -90,24 +138,37 @@
       "required": true,
       "state": "CURRENT",
       "support_types": [
-        "愛媛県公表の市町支援"
+        "災害義援金の受付"
       ],
       "destinations": [
         "熊本県内"
       ],
       "source_ids": [
-        "ehime-support-0924"
+        "ehime-iyo-support"
       ],
-      "evidence_note": "愛媛県9月24日12時版の市町支援一覧で支援実施を直接確認。",
-      "checked_at": "2026-09-25T16:11:00+09:00",
-      "next_review_at": "2026-09-26T09:00:00+09:00",
-      "current_evidence_type": "explicit_current_activity",
-      "source_as_of": "2026-09-24T12:00:00+09:00",
+      "evidence_note": "市の義援金受付期間は2027年3月26日まで。",
+      "checked_at": "2026-12-04T13:12:31+09:00",
+      "next_review_at": "2026-12-06T13:12:31+09:00",
+      "source_as_of": null,
       "sources_checked": [
-        "ehime-support-0924"
+        "ehime-iyo-support"
       ],
-      "rechecked_at": "2026-09-25T16:11:00+09:00",
-      "reason": "愛媛県9月24日12時版の市町支援一覧で支援実施を直接確認。"
+      "rechecked_at": "2026-12-04T13:12:31+09:00",
+      "previous_adjudication": {
+        "state": "CURRENT",
+        "checked_at": "2026-09-25T16:11:00+09:00",
+        "source_ids": [
+          "ehime-support-0924"
+        ],
+        "evidence_note": "愛媛県9月24日12時版の市町支援一覧で支援実施を直接確認。"
+      },
+      "search_evidence": {
+        "query": "\"伊予市\" \"愛媛県\" \"熊本地震\" 2026 (愛媛県公表の市町支援 OR 義援金 OR 代理寄附 OR 職員派遣) 公式",
+        "error": false,
+        "candidate_count": 5,
+        "retrievals": []
+      },
+      "current_evidence_type": "active_collection_explicit"
     },
     {
       "entity": "伊方町",
@@ -125,15 +186,35 @@
       "source_ids": [
         "ehime-ikata-donation"
       ],
-      "evidence_note": "愛媛県9月24日12時版の市町支援一覧に現行支援を直接確認できず、個別一次情報でも9月24日時点のCURRENT根拠を今回確定できないためUNKNOWN。非掲載を終了とは推定しない。",
-      "checked_at": "2026-09-25T16:11:00+09:00",
-      "next_review_at": "2026-09-26T09:00:00+09:00",
+      "evidence_note": "12月4日に送出主体名で公式情報を再探索。過去の支援・代理寄附、期間だけの記載から現在の実働・受付を推定しない。",
+      "checked_at": "2026-12-04T13:12:31+09:00",
+      "next_review_at": "2026-12-06T13:12:31+09:00",
       "source_as_of": null,
       "sources_checked": [
         "ehime-ikata-donation"
       ],
-      "reason": "愛媛県9月24日12時版の市町支援一覧に現行支援を直接確認できず、個別一次情報でも9月24日時点のCURRENT根拠を今回確定できないためUNKNOWN。非掲載を終了とは推定しない。",
-      "rechecked_at": "2026-09-25T16:11:00+09:00"
+      "reason": "12月4日に送出主体名で公式情報を再探索。過去の支援・代理寄附、期間だけの記載から現在の実働・受付を推定しない。",
+      "rechecked_at": "2026-12-04T13:12:31+09:00",
+      "previous_adjudication": {
+        "state": "UNKNOWN",
+        "checked_at": "2026-09-25T16:11:00+09:00",
+        "source_ids": [
+          "ehime-ikata-donation"
+        ],
+        "evidence_note": "愛媛県9月24日12時版の市町支援一覧に現行支援を直接確認できず、個別一次情報でも9月24日時点のCURRENT根拠を今回確定できないためUNKNOWN。非掲載を終了とは推定しない。"
+      },
+      "search_evidence": {
+        "query": "\"伊方町\" \"愛媛県\" \"熊本地震\" 2026 (義援金 OR 義援金 OR 代理寄附 OR 職員派遣) 公式",
+        "error": false,
+        "candidate_count": 5,
+        "retrievals": [
+          {
+            "url": "https://ikata-shakyo.or.jp/%E4%BB%A4%E5%92%8C%EF%BC%98%E5%B9%B4%E7%86%8A%E6%9C%AC%E5%9C%B0%E9%9C%87%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6/",
+            "status": 200,
+            "error": null
+          }
+        ]
+      }
     },
     {
       "entity": "八幡浜市",
@@ -141,7 +222,7 @@
       "municipality_type": "city",
       "kind": "basic_municipality_sender",
       "required": true,
-      "state": "CURRENT",
+      "state": "UNKNOWN",
       "support_types": [
         "愛媛県公表の市町支援"
       ],
@@ -151,16 +232,29 @@
       "source_ids": [
         "ehime-support-0924"
       ],
-      "evidence_note": "愛媛県9月24日12時版の市町支援一覧で支援実施を直接確認。",
-      "checked_at": "2026-09-25T16:11:00+09:00",
-      "next_review_at": "2026-09-26T09:00:00+09:00",
-      "reason": "愛媛県9月24日12時版の市町支援一覧で支援実施を直接確認。",
+      "evidence_note": "12月4日に送出主体名で公式情報を再探索。過去の支援・代理寄附、期間だけの記載から現在の実働・受付を推定しない。",
+      "checked_at": "2026-12-04T13:12:31+09:00",
+      "next_review_at": "2026-12-06T13:12:31+09:00",
+      "reason": "12月4日に送出主体名で公式情報を再探索。過去の支援・代理寄附、期間だけの記載から現在の実働・受付を推定しない。",
       "source_as_of": "2026-09-24T12:00:00+09:00",
       "sources_checked": [
         "ehime-support-0924"
       ],
-      "rechecked_at": "2026-09-25T16:11:00+09:00",
-      "current_evidence_type": "explicit_current_activity"
+      "rechecked_at": "2026-12-04T13:12:31+09:00",
+      "previous_adjudication": {
+        "state": "CURRENT",
+        "checked_at": "2026-09-25T16:11:00+09:00",
+        "source_ids": [
+          "ehime-support-0924"
+        ],
+        "evidence_note": "愛媛県9月24日12時版の市町支援一覧で支援実施を直接確認。"
+      },
+      "search_evidence": {
+        "query": "\"八幡浜市\" \"愛媛県\" \"熊本地震\" 2026 (愛媛県公表の市町支援 OR 義援金 OR 代理寄附 OR 職員派遣) 公式",
+        "error": false,
+        "candidate_count": 5,
+        "retrievals": []
+      }
     },
     {
       "entity": "内子町",
@@ -170,24 +264,43 @@
       "required": true,
       "state": "CURRENT",
       "support_types": [
-        "愛媛県公表の市町支援"
+        "災害支援代理寄附"
       ],
       "destinations": [
-        "熊本県内"
+        "益城町"
       ],
       "source_ids": [
-        "ehime-support-0924"
+        "check-20261204-e536e71c914ec"
       ],
-      "evidence_note": "愛媛県9月24日12時版の市町支援一覧で支援実施を直接確認。",
-      "checked_at": "2026-09-25T16:11:00+09:00",
-      "next_review_at": "2026-09-26T09:00:00+09:00",
-      "source_as_of": "2026-09-24T12:00:00+09:00",
+      "evidence_note": "町公式が熊本地震のふるさと納税代理寄附受付を掲載。",
+      "checked_at": "2026-12-04T13:12:31+09:00",
+      "next_review_at": "2026-12-06T13:12:31+09:00",
+      "source_as_of": null,
       "sources_checked": [
-        "ehime-support-0924"
+        "check-20261204-e536e71c914ec"
       ],
-      "current_evidence_type": "explicit_current_activity",
-      "rechecked_at": "2026-09-25T16:11:00+09:00",
-      "reason": "愛媛県9月24日12時版の市町支援一覧で支援実施を直接確認。"
+      "rechecked_at": "2026-12-04T13:12:31+09:00",
+      "previous_adjudication": {
+        "state": "CURRENT",
+        "checked_at": "2026-09-25T16:11:00+09:00",
+        "source_ids": [
+          "ehime-support-0924"
+        ],
+        "evidence_note": "愛媛県9月24日12時版の市町支援一覧で支援実施を直接確認。"
+      },
+      "search_evidence": {
+        "query": "\"内子町\" \"愛媛県\" \"熊本地震\" 2026 (愛媛県公表の市町支援 OR 義援金 OR 代理寄附 OR 職員派遣) 公式",
+        "error": false,
+        "candidate_count": 5,
+        "retrievals": [
+          {
+            "url": "https://cms2021.town.uchiko.ehime.jp/soshiki/6/146981.html",
+            "status": null,
+            "error": "HTTP Error 503: Service Unavailable"
+          }
+        ]
+      },
+      "current_evidence_type": "active_collection_explicit"
     },
     {
       "entity": "四国中央市",
@@ -197,24 +310,37 @@
       "required": true,
       "state": "CURRENT",
       "support_types": [
-        "愛媛県公表の市町支援"
+        "災害義援金の受付"
       ],
       "destinations": [
         "熊本県内"
       ],
       "source_ids": [
-        "ehime-support-0924"
+        "check-20261204-9d0e552a3d2ab"
       ],
-      "evidence_note": "愛媛県9月24日12時版の市町支援一覧で支援実施を直接確認。",
-      "checked_at": "2026-09-25T16:11:00+09:00",
-      "next_review_at": "2026-09-26T09:00:00+09:00",
-      "current_evidence_type": "explicit_current_activity",
-      "source_as_of": "2026-09-24T12:00:00+09:00",
+      "evidence_note": "市公式の防災案内で受付中・期間延長と明示。",
+      "checked_at": "2026-12-04T13:12:31+09:00",
+      "next_review_at": "2026-12-06T13:12:31+09:00",
+      "source_as_of": null,
       "sources_checked": [
-        "ehime-support-0924"
+        "check-20261204-9d0e552a3d2ab"
       ],
-      "rechecked_at": "2026-09-25T16:11:00+09:00",
-      "reason": "愛媛県9月24日12時版の市町支援一覧で支援実施を直接確認。"
+      "rechecked_at": "2026-12-04T13:12:31+09:00",
+      "previous_adjudication": {
+        "state": "CURRENT",
+        "checked_at": "2026-09-25T16:11:00+09:00",
+        "source_ids": [
+          "ehime-support-0924"
+        ],
+        "evidence_note": "愛媛県9月24日12時版の市町支援一覧で支援実施を直接確認。"
+      },
+      "search_evidence": {
+        "query": "\"四国中央市\" \"愛媛県\" \"熊本地震\" 2026 (愛媛県公表の市町支援 OR 義援金 OR 代理寄附 OR 職員派遣) 公式",
+        "error": false,
+        "candidate_count": 5,
+        "retrievals": []
+      },
+      "current_evidence_type": "active_collection_explicit"
     },
     {
       "entity": "大洲市",
@@ -224,24 +350,48 @@
       "required": true,
       "state": "CURRENT",
       "support_types": [
-        "愛媛県公表の市町支援"
+        "災害義援金の受付"
       ],
       "destinations": [
         "熊本県内"
       ],
       "source_ids": [
-        "ehime-support-0924"
+        "check-20261204-1f075b1a40700"
       ],
-      "evidence_note": "愛媛県9月24日12時版の市町支援一覧で支援実施を直接確認。",
-      "checked_at": "2026-09-25T16:11:00+09:00",
-      "next_review_at": "2026-09-26T09:00:00+09:00",
-      "current_evidence_type": "explicit_current_activity",
-      "source_as_of": "2026-09-24T12:00:00+09:00",
+      "evidence_note": "市の地震支援状況ページで義援金箱を設置していると明示。",
+      "checked_at": "2026-12-04T13:12:31+09:00",
+      "next_review_at": "2026-12-06T13:12:31+09:00",
+      "source_as_of": null,
       "sources_checked": [
-        "ehime-support-0924"
+        "check-20261204-1f075b1a40700"
       ],
-      "rechecked_at": "2026-09-25T16:11:00+09:00",
-      "reason": "愛媛県9月24日12時版の市町支援一覧で支援実施を直接確認。"
+      "rechecked_at": "2026-12-04T13:12:31+09:00",
+      "previous_adjudication": {
+        "state": "CURRENT",
+        "checked_at": "2026-09-25T16:11:00+09:00",
+        "source_ids": [
+          "ehime-support-0924"
+        ],
+        "evidence_note": "愛媛県9月24日12時版の市町支援一覧で支援実施を直接確認。"
+      },
+      "search_evidence": {
+        "query": "\"大洲市\" \"愛媛県\" \"熊本地震\" 2026 (愛媛県公表の市町支援 OR 義援金 OR 代理寄附 OR 職員派遣) 公式",
+        "error": false,
+        "candidate_count": 5,
+        "retrievals": [
+          {
+            "url": "https://www.city.ozu.ehime.jp/soshiki/syakaifukushi/74478.html",
+            "status": null,
+            "error": "HTTP Error 404: Not Found"
+          },
+          {
+            "url": "https://www.city.ozu.ehime.jp/soshiki/kikakujoho/74527.html",
+            "status": 200,
+            "error": null
+          }
+        ]
+      },
+      "current_evidence_type": "active_collection_explicit"
     },
     {
       "entity": "宇和島市",
@@ -249,7 +399,7 @@
       "municipality_type": "city",
       "kind": "basic_municipality_sender",
       "required": true,
-      "state": "CURRENT",
+      "state": "UNKNOWN",
       "support_types": [
         "愛媛県公表の市町支援"
       ],
@@ -259,16 +409,29 @@
       "source_ids": [
         "ehime-support-0924"
       ],
-      "evidence_note": "愛媛県9月24日12時版の市町支援一覧で支援実施を直接確認。",
-      "checked_at": "2026-09-25T16:11:00+09:00",
-      "next_review_at": "2026-09-26T09:00:00+09:00",
-      "reason": "愛媛県9月24日12時版の市町支援一覧で支援実施を直接確認。",
+      "evidence_note": "12月4日に送出主体名で公式情報を再探索。過去の支援・代理寄附、期間だけの記載から現在の実働・受付を推定しない。",
+      "checked_at": "2026-12-04T13:12:31+09:00",
+      "next_review_at": "2026-12-06T13:12:31+09:00",
+      "reason": "12月4日に送出主体名で公式情報を再探索。過去の支援・代理寄附、期間だけの記載から現在の実働・受付を推定しない。",
       "source_as_of": "2026-09-24T12:00:00+09:00",
       "sources_checked": [
         "ehime-support-0924"
       ],
-      "rechecked_at": "2026-09-25T16:11:00+09:00",
-      "current_evidence_type": "explicit_current_activity"
+      "rechecked_at": "2026-12-04T13:12:31+09:00",
+      "previous_adjudication": {
+        "state": "CURRENT",
+        "checked_at": "2026-09-25T16:11:00+09:00",
+        "source_ids": [
+          "ehime-support-0924"
+        ],
+        "evidence_note": "愛媛県9月24日12時版の市町支援一覧で支援実施を直接確認。"
+      },
+      "search_evidence": {
+        "query": "\"宇和島市\" \"愛媛県\" \"熊本地震\" 2026 (愛媛県公表の市町支援 OR 義援金 OR 代理寄附 OR 職員派遣) 公式",
+        "error": false,
+        "candidate_count": 5,
+        "retrievals": []
+      }
     },
     {
       "entity": "愛南町",
@@ -286,15 +449,29 @@
       "source_ids": [
         "ehime-ainan-listing"
       ],
-      "evidence_note": "愛媛県9月24日12時版の市町支援一覧に現行支援を直接確認できず、個別一次情報でも9月24日時点のCURRENT根拠を今回確定できないためUNKNOWN。非掲載を終了とは推定しない。",
-      "checked_at": "2026-09-25T16:11:00+09:00",
-      "next_review_at": "2026-09-26T09:00:00+09:00",
-      "reason": "愛媛県9月24日12時版の市町支援一覧に現行支援を直接確認できず、個別一次情報でも9月24日時点のCURRENT根拠を今回確定できないためUNKNOWN。非掲載を終了とは推定しない。",
+      "evidence_note": "12月4日に送出主体名で公式情報を再探索。過去の支援・代理寄附、期間だけの記載から現在の実働・受付を推定しない。",
+      "checked_at": "2026-12-04T13:12:31+09:00",
+      "next_review_at": "2026-12-06T13:12:31+09:00",
+      "reason": "12月4日に送出主体名で公式情報を再探索。過去の支援・代理寄附、期間だけの記載から現在の実働・受付を推定しない。",
       "source_as_of": null,
       "sources_checked": [
         "ehime-ainan-listing"
       ],
-      "rechecked_at": "2026-09-25T16:11:00+09:00"
+      "rechecked_at": "2026-12-04T13:12:31+09:00",
+      "previous_adjudication": {
+        "state": "UNKNOWN",
+        "checked_at": "2026-09-25T16:11:00+09:00",
+        "source_ids": [
+          "ehime-ainan-listing"
+        ],
+        "evidence_note": "愛媛県9月24日12時版の市町支援一覧に現行支援を直接確認できず、個別一次情報でも9月24日時点のCURRENT根拠を今回確定できないためUNKNOWN。非掲載を終了とは推定しない。"
+      },
+      "search_evidence": {
+        "query": "\"愛南町\" \"愛媛県\" \"熊本地震\" 2026 (義援金 OR 義援金 OR 代理寄附 OR 職員派遣) 公式",
+        "error": false,
+        "candidate_count": 5,
+        "retrievals": []
+      }
     },
     {
       "entity": "新居浜市",
@@ -304,24 +481,43 @@
       "required": true,
       "state": "CURRENT",
       "support_types": [
-        "愛媛県公表の市町支援"
+        "災害義援金の受付"
       ],
       "destinations": [
         "熊本県内"
       ],
       "source_ids": [
-        "ehime-support-0924"
+        "ehime-niihama-donation-0825"
       ],
-      "evidence_note": "愛媛県9月24日12時版の市町支援一覧で支援実施を直接確認。",
-      "checked_at": "2026-09-25T16:11:00+09:00",
-      "next_review_at": "2026-09-26T09:00:00+09:00",
-      "source_as_of": "2026-09-24T12:00:00+09:00",
+      "evidence_note": "市本庁に義援金募金箱を設置していますと公表。",
+      "checked_at": "2026-12-04T13:12:31+09:00",
+      "next_review_at": "2026-12-06T13:12:31+09:00",
+      "source_as_of": null,
       "sources_checked": [
-        "ehime-support-0924"
+        "ehime-niihama-donation-0825"
       ],
-      "current_evidence_type": "explicit_current_activity",
-      "rechecked_at": "2026-09-25T16:11:00+09:00",
-      "reason": "愛媛県9月24日12時版の市町支援一覧で支援実施を直接確認。"
+      "rechecked_at": "2026-12-04T13:12:31+09:00",
+      "previous_adjudication": {
+        "state": "CURRENT",
+        "checked_at": "2026-09-25T16:11:00+09:00",
+        "source_ids": [
+          "ehime-support-0924"
+        ],
+        "evidence_note": "愛媛県9月24日12時版の市町支援一覧で支援実施を直接確認。"
+      },
+      "search_evidence": {
+        "query": "\"新居浜市\" \"愛媛県\" \"熊本地震\" 2026 (愛媛県公表の市町支援 OR 義援金 OR 代理寄附 OR 職員派遣) 公式",
+        "error": false,
+        "candidate_count": 5,
+        "retrievals": [
+          {
+            "url": "https://www.city.niihama.lg.jp/soshiki/kikikanri/notogiennkinn.html",
+            "status": 200,
+            "error": null
+          }
+        ]
+      },
+      "current_evidence_type": "active_collection_explicit"
     },
     {
       "entity": "東温市",
@@ -331,24 +527,58 @@
       "required": true,
       "state": "CURRENT",
       "support_types": [
-        "愛媛県公表の市町支援"
+        "災害義援金の受付"
       ],
       "destinations": [
         "熊本県内"
       ],
       "source_ids": [
-        "ehime-support-0924"
+        "check-20261204-f0c505d58aa05"
       ],
-      "evidence_note": "愛媛県9月24日12時版の市町支援一覧で支援実施を直接確認。",
-      "checked_at": "2026-09-25T16:11:00+09:00",
-      "next_review_at": "2026-09-26T09:00:00+09:00",
-      "source_as_of": "2026-09-24T12:00:00+09:00",
+      "evidence_note": "市窓口の令和8年熊本地震災害義援金受付を掲載、2027年3月24日まで。",
+      "checked_at": "2026-12-04T13:12:31+09:00",
+      "next_review_at": "2026-12-06T13:12:31+09:00",
+      "source_as_of": null,
       "sources_checked": [
-        "ehime-support-0924"
+        "check-20261204-f0c505d58aa05"
       ],
-      "rechecked_at": "2026-09-25T16:11:00+09:00",
-      "current_evidence_type": "explicit_current_activity",
-      "reason": "愛媛県9月24日12時版の市町支援一覧で支援実施を直接確認。"
+      "rechecked_at": "2026-12-04T13:12:31+09:00",
+      "previous_adjudication": {
+        "state": "CURRENT",
+        "checked_at": "2026-09-25T16:11:00+09:00",
+        "source_ids": [
+          "ehime-support-0924"
+        ],
+        "evidence_note": "愛媛県9月24日12時版の市町支援一覧で支援実施を直接確認。"
+      },
+      "search_evidence": {
+        "query": "\"東温市\" \"愛媛県\" \"熊本地震\" 2026 (愛媛県公表の市町支援 OR 義援金 OR 代理寄附 OR 職員派遣) 公式",
+        "error": false,
+        "candidate_count": 5,
+        "retrievals": [
+          {
+            "url": "https://www.city.toon.ehime.jp/soshiki/8/14509.html",
+            "status": 200,
+            "error": null
+          }
+        ]
+      },
+      "current_evidence_type": "active_collection_explicit",
+      "other_verified_activity": [
+        {
+          "state": "PLANNED",
+          "support_types": [
+            "住家被害認定調査の対口支援"
+          ],
+          "destinations": [
+            "氷川町"
+          ],
+          "source_ids": [
+            "ehime-toon-dispatch"
+          ],
+          "evidence_note": "12月2日～11日の派遣・激励式等の市公式公表。派遣期間及び式の記載だけで12月4日現地実働を確定しない。"
+        }
+      ]
     },
     {
       "entity": "松前町",
@@ -358,24 +588,43 @@
       "required": true,
       "state": "CURRENT",
       "support_types": [
-        "愛媛県公表の市町支援"
+        "災害義援金の受付"
       ],
       "destinations": [
         "熊本県内"
       ],
       "source_ids": [
-        "ehime-support-0924"
+        "ehime-masaki-donation"
       ],
-      "evidence_note": "愛媛県9月24日12時版の市町支援一覧で支援実施を直接確認。",
-      "checked_at": "2026-09-25T16:11:00+09:00",
-      "next_review_at": "2026-09-26T09:00:00+09:00",
-      "current_evidence_type": "explicit_current_activity",
-      "source_as_of": "2026-09-24T12:00:00+09:00",
+      "evidence_note": "町本庁・公民館で義援金を受付。公式ページ上の予定期限は2027年3月19日。",
+      "checked_at": "2026-12-04T13:12:31+09:00",
+      "next_review_at": "2026-12-06T13:12:31+09:00",
+      "source_as_of": null,
       "sources_checked": [
-        "ehime-support-0924"
+        "ehime-masaki-donation"
       ],
-      "rechecked_at": "2026-09-25T16:11:00+09:00",
-      "reason": "愛媛県9月24日12時版の市町支援一覧で支援実施を直接確認。"
+      "rechecked_at": "2026-12-04T13:12:31+09:00",
+      "previous_adjudication": {
+        "state": "CURRENT",
+        "checked_at": "2026-09-25T16:11:00+09:00",
+        "source_ids": [
+          "ehime-support-0924"
+        ],
+        "evidence_note": "愛媛県9月24日12時版の市町支援一覧で支援実施を直接確認。"
+      },
+      "search_evidence": {
+        "query": "\"松前町\" \"愛媛県\" \"熊本地震\" 2026 (愛媛県公表の市町支援 OR 義援金 OR 代理寄附 OR 職員派遣) 公式",
+        "error": false,
+        "candidate_count": 5,
+        "retrievals": [
+          {
+            "url": "https://www.town.masaki.ehime.jp/soshiki/2/36255.html",
+            "status": 200,
+            "error": null
+          }
+        ]
+      },
+      "current_evidence_type": "active_collection_explicit"
     },
     {
       "entity": "松山市",
@@ -385,24 +634,53 @@
       "required": true,
       "state": "CURRENT",
       "support_types": [
-        "愛媛県公表の市町支援"
+        "災害義援金の受付"
       ],
       "destinations": [
         "熊本県内"
       ],
       "source_ids": [
-        "ehime-support-0924"
+        "check-20261204-9167246486187"
       ],
-      "evidence_note": "愛媛県9月24日12時版の市町支援一覧で支援実施を直接確認。",
-      "checked_at": "2026-09-25T16:11:00+09:00",
-      "next_review_at": "2026-09-26T09:00:00+09:00",
-      "current_evidence_type": "explicit_current_activity",
-      "source_as_of": "2026-09-24T12:00:00+09:00",
+      "evidence_note": "市の義援金募集を2027年3月31日まで延長。",
+      "checked_at": "2026-12-04T13:12:31+09:00",
+      "next_review_at": "2026-12-06T13:12:31+09:00",
+      "source_as_of": null,
       "sources_checked": [
-        "ehime-support-0924"
+        "check-20261204-9167246486187"
       ],
-      "rechecked_at": "2026-09-25T16:11:00+09:00",
-      "reason": "愛媛県9月24日12時版の市町支援一覧で支援実施を直接確認。"
+      "rechecked_at": "2026-12-04T13:12:31+09:00",
+      "previous_adjudication": {
+        "state": "CURRENT",
+        "checked_at": "2026-09-25T16:11:00+09:00",
+        "source_ids": [
+          "ehime-support-0924"
+        ],
+        "evidence_note": "愛媛県9月24日12時版の市町支援一覧で支援実施を直接確認。"
+      },
+      "search_evidence": {
+        "query": "\"松山市\" \"愛媛県\" \"熊本地震\" 2026 (愛媛県公表の市町支援 OR 義援金 OR 代理寄附 OR 職員派遣) 公式",
+        "error": false,
+        "candidate_count": 5,
+        "retrievals": [
+          {
+            "url": "https://www.city.matsuyama.ehime.jp/bosyu/kumamotojishinn.html",
+            "status": 200,
+            "error": null
+          },
+          {
+            "url": "https://www.city.matsuyama.ehime.jp/kurashi/bosai/bousai/kouhou/r8kumamoto/kumamotohaken.html",
+            "status": 200,
+            "error": null
+          },
+          {
+            "url": "https://www.city.matsuyama.ehime.jp/wagamachi/detail/3798.html",
+            "status": 200,
+            "error": null
+          }
+        ]
+      },
+      "current_evidence_type": "active_collection_explicit"
     },
     {
       "entity": "松野町",
@@ -410,7 +688,7 @@
       "municipality_type": "town",
       "kind": "basic_municipality_sender",
       "required": true,
-      "state": "CURRENT",
+      "state": "UNKNOWN",
       "support_types": [
         "愛媛県公表の市町支援"
       ],
@@ -420,16 +698,29 @@
       "source_ids": [
         "ehime-support-0924"
       ],
-      "evidence_note": "愛媛県9月24日12時版の市町支援一覧で支援実施を直接確認。",
-      "checked_at": "2026-09-25T16:11:00+09:00",
-      "next_review_at": "2026-09-26T09:00:00+09:00",
-      "reason": "愛媛県9月24日12時版の市町支援一覧で支援実施を直接確認。",
+      "evidence_note": "12月4日に送出主体名で公式情報を再探索。過去の支援・代理寄附、期間だけの記載から現在の実働・受付を推定しない。",
+      "checked_at": "2026-12-04T13:12:31+09:00",
+      "next_review_at": "2026-12-06T13:12:31+09:00",
+      "reason": "12月4日に送出主体名で公式情報を再探索。過去の支援・代理寄附、期間だけの記載から現在の実働・受付を推定しない。",
       "source_as_of": "2026-09-24T12:00:00+09:00",
       "sources_checked": [
         "ehime-support-0924"
       ],
-      "rechecked_at": "2026-09-25T16:11:00+09:00",
-      "current_evidence_type": "explicit_current_activity"
+      "rechecked_at": "2026-12-04T13:12:31+09:00",
+      "previous_adjudication": {
+        "state": "CURRENT",
+        "checked_at": "2026-09-25T16:11:00+09:00",
+        "source_ids": [
+          "ehime-support-0924"
+        ],
+        "evidence_note": "愛媛県9月24日12時版の市町支援一覧で支援実施を直接確認。"
+      },
+      "search_evidence": {
+        "query": "\"松野町\" \"愛媛県\" \"熊本地震\" 2026 (愛媛県公表の市町支援 OR 義援金 OR 代理寄附 OR 職員派遣) 公式",
+        "error": false,
+        "candidate_count": 5,
+        "retrievals": []
+      }
     },
     {
       "entity": "砥部町",
@@ -439,7 +730,7 @@
       "required": true,
       "state": "CURRENT",
       "support_types": [
-        "義援金"
+        "災害義援金の受付"
       ],
       "destinations": [
         "熊本県内"
@@ -447,16 +738,35 @@
       "source_ids": [
         "ehime-tobe-donation-current"
       ],
-      "evidence_note": "砥部町公式で熊本地震義援金を10月23日まで受け付けており、9月24日時点で現行受付を直接確認。",
-      "checked_at": "2026-09-25T16:11:00+09:00",
-      "next_review_at": "2026-09-26T09:00:00+09:00",
-      "current_evidence_type": "active_collection_explicit",
-      "source_as_of": "2026-07-31T00:00:00+09:00",
+      "evidence_note": "町の義援金募金箱を設置している旨を掲載。予定期限は2027年3月24日。",
+      "checked_at": "2026-12-04T13:12:31+09:00",
+      "next_review_at": "2026-12-06T13:12:31+09:00",
+      "source_as_of": null,
       "sources_checked": [
         "ehime-tobe-donation-current"
       ],
-      "rechecked_at": "2026-09-25T16:11:00+09:00",
-      "reason": "砥部町公式で熊本地震義援金を10月23日まで受け付けており、9月24日時点で現行受付を直接確認。"
+      "rechecked_at": "2026-12-04T13:12:31+09:00",
+      "previous_adjudication": {
+        "state": "CURRENT",
+        "checked_at": "2026-09-25T16:11:00+09:00",
+        "source_ids": [
+          "ehime-tobe-donation-current"
+        ],
+        "evidence_note": "砥部町公式で熊本地震義援金を10月23日まで受け付けており、9月24日時点で現行受付を直接確認。"
+      },
+      "search_evidence": {
+        "query": "\"砥部町\" \"愛媛県\" \"熊本地震\" 2026 (義援金 OR 義援金 OR 代理寄附 OR 職員派遣) 公式",
+        "error": false,
+        "candidate_count": 5,
+        "retrievals": [
+          {
+            "url": "https://www.town.tobe.ehime.jp/kurashi_tetsuzuki/sumai_machizukuri/6/5724.html",
+            "status": 200,
+            "error": null
+          }
+        ]
+      },
+      "current_evidence_type": "active_collection_explicit"
     },
     {
       "entity": "西予市",
@@ -466,24 +776,37 @@
       "required": true,
       "state": "CURRENT",
       "support_types": [
-        "愛媛県公表の市町支援"
+        "災害支援代理寄附"
       ],
       "destinations": [
         "熊本県内"
       ],
       "source_ids": [
-        "ehime-support-0924"
+        "check-20261204-33d3734014b90"
       ],
-      "evidence_note": "愛媛県9月24日12時版の市町支援一覧で支援実施を直接確認。",
-      "checked_at": "2026-09-25T16:11:00+09:00",
-      "next_review_at": "2026-09-26T09:00:00+09:00",
-      "reason": "愛媛県9月24日12時版の市町支援一覧で支援実施を直接確認。",
-      "source_as_of": "2026-09-24T12:00:00+09:00",
+      "evidence_note": "市公式サイトで災害代理寄附受付中と掲載。",
+      "checked_at": "2026-12-04T13:12:31+09:00",
+      "next_review_at": "2026-12-06T13:12:31+09:00",
+      "source_as_of": null,
       "sources_checked": [
-        "ehime-support-0924"
+        "check-20261204-33d3734014b90"
       ],
-      "rechecked_at": "2026-09-25T16:11:00+09:00",
-      "current_evidence_type": "explicit_current_activity"
+      "rechecked_at": "2026-12-04T13:12:31+09:00",
+      "previous_adjudication": {
+        "state": "CURRENT",
+        "checked_at": "2026-09-25T16:11:00+09:00",
+        "source_ids": [
+          "ehime-support-0924"
+        ],
+        "evidence_note": "愛媛県9月24日12時版の市町支援一覧で支援実施を直接確認。"
+      },
+      "search_evidence": {
+        "query": "\"西予市\" \"愛媛県\" \"熊本地震\" 2026 (愛媛県公表の市町支援 OR 義援金 OR 代理寄附 OR 職員派遣) 公式",
+        "error": false,
+        "candidate_count": 4,
+        "retrievals": []
+      },
+      "current_evidence_type": "active_collection_explicit"
     },
     {
       "entity": "西条市",
@@ -491,26 +814,44 @@
       "municipality_type": "city",
       "kind": "basic_municipality_sender",
       "required": true,
-      "state": "CURRENT",
+      "state": "PLANNED",
       "support_types": [
-        "愛媛県公表の市町支援"
+        "住家被害認定調査の対口支援"
       ],
       "destinations": [
-        "熊本県内"
+        "氷川町"
       ],
       "source_ids": [
-        "ehime-support-0924"
+        "check-20261204-9ab9eeedcf107"
       ],
-      "evidence_note": "愛媛県9月24日12時版の市町支援一覧で支援実施を直接確認。",
-      "checked_at": "2026-09-25T16:11:00+09:00",
-      "next_review_at": "2026-09-26T09:00:00+09:00",
-      "source_as_of": "2026-09-24T12:00:00+09:00",
+      "evidence_note": "12月2日～11日の派遣・激励式等の市公式公表。派遣期間及び式の記載だけで12月4日現地実働を確定しない。",
+      "checked_at": "2026-12-04T13:12:31+09:00",
+      "next_review_at": "2026-12-06T13:12:31+09:00",
+      "source_as_of": null,
       "sources_checked": [
-        "ehime-support-0924"
+        "check-20261204-9ab9eeedcf107"
       ],
-      "current_evidence_type": "explicit_current_activity",
-      "rechecked_at": "2026-09-25T16:11:00+09:00",
-      "reason": "愛媛県9月24日12時版の市町支援一覧で支援実施を直接確認。"
+      "rechecked_at": "2026-12-04T13:12:31+09:00",
+      "previous_adjudication": {
+        "state": "CURRENT",
+        "checked_at": "2026-09-25T16:11:00+09:00",
+        "source_ids": [
+          "ehime-support-0924"
+        ],
+        "evidence_note": "愛媛県9月24日12時版の市町支援一覧で支援実施を直接確認。"
+      },
+      "search_evidence": {
+        "query": "\"西条市\" \"愛媛県\" \"熊本地震\" 2026 (愛媛県公表の市町支援 OR 義援金 OR 代理寄附 OR 職員派遣) 公式",
+        "error": false,
+        "candidate_count": 4,
+        "retrievals": [
+          {
+            "url": "https://www.city.saijo.ehime.jp/soshiki/chiikishinko/sagi.html",
+            "status": 200,
+            "error": null
+          }
+        ]
+      }
     },
     {
       "entity": "鬼北町",
@@ -518,7 +859,7 @@
       "municipality_type": "town",
       "kind": "basic_municipality_sender",
       "required": true,
-      "state": "CURRENT",
+      "state": "UNKNOWN",
       "support_types": [
         "愛媛県公表の市町支援"
       ],
@@ -528,18 +869,29 @@
       "source_ids": [
         "ehime-support-0924"
       ],
-      "evidence_note": "愛媛県9月24日12時版の市町支援一覧で支援実施を直接確認。",
-      "checked_at": "2026-09-25T16:11:00+09:00",
-      "next_review_at": "2026-09-26T09:00:00+09:00",
-      "current_evidence_type": "explicit_current_activity",
+      "evidence_note": "12月4日に送出主体名で公式情報を再探索。過去の支援・代理寄附、期間だけの記載から現在の実働・受付を推定しない。",
+      "checked_at": "2026-12-04T13:12:31+09:00",
+      "next_review_at": "2026-12-06T13:12:31+09:00",
       "source_as_of": "2026-09-24T12:00:00+09:00",
       "sources_checked": [
         "ehime-support-0924"
       ],
-      "rechecked_at": "2026-09-25T16:11:00+09:00",
-      "reason": "愛媛県9月24日12時版の市町支援一覧で支援実施を直接確認。"
+      "rechecked_at": "2026-12-04T13:12:31+09:00",
+      "reason": "12月4日に送出主体名で公式情報を再探索。過去の支援・代理寄附、期間だけの記載から現在の実働・受付を推定しない。",
+      "previous_adjudication": {
+        "state": "CURRENT",
+        "checked_at": "2026-09-25T16:11:00+09:00",
+        "source_ids": [
+          "ehime-support-0924"
+        ],
+        "evidence_note": "愛媛県9月24日12時版の市町支援一覧で支援実施を直接確認。"
+      },
+      "search_evidence": {
+        "query": "\"鬼北町\" \"愛媛県\" \"熊本地震\" 2026 (愛媛県公表の市町支援 OR 義援金 OR 代理寄附 OR 職員派遣) 公式",
+        "error": false,
+        "candidate_count": 5,
+        "retrievals": []
+      }
     }
-  ],
-  "checked_at": "2026-09-25T16:11:00+09:00",
-  "rechecked_at": "2026-09-25T16:11:00+09:00"
+  ]
 }

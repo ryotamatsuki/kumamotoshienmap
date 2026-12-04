@@ -2141,6 +2141,7 @@
   "blocking_unresolved": [],
   "field_review": {
     "document": "operations/drafts/municipal-provider-review-20261204.json",
-    "recipient_scope_closure": "PENDING"
+    "recipient_scope_closure": "REVIEWED",
+    "recipient_coverage_file": "operations/audits/recipient-coverage-20261204-1107.json"
   }
 }

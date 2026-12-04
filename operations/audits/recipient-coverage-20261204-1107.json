@@ -1,0 +1,4353 @@
+{
+  "reference_at": "2026-12-04T13:04:58+09:00",
+  "checked_at": "2026-12-04T13:09:51+09:00",
+  "coverage": {
+    "municipalities": 45,
+    "social_welfare_councils": 45,
+    "community_centers": 12,
+    "disaster_relief_act": 21,
+    "municipality_source_urls_examined": 204
+  },
+  "sources": [
+    {
+      "source_id": "kumamoto-report74-p3",
+      "publisher": "熊本県",
+      "url": "https://www.pref.kumamoto.jp/uploaded/life/285806_922804_misc.pdf#page=3"
+    },
+    {
+      "source_id": "kumamoto-livelihood",
+      "publisher": "熊本県",
+      "url": "https://www.pref.kumamoto.jp/soshiki/27/276299.html"
+    },
+    {
+      "source_id": "kumamoto-emergency-repair",
+      "publisher": "熊本県",
+      "url": "https://www.pref.kumamoto.jp/soshiki/27/275109.html"
+    },
+    {
+      "source_id": "kumamoto-building-housing",
+      "publisher": "熊本県",
+      "url": "https://www.pref.kumamoto.jp/soshiki/117/275490.html"
+    },
+    {
+      "source_id": "kumamoto-recovery-p6",
+      "publisher": "熊本県",
+      "url": "https://www.pref.kumamoto.jp/uploaded/life/285654_922183_misc.pdf#page=6"
+    },
+    {
+      "source_id": "kumamoto-volunteer-coverage",
+      "publisher": "熊本県",
+      "url": "https://www.pref.kumamoto.jp/soshiki/27/275523.html"
+    },
+    {
+      "source_id": "kumamoto-social-council-directory",
+      "publisher": "熊本県社会福祉協議会",
+      "url": "https://www.fukushi-kumamoto.or.jp/files/libs/8564/202607240837589098.pdf"
+    },
+    {
+      "source_id": "cabinet-nov13-p19",
+      "publisher": "防災庁・文部科学省",
+      "url": "https://www.bousai.go.jp/updates/r8kumamoto_jishin/pdf/hukkyuhonbu_dai2kai.pdf#page=19"
+    },
+    {
+      "source_id": "cabinet-nov13-p12",
+      "publisher": "防災庁・農林水産省",
+      "url": "https://www.bousai.go.jp/updates/r8kumamoto_jishin/pdf/hukkyuhonbu_dai2kai.pdf#page=12"
+    },
+    {
+      "source_id": "repository-municipal-review",
+      "publisher": "監査台帳",
+      "url": "https://github.com/ryotamatsuki/kumamotoshienmap/blob/main/municipal-support-audit.json"
+    },
+    {
+      "source_id": "kumamoto-recovery-index",
+      "publisher": "熊本県",
+      "url": "https://www.pref.kumamoto.jp/soshiki/5/278881.html"
+    },
+    {
+      "source_id": "env-waste-summary",
+      "publisher": "環境省",
+      "url": "https://www.env.go.jp/saigai/kumamoto_earthquake_202607/index.html"
+    },
+    {
+      "source_id": "kumamoto-business-restart",
+      "publisher": "熊本県",
+      "url": "https://www.pref.kumamoto.jp/soshiki/61/280961.html"
+    }
+  ],
+  "municipalities": [
+    {
+      "entity": "熊本市",
+      "social_welfare_council": "熊本市社会福祉協議会",
+      "checked_at": "2026-12-04T13:09:51+09:00",
+      "official_homepage": "http://www.city.kumamoto.jp/",
+      "individual_query": "熊本市 公式 令和8年熊本地震 受援 生活再建 仮設住宅 支援 災害ボランティア 2026 11月 12月",
+      "sources_checked": [
+        {
+          "url": "https://www.city.kumamoto.jp/kiji00372110/index.html",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.city.kumamoto.jp/kiji00372846/index.html",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.city.kumamoto.jp/kiji00372342/index.html",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.city.kumamoto.jp/kiji00372590/index.html",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.city.kumamoto.jp/kiji00372166/index.html",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.city.kumamoto.jp/list04670.html",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.city.kumamoto.jp/kiji00372110/",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.city.kumamoto.jp/kiji00372515/index.html",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.city.kumamoto.jp/bousai/kiji00372460/",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.city.kumamoto.jp/kiji00372248/",
+          "status": 200,
+          "error": null
+        }
+      ],
+      "local_notices": [],
+      "facets": {
+        "damage_and_evacuation": {
+          "state": "OBSERVED",
+          "note": "県第74報の市町村別集計。避難者0人・避難所0か所、住家被害29531棟。",
+          "source_ids": [
+            "kumamoto-report74-p3"
+          ]
+        },
+        "certification_and_livelihood": {
+          "state": "AVAILABLE",
+          "note": "被災者生活再建支援法の県全域適用。県資料の市町村窓口一覧に掲載。",
+          "source_ids": [
+            "kumamoto-livelihood"
+          ]
+        },
+        "housing": {
+          "state": "AVAILABLE",
+          "note": "災害救助法の適用あり。県の仮設住宅整備資料に建設型の進捗を掲載。",
+          "source_ids": [
+            "kumamoto-emergency-repair",
+            "kumamoto-building-housing"
+          ]
+        },
+        "community_recovery": {
+          "state": "CURRENT",
+          "note": "直営（熊本市社協・NPOバルビーへの一部委託を含む）として地域支え合いセンターを設置し、見守り等を実施。",
+          "source_ids": [
+            "kumamoto-recovery-p6"
+          ]
+        },
+        "social_welfare_and_volunteers": {
+          "state": "HISTORICAL",
+          "note": "閉所。募集終了",
+          "source_ids": [
+            "kumamoto-volunteer-coverage"
+          ]
+        },
+        "staff_dispatch": {
+          "state": "PARTIALLY_CONFIRMED",
+          "note": "他自治体の派遣・実績は分野別の派遣元監査を参照。",
+          "source_ids": [
+            "cabinet-nov13-p19",
+            "repository-municipal-review"
+          ]
+        },
+        "essential_services_and_debris": {
+          "state": "UNKNOWN",
+          "note": "県の復旧復興資料と環境省の公費解体支援資料を確認。個別市町村の12月4日現在の給水・公費解体処理数は県全体・過去集計から推定しない。",
+          "source_ids": [
+            "kumamoto-recovery-index",
+            "env-waste-summary"
+          ]
+        },
+        "agriculture_and_business": {
+          "state": "AVAILABLE",
+          "note": "県の事業者再出発支援制度の適用条件を確認。自治体別の利用実績は未確認。",
+          "source_ids": [
+            "kumamoto-business-restart"
+          ]
+        }
+      }
+    },
+    {
+      "entity": "宇土市",
+      "social_welfare_council": "宇土市社会福祉協議会",
+      "checked_at": "2026-12-04T13:09:51+09:00",
+      "official_homepage": "https://www.city.uto.lg.jp/",
+      "individual_query": "宇土市 公式 令和8年熊本地震 受援 生活再建 仮設住宅 支援 災害ボランティア 2026 11月 12月",
+      "sources_checked": [
+        {
+          "url": "https://www.city.uto.lg.jp/",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.city.uto.lg.jp/article/view/1307/17571.html",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.city.uto.lg.jp/article/view/1310/17418.html",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.city.uto.lg.jp/article/view/1307/16892.html",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.city.uto.lg.jp/article/view/1310/16359.html",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.city.uto.lg.jp/article/view/1229/1368.html",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.city.uto.lg.jp/article/view/1014/16416.html",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.city.uto.lg.jp/article/view/1018/17571.html",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.city.uto.lg.jp/article/view/1243/16865.html",
+          "status": 200,
+          "error": null
+        }
+      ],
+      "local_notices": [
+        {
+          "label": "令和８年熊本地震義援金（重傷者）の申請受付について｜宇土市公式ホームページ",
+          "url": "https://www.city.uto.lg.jp/article/view/1307/17571.html",
+          "page_date": []
+        },
+        {
+          "label": "令和8年熊本地震で被災した家屋等の解体・撤去（公費解体）の申請受付について｜宇土市公式ホームページ",
+          "url": "https://www.city.uto.lg.jp/article/view/1307/16892.html",
+          "page_date": []
+        },
+        {
+          "label": "令和８年熊本地震に係る義援金、寄附金、ふるさと納税、企業版ふるさと納税を受け付けます｜宇土市公式ホームページ",
+          "url": "https://www.city.uto.lg.jp/article/view/1310/16359.html",
+          "page_date": []
+        },
+        {
+          "label": "令和８年熊本地震における住家及び非住家の『り災証明書』について｜宇土市公式ホームページ",
+          "url": "https://www.city.uto.lg.jp/article/view/1229/1368.html",
+          "page_date": []
+        },
+        {
+          "label": "令和８年熊本地震における住家及び非住家の『り災証明書』について｜宇土市公式ホームページ",
+          "url": "https://www.city.uto.lg.jp/article/view/1014/16416.html",
+          "page_date": []
+        },
+        {
+          "label": "令和８年熊本地震義援金（重傷者）の申請受付について｜宇土市公式ホームページ",
+          "url": "https://www.city.uto.lg.jp/article/view/1018/17571.html",
+          "page_date": []
+        }
+      ],
+      "facets": {
+        "damage_and_evacuation": {
+          "state": "OBSERVED",
+          "note": "県第74報の市町村別集計。避難者19人・避難所1か所、住家被害7773棟。",
+          "source_ids": [
+            "kumamoto-report74-p3"
+          ]
+        },
+        "certification_and_livelihood": {
+          "state": "AVAILABLE",
+          "note": "被災者生活再建支援法の県全域適用。県資料の市町村窓口一覧に掲載。",
+          "source_ids": [
+            "kumamoto-livelihood"
+          ]
+        },
+        "housing": {
+          "state": "AVAILABLE",
+          "note": "災害救助法の適用あり。県の仮設住宅整備資料に建設型の進捗を掲載。",
+          "source_ids": [
+            "kumamoto-emergency-repair",
+            "kumamoto-building-housing"
+          ]
+        },
+        "community_recovery": {
+          "state": "CURRENT",
+          "note": "宇土市社会福祉協議会への委託として地域支え合いセンターを設置し、見守り等を実施。",
+          "source_ids": [
+            "kumamoto-recovery-p6"
+          ]
+        },
+        "social_welfare_and_volunteers": {
+          "state": "UNKNOWN",
+          "note": "設置履歴あり・活動の現況要確認。第9期は終了・後続の募集は要確認",
+          "source_ids": [
+            "kumamoto-volunteer-coverage"
+          ]
+        },
+        "staff_dispatch": {
+          "state": "PARTIALLY_CONFIRMED",
+          "note": "学校支援の派遣元は京都府、滋賀県、東京都（政府11月13日資料）。他自治体の派遣・実績は分野別の派遣元監査を参照。",
+          "source_ids": [
+            "cabinet-nov13-p19",
+            "repository-municipal-review"
+          ]
+        },
+        "essential_services_and_debris": {
+          "state": "UNKNOWN",
+          "note": "県の復旧復興資料と環境省の公費解体支援資料を確認。個別市町村の12月4日現在の給水・公費解体処理数は県全体・過去集計から推定しない。",
+          "source_ids": [
+            "kumamoto-recovery-index",
+            "env-waste-summary"
+          ]
+        },
+        "agriculture_and_business": {
+          "state": "AVAILABLE",
+          "note": "県の事業者再出発支援制度の適用条件を確認。自治体別の利用実績は未確認。",
+          "source_ids": [
+            "kumamoto-business-restart"
+          ]
+        }
+      }
+    },
+    {
+      "entity": "宇城市",
+      "social_welfare_council": "宇城市社会福祉協議会",
+      "checked_at": "2026-12-04T13:09:51+09:00",
+      "official_homepage": "http://www.city.uki.kumamoto.jp/",
+      "individual_query": "宇城市 公式 令和8年熊本地震 受援 生活再建 仮設住宅 支援 災害ボランティア 2026 11月 12月",
+      "sources_checked": [
+        {
+          "url": "https://www.city.uki.kumamoto.jp/toppage/kinkyu/2663968",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.city.uki.kumamoto.jp/toppage/important/2620992",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.city.uki.kumamoto.jp/kurashi/bosaiinfo/earthquake/2624365",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.city.uki.kumamoto.jp/kurashi/bosaiinfo/sonota_bousai/2647425",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.city.uki.kumamoto.jp/toppage/important/2647425",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.city.uki.kumamoto.jp/toppage/important/2628356",
+          "status": null,
+          "error": "HTTP Error 404: Not Found"
+        }
+      ],
+      "local_notices": [
+        {
+          "label": "令和8年熊本地震に係る被災者生活再建支援金のご案内 / 宇城市",
+          "url": "https://www.city.uki.kumamoto.jp/toppage/important/2620992",
+          "page_date": []
+        },
+        {
+          "label": "宇城市地域支え合いセンターにご相談ください（令和8年熊本地震） / 宇城市",
+          "url": "https://www.city.uki.kumamoto.jp/kurashi/bosaiinfo/sonota_bousai/2647425",
+          "page_date": []
+        },
+        {
+          "label": "宇城市地域支え合いセンターにご相談ください（令和8年熊本地震） / 宇城市",
+          "url": "https://www.city.uki.kumamoto.jp/toppage/important/2647425",
+          "page_date": []
+        }
+      ],
+      "facets": {
+        "damage_and_evacuation": {
+          "state": "OBSERVED",
+          "note": "県第74報の市町村別集計。避難者123人・避難所2か所、住家被害14672棟。",
+          "source_ids": [
+            "kumamoto-report74-p3"
+          ]
+        },
+        "certification_and_livelihood": {
+          "state": "AVAILABLE",
+          "note": "被災者生活再建支援法の県全域適用。県資料の市町村窓口一覧に掲載。",
+          "source_ids": [
+            "kumamoto-livelihood"
+          ]
+        },
+        "housing": {
+          "state": "AVAILABLE",
+          "note": "災害救助法の適用あり。県の仮設住宅整備資料に建設型の進捗を掲載。",
+          "source_ids": [
+            "kumamoto-emergency-repair",
+            "kumamoto-building-housing"
+          ]
+        },
+        "community_recovery": {
+          "state": "CURRENT",
+          "note": "宇城市社会福祉協議会への委託として地域支え合いセンターを設置し、見守り等を実施。",
+          "source_ids": [
+            "kumamoto-recovery-p6"
+          ]
+        },
+        "social_welfare_and_volunteers": {
+          "state": "UNKNOWN",
+          "note": "一時休止。一時休止",
+          "source_ids": [
+            "kumamoto-volunteer-coverage"
+          ]
+        },
+        "staff_dispatch": {
+          "state": "PARTIALLY_CONFIRMED",
+          "note": "学校支援の派遣元は三重県、兵庫県（政府11月13日資料）。他自治体の派遣・実績は分野別の派遣元監査を参照。",
+          "source_ids": [
+            "cabinet-nov13-p19",
+            "repository-municipal-review"
+          ]
+        },
+        "essential_services_and_debris": {
+          "state": "UNKNOWN",
+          "note": "県の復旧復興資料と環境省の公費解体支援資料を確認。個別市町村の12月4日現在の給水・公費解体処理数は県全体・過去集計から推定しない。",
+          "source_ids": [
+            "kumamoto-recovery-index",
+            "env-waste-summary"
+          ]
+        },
+        "agriculture_and_business": {
+          "state": "CONFIRMED_AS_OF",
+          "note": "11月13日政府資料で営農再開支援の連携相談窓口の運用実績を確認。12月4日現在の相談件数は未確認。",
+          "source_ids": [
+            "cabinet-nov13-p12"
+          ]
+        }
+      }
+    },
+    {
+      "entity": "美里町",
+      "social_welfare_council": "美里町社会福祉協議会",
+      "checked_at": "2026-12-04T13:09:51+09:00",
+      "official_homepage": "http://www.town.kumamoto-misato.lg.jp/",
+      "individual_query": "美里町 公式 令和8年熊本地震 受援 生活再建 仮設住宅 支援 災害ボランティア 2026 11月 12月",
+      "sources_checked": [
+        {
+          "url": "https://www.town.kumamoto-misato.lg.jp/kurashi_tetsuzuki/gou-saigai_1/index.html",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.town.kumamoto-misato.lg.jp/soshiki/fukushi/3917.html",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.town.kumamoto-misato.lg.jp/soshiki/fukushi/4039.html",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.town.kumamoto-misato.lg.jp/soshiki/fukushi/3914.html",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.town.kumamoto-misato.lg.jp/soshiki/fukushi/3981.html",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.town.kumamoto-misato.lg.jp/soshiki/kaike/1/4/3908.html",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.town.kumamoto-misato.lg.jp/soshiki/shakaikyoiku/1/7/2/4006.html",
+          "status": 200,
+          "error": null
+        }
+      ],
+      "local_notices": [
+        {
+          "label": "令和8年熊本地震に伴う応急仮設住宅について／熊本県美里町公式ウェブサイト",
+          "url": "https://www.town.kumamoto-misato.lg.jp/soshiki/fukushi/3917.html",
+          "page_date": [
+            "更新日：2026年08月26日"
+          ]
+        },
+        {
+          "label": "令和8年熊本地震に係る災害義援金の配分についてのお知らせ／熊本県美里町公式ウェブサイト",
+          "url": "https://www.town.kumamoto-misato.lg.jp/soshiki/fukushi/4039.html",
+          "page_date": [
+            "更新日：2026年11月17日"
+          ]
+        },
+        {
+          "label": "令和8年熊本地震に係る義援金の募集について／熊本県美里町公式ウェブサイト",
+          "url": "https://www.town.kumamoto-misato.lg.jp/soshiki/kaike/1/4/3908.html",
+          "page_date": [
+            "更新日：2026年08月26日"
+          ]
+        }
+      ],
+      "facets": {
+        "damage_and_evacuation": {
+          "state": "OBSERVED",
+          "note": "県第74報の市町村別集計。避難者0人・避難所0か所、住家被害1278棟。",
+          "source_ids": [
+            "kumamoto-report74-p3"
+          ]
+        },
+        "certification_and_livelihood": {
+          "state": "AVAILABLE",
+          "note": "被災者生活再建支援法の県全域適用。県資料の市町村窓口一覧に掲載。",
+          "source_ids": [
+            "kumamoto-livelihood"
+          ]
+        },
+        "housing": {
+          "state": "AVAILABLE",
+          "note": "災害救助法の適用あり。県の仮設住宅整備資料に建設型の進捗を掲載。",
+          "source_ids": [
+            "kumamoto-emergency-repair",
+            "kumamoto-building-housing"
+          ]
+        },
+        "community_recovery": {
+          "state": "CURRENT",
+          "note": "美里町社会福祉協議会への委託として地域支え合いセンターを設置し、見守り等を実施。",
+          "source_ids": [
+            "kumamoto-recovery-p6"
+          ]
+        },
+        "social_welfare_and_volunteers": {
+          "state": "HISTORICAL",
+          "note": "閉所。募集終了",
+          "source_ids": [
+            "kumamoto-volunteer-coverage"
+          ]
+        },
+        "staff_dispatch": {
+          "state": "PARTIALLY_CONFIRMED",
+          "note": "学校支援の派遣元は埼玉県（政府11月13日資料）。他自治体の派遣・実績は分野別の派遣元監査を参照。",
+          "source_ids": [
+            "cabinet-nov13-p19",
+            "repository-municipal-review"
+          ]
+        },
+        "essential_services_and_debris": {
+          "state": "UNKNOWN",
+          "note": "県の復旧復興資料と環境省の公費解体支援資料を確認。個別市町村の12月4日現在の給水・公費解体処理数は県全体・過去集計から推定しない。",
+          "source_ids": [
+            "kumamoto-recovery-index",
+            "env-waste-summary"
+          ]
+        },
+        "agriculture_and_business": {
+          "state": "AVAILABLE",
+          "note": "県の事業者再出発支援制度の適用条件を確認。自治体別の利用実績は未確認。",
+          "source_ids": [
+            "kumamoto-business-restart"
+          ]
+        }
+      }
+    },
+    {
+      "entity": "荒尾市",
+      "social_welfare_council": "荒尾市社会福祉協議会",
+      "checked_at": "2026-12-04T13:09:51+09:00",
+      "official_homepage": "http://www.city.arao.lg.jp/",
+      "individual_query": "荒尾市 公式 令和8年熊本地震 受援 生活再建 仮設住宅 支援 災害ボランティア 2026 11月 12月",
+      "sources_checked": [
+        {
+          "url": "https://www.city.arao.lg.jp/0/13575.html",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.city.arao.lg.jp/0/13326.html",
+          "status": 200,
+          "error": null
+        }
+      ],
+      "local_notices": [
+        {
+          "label": "令和8年熊本地震で被災した家屋等の解体・撤去について（公費解体） - 荒尾市",
+          "url": "https://www.city.arao.lg.jp/0/13575.html",
+          "page_date": []
+        }
+      ],
+      "facets": {
+        "damage_and_evacuation": {
+          "state": "OBSERVED",
+          "note": "県第74報の市町村別集計。避難者0人・避難所0か所、住家被害18棟。",
+          "source_ids": [
+            "kumamoto-report74-p3"
+          ]
+        },
+        "certification_and_livelihood": {
+          "state": "AVAILABLE",
+          "note": "被災者生活再建支援法の県全域適用。個別の受付件数及び窓口の稼働状況は要確認。",
+          "source_ids": [
+            "kumamoto-livelihood"
+          ]
+        },
+        "housing": {
+          "state": "UNKNOWN",
+          "note": "県掲載の適用21市町村には含まれない。個別住宅支援の有無は要確認。",
+          "source_ids": [
+            "kumamoto-emergency-repair"
+          ]
+        },
+        "community_recovery": {
+          "state": "UNKNOWN",
+          "note": "県の11月27日会議資料の地域支え合いセンター12市町一覧で、この地震に係る設置を個別確認できない。一般の相談受付の有無とは別。",
+          "source_ids": [
+            "kumamoto-recovery-p6"
+          ]
+        },
+        "social_welfare_and_volunteers": {
+          "state": "UNKNOWN",
+          "note": "熊本県の災害ボランティアセンター一覧にこの地震のセンター掲載なし。常設社協窓口と臨時センターは区別。",
+          "source_ids": [
+            "kumamoto-volunteer-coverage",
+            "kumamoto-social-council-directory"
+          ]
+        },
+        "staff_dispatch": {
+          "state": "UNKNOWN",
+          "note": "12月4日現在の行政職員受入人数は公表根拠で確定できない。",
+          "source_ids": [
+            "cabinet-nov13-p19"
+          ]
+        },
+        "essential_services_and_debris": {
+          "state": "UNKNOWN",
+          "note": "県の復旧復興資料と環境省の公費解体支援資料を確認。個別市町村の12月4日現在の給水・公費解体処理数は県全体・過去集計から推定しない。",
+          "source_ids": [
+            "kumamoto-recovery-index",
+            "env-waste-summary"
+          ]
+        },
+        "agriculture_and_business": {
+          "state": "AVAILABLE",
+          "note": "県の事業者再出発支援制度の適用条件を確認。自治体別の利用実績は未確認。",
+          "source_ids": [
+            "kumamoto-business-restart"
+          ]
+        }
+      }
+    },
+    {
+      "entity": "玉名市",
+      "social_welfare_council": "玉名市社会福祉協議会",
+      "checked_at": "2026-12-04T13:09:51+09:00",
+      "official_homepage": "http://www.city.tamana.lg.jp/",
+      "individual_query": "玉名市 公式 令和8年熊本地震 受援 生活再建 仮設住宅 支援 災害ボランティア 2026 11月 12月",
+      "sources_checked": [
+        {
+          "url": "https://www.city.tamana.lg.jp/q/aview/1/36892.html",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.city.tamana.lg.jp/q/aview/55/36822.html",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.city.tamana.lg.jp/q/aview/1/37052.html",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.city.tamana.lg.jp/q/aview/355/36882.html",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.city.tamana.lg.jp/q/aview/102/36666.html",
+          "status": 200,
+          "error": null
+        }
+      ],
+      "local_notices": [],
+      "facets": {
+        "damage_and_evacuation": {
+          "state": "OBSERVED",
+          "note": "県第74報の市町村別集計。避難者0人・避難所0か所、住家被害91棟。",
+          "source_ids": [
+            "kumamoto-report74-p3"
+          ]
+        },
+        "certification_and_livelihood": {
+          "state": "AVAILABLE",
+          "note": "被災者生活再建支援法の県全域適用。個別の受付件数及び窓口の稼働状況は要確認。",
+          "source_ids": [
+            "kumamoto-livelihood"
+          ]
+        },
+        "housing": {
+          "state": "UNKNOWN",
+          "note": "県掲載の適用21市町村には含まれない。個別住宅支援の有無は要確認。",
+          "source_ids": [
+            "kumamoto-emergency-repair"
+          ]
+        },
+        "community_recovery": {
+          "state": "UNKNOWN",
+          "note": "県の11月27日会議資料の地域支え合いセンター12市町一覧で、この地震に係る設置を個別確認できない。一般の相談受付の有無とは別。",
+          "source_ids": [
+            "kumamoto-recovery-p6"
+          ]
+        },
+        "social_welfare_and_volunteers": {
+          "state": "UNKNOWN",
+          "note": "熊本県の災害ボランティアセンター一覧にこの地震のセンター掲載なし。常設社協窓口と臨時センターは区別。",
+          "source_ids": [
+            "kumamoto-volunteer-coverage",
+            "kumamoto-social-council-directory"
+          ]
+        },
+        "staff_dispatch": {
+          "state": "UNKNOWN",
+          "note": "12月4日現在の行政職員受入人数は公表根拠で確定できない。",
+          "source_ids": [
+            "cabinet-nov13-p19"
+          ]
+        },
+        "essential_services_and_debris": {
+          "state": "UNKNOWN",
+          "note": "県の復旧復興資料と環境省の公費解体支援資料を確認。個別市町村の12月4日現在の給水・公費解体処理数は県全体・過去集計から推定しない。",
+          "source_ids": [
+            "kumamoto-recovery-index",
+            "env-waste-summary"
+          ]
+        },
+        "agriculture_and_business": {
+          "state": "AVAILABLE",
+          "note": "県の事業者再出発支援制度の適用条件を確認。自治体別の利用実績は未確認。",
+          "source_ids": [
+            "kumamoto-business-restart"
+          ]
+        }
+      }
+    },
+    {
+      "entity": "玉東町",
+      "social_welfare_council": "玉東町社会福祉協議会",
+      "checked_at": "2026-12-04T13:09:51+09:00",
+      "official_homepage": "http://www.town.gyokuto.kumamoto.jp/",
+      "individual_query": "玉東町 公式 令和8年熊本地震 受援 生活再建 仮設住宅 支援 災害ボランティア 2026 11月 12月",
+      "sources_checked": [
+        {
+          "url": "https://www.town.gyokuto.kumamoto.jp/kiji0031936/index.html",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.town.gyokuto.kumamoto.jp/kiji0031934/index.html",
+          "status": 200,
+          "error": null
+        }
+      ],
+      "local_notices": [],
+      "facets": {
+        "damage_and_evacuation": {
+          "state": "OBSERVED",
+          "note": "県第74報の市町村別集計。避難者0人・避難所0か所、住家被害21棟。",
+          "source_ids": [
+            "kumamoto-report74-p3"
+          ]
+        },
+        "certification_and_livelihood": {
+          "state": "AVAILABLE",
+          "note": "被災者生活再建支援法の県全域適用。個別の受付件数及び窓口の稼働状況は要確認。",
+          "source_ids": [
+            "kumamoto-livelihood"
+          ]
+        },
+        "housing": {
+          "state": "UNKNOWN",
+          "note": "県掲載の適用21市町村には含まれない。個別住宅支援の有無は要確認。",
+          "source_ids": [
+            "kumamoto-emergency-repair"
+          ]
+        },
+        "community_recovery": {
+          "state": "UNKNOWN",
+          "note": "県の11月27日会議資料の地域支え合いセンター12市町一覧で、この地震に係る設置を個別確認できない。一般の相談受付の有無とは別。",
+          "source_ids": [
+            "kumamoto-recovery-p6"
+          ]
+        },
+        "social_welfare_and_volunteers": {
+          "state": "UNKNOWN",
+          "note": "熊本県の災害ボランティアセンター一覧にこの地震のセンター掲載なし。常設社協窓口と臨時センターは区別。",
+          "source_ids": [
+            "kumamoto-volunteer-coverage",
+            "kumamoto-social-council-directory"
+          ]
+        },
+        "staff_dispatch": {
+          "state": "UNKNOWN",
+          "note": "12月4日現在の行政職員受入人数は公表根拠で確定できない。",
+          "source_ids": [
+            "cabinet-nov13-p19"
+          ]
+        },
+        "essential_services_and_debris": {
+          "state": "UNKNOWN",
+          "note": "県の復旧復興資料と環境省の公費解体支援資料を確認。個別市町村の12月4日現在の給水・公費解体処理数は県全体・過去集計から推定しない。",
+          "source_ids": [
+            "kumamoto-recovery-index",
+            "env-waste-summary"
+          ]
+        },
+        "agriculture_and_business": {
+          "state": "AVAILABLE",
+          "note": "県の事業者再出発支援制度の適用条件を確認。自治体別の利用実績は未確認。",
+          "source_ids": [
+            "kumamoto-business-restart"
+          ]
+        }
+      }
+    },
+    {
+      "entity": "南関町",
+      "social_welfare_council": "南関町社会福祉協議会",
+      "checked_at": "2026-12-04T13:09:51+09:00",
+      "official_homepage": "http://www.town.nankan.lg.jp/",
+      "individual_query": "南関町 公式 令和8年熊本地震 受援 生活再建 仮設住宅 支援 災害ボランティア 2026 11月 12月",
+      "sources_checked": [
+        {
+          "url": "https://www.town.nankan.lg.jp/kurashi/kurashisodan/shohisodan/5155.html",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.town.nankan.lg.jp/oshirase/tyosei/",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.town.nankan.lg.jp/tyosei/chochoshitsu/goaisatsu/5221.html",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.town.nankan.lg.jp/kurashi/kurashisodan/shohisodan/",
+          "status": 200,
+          "error": null
+        }
+      ],
+      "local_notices": [],
+      "facets": {
+        "damage_and_evacuation": {
+          "state": "OBSERVED",
+          "note": "県第74報の市町村別集計。避難者0人・避難所0か所、住家被害4棟。",
+          "source_ids": [
+            "kumamoto-report74-p3"
+          ]
+        },
+        "certification_and_livelihood": {
+          "state": "AVAILABLE",
+          "note": "被災者生活再建支援法の県全域適用。個別の受付件数及び窓口の稼働状況は要確認。",
+          "source_ids": [
+            "kumamoto-livelihood"
+          ]
+        },
+        "housing": {
+          "state": "UNKNOWN",
+          "note": "県掲載の適用21市町村には含まれない。個別住宅支援の有無は要確認。",
+          "source_ids": [
+            "kumamoto-emergency-repair"
+          ]
+        },
+        "community_recovery": {
+          "state": "UNKNOWN",
+          "note": "県の11月27日会議資料の地域支え合いセンター12市町一覧で、この地震に係る設置を個別確認できない。一般の相談受付の有無とは別。",
+          "source_ids": [
+            "kumamoto-recovery-p6"
+          ]
+        },
+        "social_welfare_and_volunteers": {
+          "state": "UNKNOWN",
+          "note": "熊本県の災害ボランティアセンター一覧にこの地震のセンター掲載なし。常設社協窓口と臨時センターは区別。",
+          "source_ids": [
+            "kumamoto-volunteer-coverage",
+            "kumamoto-social-council-directory"
+          ]
+        },
+        "staff_dispatch": {
+          "state": "UNKNOWN",
+          "note": "12月4日現在の行政職員受入人数は公表根拠で確定できない。",
+          "source_ids": [
+            "cabinet-nov13-p19"
+          ]
+        },
+        "essential_services_and_debris": {
+          "state": "UNKNOWN",
+          "note": "県の復旧復興資料と環境省の公費解体支援資料を確認。個別市町村の12月4日現在の給水・公費解体処理数は県全体・過去集計から推定しない。",
+          "source_ids": [
+            "kumamoto-recovery-index",
+            "env-waste-summary"
+          ]
+        },
+        "agriculture_and_business": {
+          "state": "AVAILABLE",
+          "note": "県の事業者再出発支援制度の適用条件を確認。自治体別の利用実績は未確認。",
+          "source_ids": [
+            "kumamoto-business-restart"
+          ]
+        }
+      }
+    },
+    {
+      "entity": "長洲町",
+      "social_welfare_council": "長洲町社会福祉協議会",
+      "checked_at": "2026-12-04T13:09:51+09:00",
+      "official_homepage": "http://www.town.nagasu.lg.jp/",
+      "individual_query": "長洲町 公式 令和8年熊本地震 受援 生活再建 仮設住宅 支援 災害ボランティア 2026 11月 12月",
+      "sources_checked": [
+        {
+          "url": "https://www.town.nagasu.lg.jp/kurashi/kurashi/oshirase/17863282654790/",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.town.nagasu.lg.jp/soshiki/kiki/oshirase/bousai0032084/",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.town.nagasu.lg.jp/gyosei/mayor/aisatsu/17761282993670/",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.town.nagasu.lg.jp/soshiki/kiki/oshirase/178547997810143/",
+          "status": 200,
+          "error": null
+        }
+      ],
+      "local_notices": [
+        {
+          "label": "「令和8年熊本地震」災害義援金の受付について｜お知らせ｜くらしの情報｜くらし・手続き｜長洲町",
+          "url": "https://www.town.nagasu.lg.jp/kurashi/kurashi/oshirase/17863282654790/",
+          "page_date": [
+            "最終更新日：2026年08月13日"
+          ]
+        }
+      ],
+      "facets": {
+        "damage_and_evacuation": {
+          "state": "OBSERVED",
+          "note": "県第74報の市町村別集計。避難者0人・避難所0か所、住家被害4棟。",
+          "source_ids": [
+            "kumamoto-report74-p3"
+          ]
+        },
+        "certification_and_livelihood": {
+          "state": "AVAILABLE",
+          "note": "被災者生活再建支援法の県全域適用。個別の受付件数及び窓口の稼働状況は要確認。",
+          "source_ids": [
+            "kumamoto-livelihood"
+          ]
+        },
+        "housing": {
+          "state": "UNKNOWN",
+          "note": "県掲載の適用21市町村には含まれない。個別住宅支援の有無は要確認。",
+          "source_ids": [
+            "kumamoto-emergency-repair"
+          ]
+        },
+        "community_recovery": {
+          "state": "UNKNOWN",
+          "note": "県の11月27日会議資料の地域支え合いセンター12市町一覧で、この地震に係る設置を個別確認できない。一般の相談受付の有無とは別。",
+          "source_ids": [
+            "kumamoto-recovery-p6"
+          ]
+        },
+        "social_welfare_and_volunteers": {
+          "state": "UNKNOWN",
+          "note": "熊本県の災害ボランティアセンター一覧にこの地震のセンター掲載なし。常設社協窓口と臨時センターは区別。",
+          "source_ids": [
+            "kumamoto-volunteer-coverage",
+            "kumamoto-social-council-directory"
+          ]
+        },
+        "staff_dispatch": {
+          "state": "UNKNOWN",
+          "note": "12月4日現在の行政職員受入人数は公表根拠で確定できない。",
+          "source_ids": [
+            "cabinet-nov13-p19"
+          ]
+        },
+        "essential_services_and_debris": {
+          "state": "UNKNOWN",
+          "note": "県の復旧復興資料と環境省の公費解体支援資料を確認。個別市町村の12月4日現在の給水・公費解体処理数は県全体・過去集計から推定しない。",
+          "source_ids": [
+            "kumamoto-recovery-index",
+            "env-waste-summary"
+          ]
+        },
+        "agriculture_and_business": {
+          "state": "AVAILABLE",
+          "note": "県の事業者再出発支援制度の適用条件を確認。自治体別の利用実績は未確認。",
+          "source_ids": [
+            "kumamoto-business-restart"
+          ]
+        }
+      }
+    },
+    {
+      "entity": "和水町",
+      "social_welfare_council": "和水町社会福祉協議会",
+      "checked_at": "2026-12-04T13:09:51+09:00",
+      "official_homepage": "http://www.town.nagomi.lg.jp/",
+      "individual_query": "和水町 公式 令和8年熊本地震 受援 生活再建 仮設住宅 支援 災害ボランティア 2026 11月 12月",
+      "sources_checked": [
+        {
+          "url": "https://www.town.nagomi.lg.jp/soshiki/machidukuri/kanko/17918699023025876/",
+          "status": null,
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://www.town.nagomi.lg.jp/soshiki/kensetsu/kurashi/",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.town.nagomi.lg.jp/kyoikusportsbunka/rekishibunka/oshirase/1775119532207063",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.town.nagomi.lg.jp/soshiki/gikaijimukyoku/douga/17912511851945939/",
+          "status": 200,
+          "error": null
+        }
+      ],
+      "local_notices": [],
+      "facets": {
+        "damage_and_evacuation": {
+          "state": "OBSERVED",
+          "note": "県第74報の市町村別集計。避難者0人・避難所0か所、住家被害0棟。",
+          "source_ids": [
+            "kumamoto-report74-p3"
+          ]
+        },
+        "certification_and_livelihood": {
+          "state": "AVAILABLE",
+          "note": "被災者生活再建支援法の県全域適用。個別の受付件数及び窓口の稼働状況は要確認。",
+          "source_ids": [
+            "kumamoto-livelihood"
+          ]
+        },
+        "housing": {
+          "state": "UNKNOWN",
+          "note": "県掲載の適用21市町村には含まれない。個別住宅支援の有無は要確認。",
+          "source_ids": [
+            "kumamoto-emergency-repair"
+          ]
+        },
+        "community_recovery": {
+          "state": "UNKNOWN",
+          "note": "県の11月27日会議資料の地域支え合いセンター12市町一覧で、この地震に係る設置を個別確認できない。一般の相談受付の有無とは別。",
+          "source_ids": [
+            "kumamoto-recovery-p6"
+          ]
+        },
+        "social_welfare_and_volunteers": {
+          "state": "UNKNOWN",
+          "note": "熊本県の災害ボランティアセンター一覧にこの地震のセンター掲載なし。常設社協窓口と臨時センターは区別。",
+          "source_ids": [
+            "kumamoto-volunteer-coverage",
+            "kumamoto-social-council-directory"
+          ]
+        },
+        "staff_dispatch": {
+          "state": "UNKNOWN",
+          "note": "12月4日現在の行政職員受入人数は公表根拠で確定できない。",
+          "source_ids": [
+            "cabinet-nov13-p19"
+          ]
+        },
+        "essential_services_and_debris": {
+          "state": "UNKNOWN",
+          "note": "県の復旧復興資料と環境省の公費解体支援資料を確認。個別市町村の12月4日現在の給水・公費解体処理数は県全体・過去集計から推定しない。",
+          "source_ids": [
+            "kumamoto-recovery-index",
+            "env-waste-summary"
+          ]
+        },
+        "agriculture_and_business": {
+          "state": "AVAILABLE",
+          "note": "県の事業者再出発支援制度の適用条件を確認。自治体別の利用実績は未確認。",
+          "source_ids": [
+            "kumamoto-business-restart"
+          ]
+        }
+      }
+    },
+    {
+      "entity": "山鹿市",
+      "social_welfare_council": "山鹿市社会福祉協議会",
+      "checked_at": "2026-12-04T13:09:51+09:00",
+      "official_homepage": "https://www.city.yamaga.kumamoto.jp/",
+      "individual_query": "山鹿市 公式 令和8年熊本地震 受援 生活再建 仮設住宅 支援 災害ボランティア 2026 11月 12月",
+      "sources_checked": [
+        {
+          "url": "https://www.city.yamaga.kumamoto.jp/",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.city.yamaga.kumamoto.jp/kiji0033163/index.html",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.city.yamaga.kumamoto.jp/kiji0033159/index.html",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.city.yamaga.kumamoto.jp/kiji0033145/index.html",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.city.yamaga.kumamoto.jp/kiji0031784/index.html",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.city.yamaga.kumamoto.jp/kiji0033232/index.html",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.city.yamaga.kumamoto.jp/kiji0033198/index.html",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.city.yamaga.kumamoto.jp/kiji0033159/",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.city.yamaga.kumamoto.jp/bousai/kiji0033172/index.html",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.city.yamaga.kumamoto.jp/bousai/kiji0033160/index.html",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.city.yamaga.kumamoto.jp/bousai/kiji0031784/index.html",
+          "status": 200,
+          "error": null
+        }
+      ],
+      "local_notices": [],
+      "facets": {
+        "damage_and_evacuation": {
+          "state": "OBSERVED",
+          "note": "県第74報の市町村別集計。避難者0人・避難所0か所、住家被害92棟。",
+          "source_ids": [
+            "kumamoto-report74-p3"
+          ]
+        },
+        "certification_and_livelihood": {
+          "state": "AVAILABLE",
+          "note": "被災者生活再建支援法の県全域適用。県資料の市町村窓口一覧に掲載。",
+          "source_ids": [
+            "kumamoto-livelihood"
+          ]
+        },
+        "housing": {
+          "state": "AVAILABLE",
+          "note": "災害救助法の適用あり。",
+          "source_ids": [
+            "kumamoto-emergency-repair"
+          ]
+        },
+        "community_recovery": {
+          "state": "UNKNOWN",
+          "note": "県の11月27日会議資料の地域支え合いセンター12市町一覧で、この地震に係る設置を個別確認できない。一般の相談受付の有無とは別。",
+          "source_ids": [
+            "kumamoto-recovery-p6"
+          ]
+        },
+        "social_welfare_and_volunteers": {
+          "state": "UNKNOWN",
+          "note": "熊本県の災害ボランティアセンター一覧にこの地震のセンター掲載なし。常設社協窓口と臨時センターは区別。",
+          "source_ids": [
+            "kumamoto-volunteer-coverage",
+            "kumamoto-social-council-directory"
+          ]
+        },
+        "staff_dispatch": {
+          "state": "UNKNOWN",
+          "note": "12月4日現在の行政職員受入人数は公表根拠で確定できない。",
+          "source_ids": [
+            "cabinet-nov13-p19"
+          ]
+        },
+        "essential_services_and_debris": {
+          "state": "UNKNOWN",
+          "note": "県の復旧復興資料と環境省の公費解体支援資料を確認。個別市町村の12月4日現在の給水・公費解体処理数は県全体・過去集計から推定しない。",
+          "source_ids": [
+            "kumamoto-recovery-index",
+            "env-waste-summary"
+          ]
+        },
+        "agriculture_and_business": {
+          "state": "AVAILABLE",
+          "note": "県の事業者再出発支援制度の適用条件を確認。自治体別の利用実績は未確認。",
+          "source_ids": [
+            "kumamoto-business-restart"
+          ]
+        }
+      }
+    },
+    {
+      "entity": "菊池市",
+      "social_welfare_council": "菊池市社会福祉協議会",
+      "checked_at": "2026-12-04T13:09:51+09:00",
+      "official_homepage": "http://www.city.kikuchi.lg.jp/",
+      "individual_query": "菊池市 公式 令和8年熊本地震 受援 生活再建 仮設住宅 支援 災害ボランティア 2026 11月 12月",
+      "sources_checked": [
+        {
+          "url": "https://www.city.kikuchi.lg.jp/article/list/1044.html",
+          "status": 200,
+          "error": null
+        }
+      ],
+      "local_notices": [],
+      "facets": {
+        "damage_and_evacuation": {
+          "state": "OBSERVED",
+          "note": "県第74報の市町村別集計。避難者0人・避難所0か所、住家被害387棟。",
+          "source_ids": [
+            "kumamoto-report74-p3"
+          ]
+        },
+        "certification_and_livelihood": {
+          "state": "AVAILABLE",
+          "note": "被災者生活再建支援法の県全域適用。県資料の市町村窓口一覧に掲載。",
+          "source_ids": [
+            "kumamoto-livelihood"
+          ]
+        },
+        "housing": {
+          "state": "AVAILABLE",
+          "note": "災害救助法の適用あり。",
+          "source_ids": [
+            "kumamoto-emergency-repair"
+          ]
+        },
+        "community_recovery": {
+          "state": "UNKNOWN",
+          "note": "県の11月27日会議資料の地域支え合いセンター12市町一覧で、この地震に係る設置を個別確認できない。一般の相談受付の有無とは別。",
+          "source_ids": [
+            "kumamoto-recovery-p6"
+          ]
+        },
+        "social_welfare_and_volunteers": {
+          "state": "UNKNOWN",
+          "note": "熊本県の災害ボランティアセンター一覧にこの地震のセンター掲載なし。常設社協窓口と臨時センターは区別。",
+          "source_ids": [
+            "kumamoto-volunteer-coverage",
+            "kumamoto-social-council-directory"
+          ]
+        },
+        "staff_dispatch": {
+          "state": "UNKNOWN",
+          "note": "12月4日現在の行政職員受入人数は公表根拠で確定できない。",
+          "source_ids": [
+            "cabinet-nov13-p19"
+          ]
+        },
+        "essential_services_and_debris": {
+          "state": "UNKNOWN",
+          "note": "県の復旧復興資料と環境省の公費解体支援資料を確認。個別市町村の12月4日現在の給水・公費解体処理数は県全体・過去集計から推定しない。",
+          "source_ids": [
+            "kumamoto-recovery-index",
+            "env-waste-summary"
+          ]
+        },
+        "agriculture_and_business": {
+          "state": "AVAILABLE",
+          "note": "県の事業者再出発支援制度の適用条件を確認。自治体別の利用実績は未確認。",
+          "source_ids": [
+            "kumamoto-business-restart"
+          ]
+        }
+      }
+    },
+    {
+      "entity": "合志市",
+      "social_welfare_council": "合志市社会福祉協議会",
+      "checked_at": "2026-12-04T13:09:51+09:00",
+      "official_homepage": "http://www.city.koshi.lg.jp/",
+      "individual_query": "合志市 公式 令和8年熊本地震 受援 生活再建 仮設住宅 支援 災害ボランティア 2026 11月 12月",
+      "sources_checked": [
+        {
+          "url": "https://www.city.koshi.lg.jp/kinkyu.html",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.city.koshi.lg.jp/kiji00325854/index.html",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.city.koshi.lg.jp/kiji00325760/index.html",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.city.koshi.lg.jp/bousai/kiji00325718/index.html",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.city.koshi.lg.jp/bousai/kiji00325685/index.html",
+          "status": 200,
+          "error": null
+        }
+      ],
+      "local_notices": [],
+      "facets": {
+        "damage_and_evacuation": {
+          "state": "OBSERVED",
+          "note": "県第74報の市町村別集計。避難者0人・避難所0か所、住家被害393棟。",
+          "source_ids": [
+            "kumamoto-report74-p3"
+          ]
+        },
+        "certification_and_livelihood": {
+          "state": "AVAILABLE",
+          "note": "被災者生活再建支援法の県全域適用。県資料の市町村窓口一覧に掲載。",
+          "source_ids": [
+            "kumamoto-livelihood"
+          ]
+        },
+        "housing": {
+          "state": "AVAILABLE",
+          "note": "災害救助法の適用あり。",
+          "source_ids": [
+            "kumamoto-emergency-repair"
+          ]
+        },
+        "community_recovery": {
+          "state": "UNKNOWN",
+          "note": "県の11月27日会議資料の地域支え合いセンター12市町一覧で、この地震に係る設置を個別確認できない。一般の相談受付の有無とは別。",
+          "source_ids": [
+            "kumamoto-recovery-p6"
+          ]
+        },
+        "social_welfare_and_volunteers": {
+          "state": "UNKNOWN",
+          "note": "熊本県の災害ボランティアセンター一覧にこの地震のセンター掲載なし。常設社協窓口と臨時センターは区別。",
+          "source_ids": [
+            "kumamoto-volunteer-coverage",
+            "kumamoto-social-council-directory"
+          ]
+        },
+        "staff_dispatch": {
+          "state": "UNKNOWN",
+          "note": "12月4日現在の行政職員受入人数は公表根拠で確定できない。",
+          "source_ids": [
+            "cabinet-nov13-p19"
+          ]
+        },
+        "essential_services_and_debris": {
+          "state": "UNKNOWN",
+          "note": "県の復旧復興資料と環境省の公費解体支援資料を確認。個別市町村の12月4日現在の給水・公費解体処理数は県全体・過去集計から推定しない。",
+          "source_ids": [
+            "kumamoto-recovery-index",
+            "env-waste-summary"
+          ]
+        },
+        "agriculture_and_business": {
+          "state": "AVAILABLE",
+          "note": "県の事業者再出発支援制度の適用条件を確認。自治体別の利用実績は未確認。",
+          "source_ids": [
+            "kumamoto-business-restart"
+          ]
+        }
+      }
+    },
+    {
+      "entity": "大津町",
+      "social_welfare_council": "大津町社会福祉協議会",
+      "checked_at": "2026-12-04T13:09:51+09:00",
+      "official_homepage": "http://www.town.ozu.kumamoto.jp/",
+      "individual_query": "大津町 公式 令和8年熊本地震 受援 生活再建 仮設住宅 支援 災害ボランティア 2026 11月 12月",
+      "sources_checked": [
+        {
+          "url": "https://www.town.ozu.kumamoto.jp/site/bousai/2565.html",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.town.ozu.kumamoto.jp/site/bousai/28302.html",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.town.ozu.kumamoto.jp/page/26972.html",
+          "status": 200,
+          "error": null
+        }
+      ],
+      "local_notices": [
+        {
+          "label": "【令和8年熊本地震】被災者生活再建支援金について - 大津町ホームページ（福祉課）",
+          "url": "https://www.town.ozu.kumamoto.jp/page/26972.html",
+          "page_date": [
+            "更新日：2026年8月17日更新"
+          ]
+        }
+      ],
+      "facets": {
+        "damage_and_evacuation": {
+          "state": "OBSERVED",
+          "note": "県第74報の市町村別集計。避難者0人・避難所0か所、住家被害898棟。",
+          "source_ids": [
+            "kumamoto-report74-p3"
+          ]
+        },
+        "certification_and_livelihood": {
+          "state": "AVAILABLE",
+          "note": "被災者生活再建支援法の県全域適用。県資料の市町村窓口一覧に掲載。",
+          "source_ids": [
+            "kumamoto-livelihood"
+          ]
+        },
+        "housing": {
+          "state": "AVAILABLE",
+          "note": "災害救助法の適用あり。",
+          "source_ids": [
+            "kumamoto-emergency-repair"
+          ]
+        },
+        "community_recovery": {
+          "state": "UNKNOWN",
+          "note": "県の11月27日会議資料の地域支え合いセンター12市町一覧で、この地震に係る設置を個別確認できない。一般の相談受付の有無とは別。",
+          "source_ids": [
+            "kumamoto-recovery-p6"
+          ]
+        },
+        "social_welfare_and_volunteers": {
+          "state": "UNKNOWN",
+          "note": "熊本県の災害ボランティアセンター一覧にこの地震のセンター掲載なし。常設社協窓口と臨時センターは区別。",
+          "source_ids": [
+            "kumamoto-volunteer-coverage",
+            "kumamoto-social-council-directory"
+          ]
+        },
+        "staff_dispatch": {
+          "state": "UNKNOWN",
+          "note": "12月4日現在の行政職員受入人数は公表根拠で確定できない。",
+          "source_ids": [
+            "cabinet-nov13-p19"
+          ]
+        },
+        "essential_services_and_debris": {
+          "state": "UNKNOWN",
+          "note": "県の復旧復興資料と環境省の公費解体支援資料を確認。個別市町村の12月4日現在の給水・公費解体処理数は県全体・過去集計から推定しない。",
+          "source_ids": [
+            "kumamoto-recovery-index",
+            "env-waste-summary"
+          ]
+        },
+        "agriculture_and_business": {
+          "state": "AVAILABLE",
+          "note": "県の事業者再出発支援制度の適用条件を確認。自治体別の利用実績は未確認。",
+          "source_ids": [
+            "kumamoto-business-restart"
+          ]
+        }
+      }
+    },
+    {
+      "entity": "菊陽町",
+      "social_welfare_council": "菊陽町社会福祉協議会",
+      "checked_at": "2026-12-04T13:09:51+09:00",
+      "official_homepage": "http://www.town.kikuyo.lg.jp/",
+      "individual_query": "菊陽町 公式 令和8年熊本地震 受援 生活再建 仮設住宅 支援 災害ボランティア 2026 11月 12月",
+      "sources_checked": [
+        {
+          "url": "https://www.town.kikuyo.lg.jp/list00114.html",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.town.kikuyo.lg.jp/kiji0035887/index.html",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.town.kikuyo.lg.jp/kiji0035802/index.html",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.town.kikuyo.lg.jp/kiji0035840/index.html",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.town.kikuyo.lg.jp/bousai/list00733.html",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.town.kikuyo.lg.jp/bousai/kiji0035671/index.html",
+          "status": null,
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://www.town.kikuyo.lg.jp/kiji0035671/index.html",
+          "status": null,
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://www.town.kikuyo.lg.jp/bousai/kiji0035840/index.html",
+          "status": 200,
+          "error": null
+        }
+      ],
+      "local_notices": [],
+      "facets": {
+        "damage_and_evacuation": {
+          "state": "OBSERVED",
+          "note": "県第74報の市町村別集計。避難者0人・避難所0か所、住家被害433棟。",
+          "source_ids": [
+            "kumamoto-report74-p3"
+          ]
+        },
+        "certification_and_livelihood": {
+          "state": "AVAILABLE",
+          "note": "被災者生活再建支援法の県全域適用。県資料の市町村窓口一覧に掲載。",
+          "source_ids": [
+            "kumamoto-livelihood"
+          ]
+        },
+        "housing": {
+          "state": "AVAILABLE",
+          "note": "災害救助法の適用あり。",
+          "source_ids": [
+            "kumamoto-emergency-repair"
+          ]
+        },
+        "community_recovery": {
+          "state": "UNKNOWN",
+          "note": "県の11月27日会議資料の地域支え合いセンター12市町一覧で、この地震に係る設置を個別確認できない。一般の相談受付の有無とは別。",
+          "source_ids": [
+            "kumamoto-recovery-p6"
+          ]
+        },
+        "social_welfare_and_volunteers": {
+          "state": "UNKNOWN",
+          "note": "熊本県の災害ボランティアセンター一覧にこの地震のセンター掲載なし。常設社協窓口と臨時センターは区別。",
+          "source_ids": [
+            "kumamoto-volunteer-coverage",
+            "kumamoto-social-council-directory"
+          ]
+        },
+        "staff_dispatch": {
+          "state": "UNKNOWN",
+          "note": "12月4日現在の行政職員受入人数は公表根拠で確定できない。",
+          "source_ids": [
+            "cabinet-nov13-p19"
+          ]
+        },
+        "essential_services_and_debris": {
+          "state": "UNKNOWN",
+          "note": "県の復旧復興資料と環境省の公費解体支援資料を確認。個別市町村の12月4日現在の給水・公費解体処理数は県全体・過去集計から推定しない。",
+          "source_ids": [
+            "kumamoto-recovery-index",
+            "env-waste-summary"
+          ]
+        },
+        "agriculture_and_business": {
+          "state": "AVAILABLE",
+          "note": "県の事業者再出発支援制度の適用条件を確認。自治体別の利用実績は未確認。",
+          "source_ids": [
+            "kumamoto-business-restart"
+          ]
+        }
+      }
+    },
+    {
+      "entity": "阿蘇市",
+      "social_welfare_council": "阿蘇市社会福祉協議会",
+      "checked_at": "2026-12-04T13:09:51+09:00",
+      "official_homepage": "http://www.city.aso.kumamoto.jp/",
+      "individual_query": "阿蘇市 公式 令和8年熊本地震 受援 生活再建 仮設住宅 支援 災害ボランティア 2026 11月 12月",
+      "sources_checked": [
+        {
+          "url": "https://www.city.aso.kumamoto.jp/2026/08/10/%e4%bb%a4%e5%92%8c8%e5%b9%b4%e7%86%8a%e6%9c%ac%e5%9c%b0%e9%9c%87%e3%81%ab%e4%bf%82%e3%82%8b%e8%a2%ab%e7%81%bd%e5%9c%b0%e6%94%af%e6%8f%b4%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6/",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.city.aso.kumamoto.jp/2026/08/10/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E7%86%8A%E6%9C%AC%E5%9C%B0%E9%9C%87%E3%81%AB%E4%BF%82%E3%82%8B%E8%A2%AB%E7%81%BD%E5%9C%B0%E6%94%AF%E6%8F%B4%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6/",
+          "status": 200,
+          "error": null
+        }
+      ],
+      "local_notices": [],
+      "facets": {
+        "damage_and_evacuation": {
+          "state": "OBSERVED",
+          "note": "県第74報の市町村別集計。避難者0人・避難所0か所、住家被害7棟。",
+          "source_ids": [
+            "kumamoto-report74-p3"
+          ]
+        },
+        "certification_and_livelihood": {
+          "state": "AVAILABLE",
+          "note": "被災者生活再建支援法の県全域適用。個別の受付件数及び窓口の稼働状況は要確認。",
+          "source_ids": [
+            "kumamoto-livelihood"
+          ]
+        },
+        "housing": {
+          "state": "UNKNOWN",
+          "note": "県掲載の適用21市町村には含まれない。個別住宅支援の有無は要確認。",
+          "source_ids": [
+            "kumamoto-emergency-repair"
+          ]
+        },
+        "community_recovery": {
+          "state": "UNKNOWN",
+          "note": "県の11月27日会議資料の地域支え合いセンター12市町一覧で、この地震に係る設置を個別確認できない。一般の相談受付の有無とは別。",
+          "source_ids": [
+            "kumamoto-recovery-p6"
+          ]
+        },
+        "social_welfare_and_volunteers": {
+          "state": "UNKNOWN",
+          "note": "熊本県の災害ボランティアセンター一覧にこの地震のセンター掲載なし。常設社協窓口と臨時センターは区別。",
+          "source_ids": [
+            "kumamoto-volunteer-coverage",
+            "kumamoto-social-council-directory"
+          ]
+        },
+        "staff_dispatch": {
+          "state": "UNKNOWN",
+          "note": "12月4日現在の行政職員受入人数は公表根拠で確定できない。",
+          "source_ids": [
+            "cabinet-nov13-p19"
+          ]
+        },
+        "essential_services_and_debris": {
+          "state": "UNKNOWN",
+          "note": "県の復旧復興資料と環境省の公費解体支援資料を確認。個別市町村の12月4日現在の給水・公費解体処理数は県全体・過去集計から推定しない。",
+          "source_ids": [
+            "kumamoto-recovery-index",
+            "env-waste-summary"
+          ]
+        },
+        "agriculture_and_business": {
+          "state": "AVAILABLE",
+          "note": "県の事業者再出発支援制度の適用条件を確認。自治体別の利用実績は未確認。",
+          "source_ids": [
+            "kumamoto-business-restart"
+          ]
+        }
+      }
+    },
+    {
+      "entity": "南小国町",
+      "social_welfare_council": "南小国町社会福祉協議会",
+      "checked_at": "2026-12-04T13:09:51+09:00",
+      "official_homepage": "https://www.town.minamioguni.lg.jp/top.html",
+      "individual_query": "南小国町 公式 令和8年熊本地震 受援 生活再建 仮設住宅 支援 災害ボランティア 2026 11月 12月",
+      "sources_checked": [
+        {
+          "url": "https://www.town.minamioguni.lg.jp/top.html",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.town.minamioguni.lg.jp/gyousei/saiga-fukyu/",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.town.minamioguni.lg.jp/news/2026/2943.html",
+          "status": 200,
+          "error": null
+        }
+      ],
+      "local_notices": [],
+      "facets": {
+        "damage_and_evacuation": {
+          "state": "OBSERVED",
+          "note": "県第74報の市町村別集計。避難者0人・避難所0か所、住家被害0棟。",
+          "source_ids": [
+            "kumamoto-report74-p3"
+          ]
+        },
+        "certification_and_livelihood": {
+          "state": "AVAILABLE",
+          "note": "被災者生活再建支援法の県全域適用。個別の受付件数及び窓口の稼働状況は要確認。",
+          "source_ids": [
+            "kumamoto-livelihood"
+          ]
+        },
+        "housing": {
+          "state": "UNKNOWN",
+          "note": "県掲載の適用21市町村には含まれない。個別住宅支援の有無は要確認。",
+          "source_ids": [
+            "kumamoto-emergency-repair"
+          ]
+        },
+        "community_recovery": {
+          "state": "UNKNOWN",
+          "note": "県の11月27日会議資料の地域支え合いセンター12市町一覧で、この地震に係る設置を個別確認できない。一般の相談受付の有無とは別。",
+          "source_ids": [
+            "kumamoto-recovery-p6"
+          ]
+        },
+        "social_welfare_and_volunteers": {
+          "state": "UNKNOWN",
+          "note": "熊本県の災害ボランティアセンター一覧にこの地震のセンター掲載なし。常設社協窓口と臨時センターは区別。",
+          "source_ids": [
+            "kumamoto-volunteer-coverage",
+            "kumamoto-social-council-directory"
+          ]
+        },
+        "staff_dispatch": {
+          "state": "UNKNOWN",
+          "note": "12月4日現在の行政職員受入人数は公表根拠で確定できない。",
+          "source_ids": [
+            "cabinet-nov13-p19"
+          ]
+        },
+        "essential_services_and_debris": {
+          "state": "UNKNOWN",
+          "note": "県の復旧復興資料と環境省の公費解体支援資料を確認。個別市町村の12月4日現在の給水・公費解体処理数は県全体・過去集計から推定しない。",
+          "source_ids": [
+            "kumamoto-recovery-index",
+            "env-waste-summary"
+          ]
+        },
+        "agriculture_and_business": {
+          "state": "AVAILABLE",
+          "note": "県の事業者再出発支援制度の適用条件を確認。自治体別の利用実績は未確認。",
+          "source_ids": [
+            "kumamoto-business-restart"
+          ]
+        }
+      }
+    },
+    {
+      "entity": "小国町",
+      "social_welfare_council": "小国町社会福祉協議会",
+      "checked_at": "2026-12-04T13:09:51+09:00",
+      "official_homepage": "http://www.town.kumamoto-oguni.lg.jp/",
+      "individual_query": "小国町 公式 令和8年熊本地震 受援 生活再建 仮設住宅 支援 災害ボランティア 2026 11月 12月",
+      "sources_checked": [
+        {
+          "url": "https://www.town.kumamoto-oguni.lg.jp/resource.php?e=4178ccfa70b0a65201d099cdae121f8d20ba04a4de13a567601dd7574d48878d36e5fc9495041e1e9b1cd0191cdc8212",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.town.kumamoto-oguni.lg.jp/gyoseijyoho/gyosei_kakukanojyoho/gyosei_kyoikuiinkai/gyosei_kyoikuiinkai_shisetsu/21687",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.town.kumamoto-oguni.lg.jp/resource.php?e=e1e7dd74104ad456617825d219ff902ee54ac84102001a6860774d31bc11659daac0283e16910ecbcfe75e45ec9f14e6",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.town.kumamoto-oguni.lg.jp/resource.php?e=76125b82a8a3edc6e38dd9896008082803e6b8ada53c169bddbb6d2273b177701a0d0e3daad276e1660f873fd1d05fa9",
+          "status": 200,
+          "error": null
+        }
+      ],
+      "local_notices": [],
+      "facets": {
+        "damage_and_evacuation": {
+          "state": "OBSERVED",
+          "note": "県第74報の市町村別集計。避難者0人・避難所0か所、住家被害0棟。",
+          "source_ids": [
+            "kumamoto-report74-p3"
+          ]
+        },
+        "certification_and_livelihood": {
+          "state": "AVAILABLE",
+          "note": "被災者生活再建支援法の県全域適用。個別の受付件数及び窓口の稼働状況は要確認。",
+          "source_ids": [
+            "kumamoto-livelihood"
+          ]
+        },
+        "housing": {
+          "state": "UNKNOWN",
+          "note": "県掲載の適用21市町村には含まれない。個別住宅支援の有無は要確認。",
+          "source_ids": [
+            "kumamoto-emergency-repair"
+          ]
+        },
+        "community_recovery": {
+          "state": "UNKNOWN",
+          "note": "県の11月27日会議資料の地域支え合いセンター12市町一覧で、この地震に係る設置を個別確認できない。一般の相談受付の有無とは別。",
+          "source_ids": [
+            "kumamoto-recovery-p6"
+          ]
+        },
+        "social_welfare_and_volunteers": {
+          "state": "UNKNOWN",
+          "note": "熊本県の災害ボランティアセンター一覧にこの地震のセンター掲載なし。常設社協窓口と臨時センターは区別。",
+          "source_ids": [
+            "kumamoto-volunteer-coverage",
+            "kumamoto-social-council-directory"
+          ]
+        },
+        "staff_dispatch": {
+          "state": "UNKNOWN",
+          "note": "12月4日現在の行政職員受入人数は公表根拠で確定できない。",
+          "source_ids": [
+            "cabinet-nov13-p19"
+          ]
+        },
+        "essential_services_and_debris": {
+          "state": "UNKNOWN",
+          "note": "県の復旧復興資料と環境省の公費解体支援資料を確認。個別市町村の12月4日現在の給水・公費解体処理数は県全体・過去集計から推定しない。",
+          "source_ids": [
+            "kumamoto-recovery-index",
+            "env-waste-summary"
+          ]
+        },
+        "agriculture_and_business": {
+          "state": "AVAILABLE",
+          "note": "県の事業者再出発支援制度の適用条件を確認。自治体別の利用実績は未確認。",
+          "source_ids": [
+            "kumamoto-business-restart"
+          ]
+        }
+      }
+    },
+    {
+      "entity": "産山村",
+      "social_welfare_council": "産山村社会福祉協議会",
+      "checked_at": "2026-12-04T13:09:51+09:00",
+      "official_homepage": "http://www.ubuyama-v.jp/",
+      "individual_query": "産山村 公式 令和8年熊本地震 受援 生活再建 仮設住宅 支援 災害ボランティア 2026 11月 12月",
+      "sources_checked": [
+        {
+          "url": "https://www.ubuyama-v.jp/soshikikarasagasu/kenkofukushika/kaigo_fukushi/2/index.html",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.ubuyama-v.jp/soshikikarasagasu/kikakushinkoka/events/information/1583.html",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.ubuyama-v.jp/material/files/group/3/cca9b069b732c3a4be63752e7ae66b38.pdf",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.ubuyama-v.jp/soshikikarasagasu/kenkofukushika/kaigo_fukushi/index.html",
+          "status": 200,
+          "error": null
+        }
+      ],
+      "local_notices": [],
+      "facets": {
+        "damage_and_evacuation": {
+          "state": "OBSERVED",
+          "note": "県第74報の市町村別集計。避難者0人・避難所0か所、住家被害0棟。",
+          "source_ids": [
+            "kumamoto-report74-p3"
+          ]
+        },
+        "certification_and_livelihood": {
+          "state": "AVAILABLE",
+          "note": "被災者生活再建支援法の県全域適用。個別の受付件数及び窓口の稼働状況は要確認。",
+          "source_ids": [
+            "kumamoto-livelihood"
+          ]
+        },
+        "housing": {
+          "state": "UNKNOWN",
+          "note": "県掲載の適用21市町村には含まれない。個別住宅支援の有無は要確認。",
+          "source_ids": [
+            "kumamoto-emergency-repair"
+          ]
+        },
+        "community_recovery": {
+          "state": "UNKNOWN",
+          "note": "県の11月27日会議資料の地域支え合いセンター12市町一覧で、この地震に係る設置を個別確認できない。一般の相談受付の有無とは別。",
+          "source_ids": [
+            "kumamoto-recovery-p6"
+          ]
+        },
+        "social_welfare_and_volunteers": {
+          "state": "UNKNOWN",
+          "note": "熊本県の災害ボランティアセンター一覧にこの地震のセンター掲載なし。常設社協窓口と臨時センターは区別。",
+          "source_ids": [
+            "kumamoto-volunteer-coverage",
+            "kumamoto-social-council-directory"
+          ]
+        },
+        "staff_dispatch": {
+          "state": "UNKNOWN",
+          "note": "12月4日現在の行政職員受入人数は公表根拠で確定できない。",
+          "source_ids": [
+            "cabinet-nov13-p19"
+          ]
+        },
+        "essential_services_and_debris": {
+          "state": "UNKNOWN",
+          "note": "県の復旧復興資料と環境省の公費解体支援資料を確認。個別市町村の12月4日現在の給水・公費解体処理数は県全体・過去集計から推定しない。",
+          "source_ids": [
+            "kumamoto-recovery-index",
+            "env-waste-summary"
+          ]
+        },
+        "agriculture_and_business": {
+          "state": "AVAILABLE",
+          "note": "県の事業者再出発支援制度の適用条件を確認。自治体別の利用実績は未確認。",
+          "source_ids": [
+            "kumamoto-business-restart"
+          ]
+        }
+      }
+    },
+    {
+      "entity": "高森町",
+      "social_welfare_council": "高森町社会福祉協議会",
+      "checked_at": "2026-12-04T13:09:51+09:00",
+      "official_homepage": "https://www.town.kumamoto-takamori.lg.jp/",
+      "individual_query": "高森町 公式 令和8年熊本地震 受援 生活再建 仮設住宅 支援 災害ボランティア 2026 11月 12月",
+      "sources_checked": [
+        {
+          "url": "https://www.town.kumamoto-takamori.lg.jp/",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.town.kumamoto-takamori.lg.jp/page/11075.html",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.town.kumamoto-takamori.lg.jp/page/10883.html",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.town.kumamoto-takamori.lg.jp/soshiki/list1-2.html",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.town.kumamoto-takamori.lg.jp/soshiki/3/",
+          "status": 200,
+          "error": null
+        }
+      ],
+      "local_notices": [],
+      "facets": {
+        "damage_and_evacuation": {
+          "state": "OBSERVED",
+          "note": "県第74報の市町村別集計。避難者0人・避難所0か所、住家被害3棟。",
+          "source_ids": [
+            "kumamoto-report74-p3"
+          ]
+        },
+        "certification_and_livelihood": {
+          "state": "AVAILABLE",
+          "note": "被災者生活再建支援法の県全域適用。個別の受付件数及び窓口の稼働状況は要確認。",
+          "source_ids": [
+            "kumamoto-livelihood"
+          ]
+        },
+        "housing": {
+          "state": "UNKNOWN",
+          "note": "県掲載の適用21市町村には含まれない。個別住宅支援の有無は要確認。",
+          "source_ids": [
+            "kumamoto-emergency-repair"
+          ]
+        },
+        "community_recovery": {
+          "state": "UNKNOWN",
+          "note": "県の11月27日会議資料の地域支え合いセンター12市町一覧で、この地震に係る設置を個別確認できない。一般の相談受付の有無とは別。",
+          "source_ids": [
+            "kumamoto-recovery-p6"
+          ]
+        },
+        "social_welfare_and_volunteers": {
+          "state": "UNKNOWN",
+          "note": "熊本県の災害ボランティアセンター一覧にこの地震のセンター掲載なし。常設社協窓口と臨時センターは区別。",
+          "source_ids": [
+            "kumamoto-volunteer-coverage",
+            "kumamoto-social-council-directory"
+          ]
+        },
+        "staff_dispatch": {
+          "state": "UNKNOWN",
+          "note": "12月4日現在の行政職員受入人数は公表根拠で確定できない。",
+          "source_ids": [
+            "cabinet-nov13-p19"
+          ]
+        },
+        "essential_services_and_debris": {
+          "state": "UNKNOWN",
+          "note": "県の復旧復興資料と環境省の公費解体支援資料を確認。個別市町村の12月4日現在の給水・公費解体処理数は県全体・過去集計から推定しない。",
+          "source_ids": [
+            "kumamoto-recovery-index",
+            "env-waste-summary"
+          ]
+        },
+        "agriculture_and_business": {
+          "state": "AVAILABLE",
+          "note": "県の事業者再出発支援制度の適用条件を確認。自治体別の利用実績は未確認。",
+          "source_ids": [
+            "kumamoto-business-restart"
+          ]
+        }
+      }
+    },
+    {
+      "entity": "西原村",
+      "social_welfare_council": "西原村社会福祉協議会",
+      "checked_at": "2026-12-04T13:09:51+09:00",
+      "official_homepage": "http://www.vill.nishihara.kumamoto.jp/",
+      "individual_query": "西原村 公式 令和8年熊本地震 受援 生活再建 仮設住宅 支援 災害ボランティア 2026 11月 12月",
+      "sources_checked": [
+        {
+          "url": "https://www.vill.nishihara.kumamoto.jp/kiji0032013/index.html",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.vill.nishihara.kumamoto.jp/kiji0032000/",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.vill.nishihara.kumamoto.jp/list00003.html",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.vill.nishihara.kumamoto.jp/kiji0032008/index.html",
+          "status": 200,
+          "error": null
+        }
+      ],
+      "local_notices": [],
+      "facets": {
+        "damage_and_evacuation": {
+          "state": "OBSERVED",
+          "note": "県第74報の市町村別集計。避難者0人・避難所0か所、住家被害94棟。",
+          "source_ids": [
+            "kumamoto-report74-p3"
+          ]
+        },
+        "certification_and_livelihood": {
+          "state": "AVAILABLE",
+          "note": "被災者生活再建支援法の県全域適用。県資料の市町村窓口一覧に掲載。",
+          "source_ids": [
+            "kumamoto-livelihood"
+          ]
+        },
+        "housing": {
+          "state": "AVAILABLE",
+          "note": "災害救助法の適用あり。",
+          "source_ids": [
+            "kumamoto-emergency-repair"
+          ]
+        },
+        "community_recovery": {
+          "state": "UNKNOWN",
+          "note": "県の11月27日会議資料の地域支え合いセンター12市町一覧で、この地震に係る設置を個別確認できない。一般の相談受付の有無とは別。",
+          "source_ids": [
+            "kumamoto-recovery-p6"
+          ]
+        },
+        "social_welfare_and_volunteers": {
+          "state": "UNKNOWN",
+          "note": "熊本県の災害ボランティアセンター一覧にこの地震のセンター掲載なし。常設社協窓口と臨時センターは区別。",
+          "source_ids": [
+            "kumamoto-volunteer-coverage",
+            "kumamoto-social-council-directory"
+          ]
+        },
+        "staff_dispatch": {
+          "state": "UNKNOWN",
+          "note": "12月4日現在の行政職員受入人数は公表根拠で確定できない。",
+          "source_ids": [
+            "cabinet-nov13-p19"
+          ]
+        },
+        "essential_services_and_debris": {
+          "state": "UNKNOWN",
+          "note": "県の復旧復興資料と環境省の公費解体支援資料を確認。個別市町村の12月4日現在の給水・公費解体処理数は県全体・過去集計から推定しない。",
+          "source_ids": [
+            "kumamoto-recovery-index",
+            "env-waste-summary"
+          ]
+        },
+        "agriculture_and_business": {
+          "state": "AVAILABLE",
+          "note": "県の事業者再出発支援制度の適用条件を確認。自治体別の利用実績は未確認。",
+          "source_ids": [
+            "kumamoto-business-restart"
+          ]
+        }
+      }
+    },
+    {
+      "entity": "南阿蘇村",
+      "social_welfare_council": "南阿蘇村社会福祉協議会",
+      "checked_at": "2026-12-04T13:09:51+09:00",
+      "official_homepage": "http://www.vill.minamiaso.lg.jp/",
+      "individual_query": "南阿蘇村 公式 令和8年熊本地震 受援 生活再建 仮設住宅 支援 災害ボランティア 2026 11月 12月",
+      "sources_checked": [
+        {
+          "url": "https://www.vill.minamiaso.lg.jp/kiji0034855/index.html",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.vill.minamiaso.lg.jp/kiji0034952/index.html",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.vill.minamiaso.lg.jp/kiji0035090/index.html",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.vill.minamiaso.lg.jp/gikai/kiji0034940/index.html",
+          "status": 200,
+          "error": null
+        }
+      ],
+      "local_notices": [],
+      "facets": {
+        "damage_and_evacuation": {
+          "state": "OBSERVED",
+          "note": "県第74報の市町村別集計。避難者0人・避難所0か所、住家被害30棟。",
+          "source_ids": [
+            "kumamoto-report74-p3"
+          ]
+        },
+        "certification_and_livelihood": {
+          "state": "AVAILABLE",
+          "note": "被災者生活再建支援法の県全域適用。個別の受付件数及び窓口の稼働状況は要確認。",
+          "source_ids": [
+            "kumamoto-livelihood"
+          ]
+        },
+        "housing": {
+          "state": "UNKNOWN",
+          "note": "県掲載の適用21市町村には含まれない。個別住宅支援の有無は要確認。",
+          "source_ids": [
+            "kumamoto-emergency-repair"
+          ]
+        },
+        "community_recovery": {
+          "state": "UNKNOWN",
+          "note": "県の11月27日会議資料の地域支え合いセンター12市町一覧で、この地震に係る設置を個別確認できない。一般の相談受付の有無とは別。",
+          "source_ids": [
+            "kumamoto-recovery-p6"
+          ]
+        },
+        "social_welfare_and_volunteers": {
+          "state": "UNKNOWN",
+          "note": "熊本県の災害ボランティアセンター一覧にこの地震のセンター掲載なし。常設社協窓口と臨時センターは区別。",
+          "source_ids": [
+            "kumamoto-volunteer-coverage",
+            "kumamoto-social-council-directory"
+          ]
+        },
+        "staff_dispatch": {
+          "state": "UNKNOWN",
+          "note": "12月4日現在の行政職員受入人数は公表根拠で確定できない。",
+          "source_ids": [
+            "cabinet-nov13-p19"
+          ]
+        },
+        "essential_services_and_debris": {
+          "state": "UNKNOWN",
+          "note": "県の復旧復興資料と環境省の公費解体支援資料を確認。個別市町村の12月4日現在の給水・公費解体処理数は県全体・過去集計から推定しない。",
+          "source_ids": [
+            "kumamoto-recovery-index",
+            "env-waste-summary"
+          ]
+        },
+        "agriculture_and_business": {
+          "state": "AVAILABLE",
+          "note": "県の事業者再出発支援制度の適用条件を確認。自治体別の利用実績は未確認。",
+          "source_ids": [
+            "kumamoto-business-restart"
+          ]
+        }
+      }
+    },
+    {
+      "entity": "御船町",
+      "social_welfare_council": "御船町社会福祉協議会",
+      "checked_at": "2026-12-04T13:09:51+09:00",
+      "official_homepage": "http://www.town.mifune.kumamoto.jp/default.aspx",
+      "individual_query": "御船町 公式 令和8年熊本地震 受援 生活再建 仮設住宅 支援 災害ボランティア 2026 11月 12月",
+      "sources_checked": [
+        {
+          "url": "https://www.town.mifune.kumamoto.jp/page9544.html?type=top",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.town.mifune.kumamoto.jp/page9373.html?type=top",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.town.mifune.kumamoto.jp/page9525.html",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.town.mifune.kumamoto.jp/page9394.html",
+          "status": 200,
+          "error": null
+        }
+      ],
+      "local_notices": [],
+      "facets": {
+        "damage_and_evacuation": {
+          "state": "OBSERVED",
+          "note": "県第74報の市町村別集計。避難者8人・避難所1か所、住家被害3162棟。",
+          "source_ids": [
+            "kumamoto-report74-p3"
+          ]
+        },
+        "certification_and_livelihood": {
+          "state": "AVAILABLE",
+          "note": "被災者生活再建支援法の県全域適用。県資料の市町村窓口一覧に掲載。",
+          "source_ids": [
+            "kumamoto-livelihood"
+          ]
+        },
+        "housing": {
+          "state": "AVAILABLE",
+          "note": "災害救助法の適用あり。",
+          "source_ids": [
+            "kumamoto-emergency-repair"
+          ]
+        },
+        "community_recovery": {
+          "state": "CURRENT",
+          "note": "御船町社会福祉協議会への委託として地域支え合いセンターを設置し、見守り等を実施。",
+          "source_ids": [
+            "kumamoto-recovery-p6"
+          ]
+        },
+        "social_welfare_and_volunteers": {
+          "state": "HISTORICAL",
+          "note": "閉所。募集終了",
+          "source_ids": [
+            "kumamoto-volunteer-coverage"
+          ]
+        },
+        "staff_dispatch": {
+          "state": "PARTIALLY_CONFIRMED",
+          "note": "他自治体の派遣・実績は分野別の派遣元監査を参照。",
+          "source_ids": [
+            "cabinet-nov13-p19",
+            "repository-municipal-review"
+          ]
+        },
+        "essential_services_and_debris": {
+          "state": "UNKNOWN",
+          "note": "県の復旧復興資料と環境省の公費解体支援資料を確認。個別市町村の12月4日現在の給水・公費解体処理数は県全体・過去集計から推定しない。",
+          "source_ids": [
+            "kumamoto-recovery-index",
+            "env-waste-summary"
+          ]
+        },
+        "agriculture_and_business": {
+          "state": "AVAILABLE",
+          "note": "県の事業者再出発支援制度の適用条件を確認。自治体別の利用実績は未確認。",
+          "source_ids": [
+            "kumamoto-business-restart"
+          ]
+        }
+      }
+    },
+    {
+      "entity": "嘉島町",
+      "social_welfare_council": "嘉島町社会福祉協議会",
+      "checked_at": "2026-12-04T13:09:51+09:00",
+      "official_homepage": "https://www.town.kumamoto-kashima.lg.jp/",
+      "individual_query": "嘉島町 公式 令和8年熊本地震 受援 生活再建 仮設住宅 支援 災害ボランティア 2026 11月 12月",
+      "sources_checked": [
+        {
+          "url": "https://www.town.kumamoto-kashima.lg.jp/",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.town.kumamoto-kashima.lg.jp/q/aview/55/6035.html",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.town.kumamoto-kashima.lg.jp/q/aview/123/6151.html",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.town.kumamoto-kashima.lg.jp/q/aview/1/6047.html",
+          "status": 200,
+          "error": null
+        }
+      ],
+      "local_notices": [],
+      "facets": {
+        "damage_and_evacuation": {
+          "state": "OBSERVED",
+          "note": "県第74報の市町村別集計。避難者0人・避難所0か所、住家被害917棟。",
+          "source_ids": [
+            "kumamoto-report74-p3"
+          ]
+        },
+        "certification_and_livelihood": {
+          "state": "AVAILABLE",
+          "note": "被災者生活再建支援法の県全域適用。県資料の市町村窓口一覧に掲載。",
+          "source_ids": [
+            "kumamoto-livelihood"
+          ]
+        },
+        "housing": {
+          "state": "AVAILABLE",
+          "note": "災害救助法の適用あり。",
+          "source_ids": [
+            "kumamoto-emergency-repair"
+          ]
+        },
+        "community_recovery": {
+          "state": "CURRENT",
+          "note": "嘉島町社会福祉協議会への委託として地域支え合いセンターを設置し、見守り等を実施。",
+          "source_ids": [
+            "kumamoto-recovery-p6"
+          ]
+        },
+        "social_welfare_and_volunteers": {
+          "state": "HISTORICAL",
+          "note": "閉所。募集終了",
+          "source_ids": [
+            "kumamoto-volunteer-coverage"
+          ]
+        },
+        "staff_dispatch": {
+          "state": "PARTIALLY_CONFIRMED",
+          "note": "他自治体の派遣・実績は分野別の派遣元監査を参照。",
+          "source_ids": [
+            "cabinet-nov13-p19",
+            "repository-municipal-review"
+          ]
+        },
+        "essential_services_and_debris": {
+          "state": "UNKNOWN",
+          "note": "県の復旧復興資料と環境省の公費解体支援資料を確認。個別市町村の12月4日現在の給水・公費解体処理数は県全体・過去集計から推定しない。",
+          "source_ids": [
+            "kumamoto-recovery-index",
+            "env-waste-summary"
+          ]
+        },
+        "agriculture_and_business": {
+          "state": "AVAILABLE",
+          "note": "県の事業者再出発支援制度の適用条件を確認。自治体別の利用実績は未確認。",
+          "source_ids": [
+            "kumamoto-business-restart"
+          ]
+        }
+      }
+    },
+    {
+      "entity": "益城町",
+      "social_welfare_council": "益城町社会福祉協議会",
+      "checked_at": "2026-12-04T13:09:51+09:00",
+      "official_homepage": "http://www.town.mashiki.lg.jp/",
+      "individual_query": "益城町 公式 令和8年熊本地震 受援 生活再建 仮設住宅 支援 災害ボランティア 2026 11月 12月",
+      "sources_checked": [
+        {
+          "url": "https://www.town.mashiki.lg.jp/list00538.html",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.town.mashiki.lg.jp/list01385.html",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.town.mashiki.lg.jp/kiji0038276/index.html",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.town.mashiki.lg.jp/kiji0038293/index.html",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.town.mashiki.lg.jp/kiji0037908/index.html",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.town.mashiki.lg.jp/kiji0038112/index.html",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.town.mashiki.lg.jp/kiji0038077/",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.town.mashiki.lg.jp/kiji0038180/index.html",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.town.mashiki.lg.jp/kiji0038084/",
+          "status": 200,
+          "error": null
+        }
+      ],
+      "local_notices": [],
+      "facets": {
+        "damage_and_evacuation": {
+          "state": "OBSERVED",
+          "note": "県第74報の市町村別集計。避難者0人・避難所0か所、住家被害4637棟。",
+          "source_ids": [
+            "kumamoto-report74-p3"
+          ]
+        },
+        "certification_and_livelihood": {
+          "state": "AVAILABLE",
+          "note": "被災者生活再建支援法の県全域適用。県資料の市町村窓口一覧に掲載。",
+          "source_ids": [
+            "kumamoto-livelihood"
+          ]
+        },
+        "housing": {
+          "state": "AVAILABLE",
+          "note": "災害救助法の適用あり。",
+          "source_ids": [
+            "kumamoto-emergency-repair"
+          ]
+        },
+        "community_recovery": {
+          "state": "CURRENT",
+          "note": "益城町社会福祉協議会への委託として地域支え合いセンターを設置し、見守り等を実施。",
+          "source_ids": [
+            "kumamoto-recovery-p6"
+          ]
+        },
+        "social_welfare_and_volunteers": {
+          "state": "HISTORICAL",
+          "note": "閉所。募集終了",
+          "source_ids": [
+            "kumamoto-volunteer-coverage"
+          ]
+        },
+        "staff_dispatch": {
+          "state": "UNKNOWN",
+          "note": "12月4日現在の行政職員受入人数は公表根拠で確定できない。",
+          "source_ids": [
+            "cabinet-nov13-p19"
+          ]
+        },
+        "essential_services_and_debris": {
+          "state": "UNKNOWN",
+          "note": "県の復旧復興資料と環境省の公費解体支援資料を確認。個別市町村の12月4日現在の給水・公費解体処理数は県全体・過去集計から推定しない。",
+          "source_ids": [
+            "kumamoto-recovery-index",
+            "env-waste-summary"
+          ]
+        },
+        "agriculture_and_business": {
+          "state": "AVAILABLE",
+          "note": "県の事業者再出発支援制度の適用条件を確認。自治体別の利用実績は未確認。",
+          "source_ids": [
+            "kumamoto-business-restart"
+          ]
+        }
+      }
+    },
+    {
+      "entity": "甲佐町",
+      "social_welfare_council": "甲佐町社会福祉協議会",
+      "checked_at": "2026-12-04T13:09:51+09:00",
+      "official_homepage": "https://www.town.kosa.lg.jp/",
+      "individual_query": "甲佐町 公式 令和8年熊本地震 受援 生活再建 仮設住宅 支援 災害ボランティア 2026 11月 12月",
+      "sources_checked": [
+        {
+          "url": "https://www.town.kosa.lg.jp/",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.town.kosa.lg.jp/q/aview/51/13627.html",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.town.kosa.lg.jp/q/aview/51/13683.html",
+          "status": 200,
+          "error": null
+        }
+      ],
+      "local_notices": [],
+      "facets": {
+        "damage_and_evacuation": {
+          "state": "OBSERVED",
+          "note": "県第74報の市町村別集計。避難者0人・避難所0か所、住家被害1567棟。",
+          "source_ids": [
+            "kumamoto-report74-p3"
+          ]
+        },
+        "certification_and_livelihood": {
+          "state": "AVAILABLE",
+          "note": "被災者生活再建支援法の県全域適用。県資料の市町村窓口一覧に掲載。",
+          "source_ids": [
+            "kumamoto-livelihood"
+          ]
+        },
+        "housing": {
+          "state": "AVAILABLE",
+          "note": "災害救助法の適用あり。県の仮設住宅整備資料に建設型の進捗を掲載。",
+          "source_ids": [
+            "kumamoto-emergency-repair",
+            "kumamoto-building-housing"
+          ]
+        },
+        "community_recovery": {
+          "state": "CURRENT",
+          "note": "甲佐町社会福祉協議会への委託として地域支え合いセンターを設置し、見守り等を実施。",
+          "source_ids": [
+            "kumamoto-recovery-p6"
+          ]
+        },
+        "social_welfare_and_volunteers": {
+          "state": "HISTORICAL",
+          "note": "閉所。募集終了",
+          "source_ids": [
+            "kumamoto-volunteer-coverage"
+          ]
+        },
+        "staff_dispatch": {
+          "state": "UNKNOWN",
+          "note": "12月4日現在の行政職員受入人数は公表根拠で確定できない。",
+          "source_ids": [
+            "cabinet-nov13-p19"
+          ]
+        },
+        "essential_services_and_debris": {
+          "state": "UNKNOWN",
+          "note": "県の復旧復興資料と環境省の公費解体支援資料を確認。個別市町村の12月4日現在の給水・公費解体処理数は県全体・過去集計から推定しない。",
+          "source_ids": [
+            "kumamoto-recovery-index",
+            "env-waste-summary"
+          ]
+        },
+        "agriculture_and_business": {
+          "state": "AVAILABLE",
+          "note": "県の事業者再出発支援制度の適用条件を確認。自治体別の利用実績は未確認。",
+          "source_ids": [
+            "kumamoto-business-restart"
+          ]
+        }
+      }
+    },
+    {
+      "entity": "山都町",
+      "social_welfare_council": "山都町社会福祉協議会",
+      "checked_at": "2026-12-04T13:09:51+09:00",
+      "official_homepage": "http://www.town.kumamoto-yamato.lg.jp/",
+      "individual_query": "山都町 公式 令和8年熊本地震 受援 生活再建 仮設住宅 支援 災害ボランティア 2026 11月 12月",
+      "sources_checked": [
+        {
+          "url": "https://www.town.kumamoto-yamato.lg.jp/gikai/kiji00310911/3_10911_30487_up_8ppuobdw.pdf",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.town.kumamoto-yamato.lg.jp/kiji00310779/index.html",
+          "status": null,
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://www.town.kumamoto-yamato.lg.jp/kiji00310858/index.html",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.town.kumamoto-yamato.lg.jp/kiji00310778/index.html",
+          "status": 200,
+          "error": null
+        }
+      ],
+      "local_notices": [],
+      "facets": {
+        "damage_and_evacuation": {
+          "state": "OBSERVED",
+          "note": "県第74報の市町村別集計。避難者0人・避難所0か所、住家被害140棟。",
+          "source_ids": [
+            "kumamoto-report74-p3"
+          ]
+        },
+        "certification_and_livelihood": {
+          "state": "AVAILABLE",
+          "note": "被災者生活再建支援法の県全域適用。個別の受付件数及び窓口の稼働状況は要確認。",
+          "source_ids": [
+            "kumamoto-livelihood"
+          ]
+        },
+        "housing": {
+          "state": "UNKNOWN",
+          "note": "県掲載の適用21市町村には含まれない。個別住宅支援の有無は要確認。",
+          "source_ids": [
+            "kumamoto-emergency-repair"
+          ]
+        },
+        "community_recovery": {
+          "state": "UNKNOWN",
+          "note": "県の11月27日会議資料の地域支え合いセンター12市町一覧で、この地震に係る設置を個別確認できない。一般の相談受付の有無とは別。",
+          "source_ids": [
+            "kumamoto-recovery-p6"
+          ]
+        },
+        "social_welfare_and_volunteers": {
+          "state": "UNKNOWN",
+          "note": "熊本県の災害ボランティアセンター一覧にこの地震のセンター掲載なし。常設社協窓口と臨時センターは区別。",
+          "source_ids": [
+            "kumamoto-volunteer-coverage",
+            "kumamoto-social-council-directory"
+          ]
+        },
+        "staff_dispatch": {
+          "state": "UNKNOWN",
+          "note": "12月4日現在の行政職員受入人数は公表根拠で確定できない。",
+          "source_ids": [
+            "cabinet-nov13-p19"
+          ]
+        },
+        "essential_services_and_debris": {
+          "state": "UNKNOWN",
+          "note": "県の復旧復興資料と環境省の公費解体支援資料を確認。個別市町村の12月4日現在の給水・公費解体処理数は県全体・過去集計から推定しない。",
+          "source_ids": [
+            "kumamoto-recovery-index",
+            "env-waste-summary"
+          ]
+        },
+        "agriculture_and_business": {
+          "state": "AVAILABLE",
+          "note": "県の事業者再出発支援制度の適用条件を確認。自治体別の利用実績は未確認。",
+          "source_ids": [
+            "kumamoto-business-restart"
+          ]
+        }
+      }
+    },
+    {
+      "entity": "八代市",
+      "social_welfare_council": "八代市社会福祉協議会",
+      "checked_at": "2026-12-04T13:09:51+09:00",
+      "official_homepage": "http://www.city.yatsushiro.lg.jp/",
+      "individual_query": "八代市 公式 令和8年熊本地震 受援 生活再建 仮設住宅 支援 災害ボランティア 2026 11月 12月",
+      "sources_checked": [
+        {
+          "url": "https://www.city.yatsushiro.lg.jp/kiji00327252/index.html",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.city.yatsushiro.lg.jp/kiji00326937/",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.city.yatsushiro.lg.jp/kiji00327216/",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.city.yatsushiro.lg.jp/kiji00327216/index.html",
+          "status": 200,
+          "error": null
+        }
+      ],
+      "local_notices": [],
+      "facets": {
+        "damage_and_evacuation": {
+          "state": "OBSERVED",
+          "note": "県第74報の市町村別集計。避難者473人・避難所10か所、住家被害28257棟。",
+          "source_ids": [
+            "kumamoto-report74-p3"
+          ]
+        },
+        "certification_and_livelihood": {
+          "state": "AVAILABLE",
+          "note": "被災者生活再建支援法の県全域適用。県資料の市町村窓口一覧に掲載。",
+          "source_ids": [
+            "kumamoto-livelihood"
+          ]
+        },
+        "housing": {
+          "state": "AVAILABLE",
+          "note": "災害救助法の適用あり。県の仮設住宅整備資料に建設型の進捗を掲載。",
+          "source_ids": [
+            "kumamoto-emergency-repair",
+            "kumamoto-building-housing"
+          ]
+        },
+        "community_recovery": {
+          "state": "CURRENT",
+          "note": "市社協への委託（一部NPOバルビー）として地域支え合いセンターを設置し、見守り等を実施。",
+          "source_ids": [
+            "kumamoto-recovery-p6"
+          ]
+        },
+        "social_welfare_and_volunteers": {
+          "state": "CURRENT",
+          "note": "開設。募集受付中（第13弾・個人）",
+          "source_ids": [
+            "kumamoto-volunteer-coverage"
+          ]
+        },
+        "staff_dispatch": {
+          "state": "PARTIALLY_CONFIRMED",
+          "note": "学校支援の派遣元は岡山県、大阪府、岩手県、北九州市（政府11月13日資料）。他自治体の派遣・実績は分野別の派遣元監査を参照。",
+          "source_ids": [
+            "cabinet-nov13-p19",
+            "repository-municipal-review"
+          ]
+        },
+        "essential_services_and_debris": {
+          "state": "UNKNOWN",
+          "note": "県の復旧復興資料と環境省の公費解体支援資料を確認。個別市町村の12月4日現在の給水・公費解体処理数は県全体・過去集計から推定しない。",
+          "source_ids": [
+            "kumamoto-recovery-index",
+            "env-waste-summary"
+          ]
+        },
+        "agriculture_and_business": {
+          "state": "CONFIRMED_AS_OF",
+          "note": "11月13日政府資料で営農再開支援の連携相談窓口の運用実績を確認。12月4日現在の相談件数は未確認。",
+          "source_ids": [
+            "cabinet-nov13-p12"
+          ]
+        }
+      }
+    },
+    {
+      "entity": "氷川町",
+      "social_welfare_council": "氷川町社会福祉協議会",
+      "checked_at": "2026-12-04T13:09:51+09:00",
+      "official_homepage": "https://www.town.hikawa.kumamoto.jp/",
+      "individual_query": "氷川町 公式 令和8年熊本地震 受援 生活再建 仮設住宅 支援 災害ボランティア 2026 11月 12月",
+      "sources_checked": [
+        {
+          "url": "https://www.town.hikawa.kumamoto.jp/",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.town.hikawa.kumamoto.jp/list00849.html",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.town.hikawa.kumamoto.jp/kinkyu.html",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.town.hikawa.kumamoto.jp/kiji0036768/index.html",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.town.hikawa.kumamoto.jp/kiji0036833/index.html",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.town.hikawa.kumamoto.jp/kiji0036783/index.html",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.town.hikawa.kumamoto.jp/kiji0036892/index.html",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.town.hikawa.kumamoto.jp/kiji0036755/index.html",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.town.hikawa.kumamoto.jp/kiji0036918/index.html",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.town.hikawa.kumamoto.jp/kiji0036786/index.html",
+          "status": 200,
+          "error": null
+        }
+      ],
+      "local_notices": [],
+      "facets": {
+        "damage_and_evacuation": {
+          "state": "OBSERVED",
+          "note": "県第74報の市町村別集計。避難者99人・避難所3か所、住家被害3217棟。",
+          "source_ids": [
+            "kumamoto-report74-p3"
+          ]
+        },
+        "certification_and_livelihood": {
+          "state": "AVAILABLE",
+          "note": "被災者生活再建支援法の県全域適用。県資料の市町村窓口一覧に掲載。",
+          "source_ids": [
+            "kumamoto-livelihood"
+          ]
+        },
+        "housing": {
+          "state": "AVAILABLE",
+          "note": "災害救助法の適用あり。県の仮設住宅整備資料に建設型の進捗を掲載。",
+          "source_ids": [
+            "kumamoto-emergency-repair",
+            "kumamoto-building-housing"
+          ]
+        },
+        "community_recovery": {
+          "state": "CURRENT",
+          "note": "氷川町社会福祉協議会への委託として地域支え合いセンターを設置し、見守り等を実施。",
+          "source_ids": [
+            "kumamoto-recovery-p6"
+          ]
+        },
+        "social_welfare_and_volunteers": {
+          "state": "CURRENT",
+          "note": "開設。事前申込受付終了（12月5日分）",
+          "source_ids": [
+            "kumamoto-volunteer-coverage"
+          ]
+        },
+        "staff_dispatch": {
+          "state": "PARTIALLY_CONFIRMED",
+          "note": "他自治体の派遣・実績は分野別の派遣元監査を参照。",
+          "source_ids": [
+            "cabinet-nov13-p19",
+            "repository-municipal-review"
+          ]
+        },
+        "essential_services_and_debris": {
+          "state": "UNKNOWN",
+          "note": "県の復旧復興資料と環境省の公費解体支援資料を確認。個別市町村の12月4日現在の給水・公費解体処理数は県全体・過去集計から推定しない。",
+          "source_ids": [
+            "kumamoto-recovery-index",
+            "env-waste-summary"
+          ]
+        },
+        "agriculture_and_business": {
+          "state": "CONFIRMED_AS_OF",
+          "note": "11月13日政府資料で営農再開支援の連携相談窓口の運用実績を確認。12月4日現在の相談件数は未確認。",
+          "source_ids": [
+            "cabinet-nov13-p12"
+          ]
+        }
+      }
+    },
+    {
+      "entity": "水俣市",
+      "social_welfare_council": "水俣市社会福祉協議会",
+      "checked_at": "2026-12-04T13:09:51+09:00",
+      "official_homepage": "http://www.city.minamata.lg.jp/",
+      "individual_query": "水俣市 公式 令和8年熊本地震 受援 生活再建 仮設住宅 支援 災害ボランティア 2026 11月 12月",
+      "sources_checked": [
+        {
+          "url": "https://www.city.minamata.lg.jp/kiji0034805/index.html",
+          "status": 200,
+          "error": null
+        }
+      ],
+      "local_notices": [],
+      "facets": {
+        "damage_and_evacuation": {
+          "state": "OBSERVED",
+          "note": "県第74報の市町村別集計。避難者0人・避難所0か所、住家被害214棟。",
+          "source_ids": [
+            "kumamoto-report74-p3"
+          ]
+        },
+        "certification_and_livelihood": {
+          "state": "AVAILABLE",
+          "note": "被災者生活再建支援法の県全域適用。県資料の市町村窓口一覧に掲載。",
+          "source_ids": [
+            "kumamoto-livelihood"
+          ]
+        },
+        "housing": {
+          "state": "AVAILABLE",
+          "note": "災害救助法の適用あり。",
+          "source_ids": [
+            "kumamoto-emergency-repair"
+          ]
+        },
+        "community_recovery": {
+          "state": "UNKNOWN",
+          "note": "県の11月27日会議資料の地域支え合いセンター12市町一覧で、この地震に係る設置を個別確認できない。一般の相談受付の有無とは別。",
+          "source_ids": [
+            "kumamoto-recovery-p6"
+          ]
+        },
+        "social_welfare_and_volunteers": {
+          "state": "UNKNOWN",
+          "note": "熊本県の災害ボランティアセンター一覧にこの地震のセンター掲載なし。常設社協窓口と臨時センターは区別。",
+          "source_ids": [
+            "kumamoto-volunteer-coverage",
+            "kumamoto-social-council-directory"
+          ]
+        },
+        "staff_dispatch": {
+          "state": "UNKNOWN",
+          "note": "12月4日現在の行政職員受入人数は公表根拠で確定できない。",
+          "source_ids": [
+            "cabinet-nov13-p19"
+          ]
+        },
+        "essential_services_and_debris": {
+          "state": "UNKNOWN",
+          "note": "県の復旧復興資料と環境省の公費解体支援資料を確認。個別市町村の12月4日現在の給水・公費解体処理数は県全体・過去集計から推定しない。",
+          "source_ids": [
+            "kumamoto-recovery-index",
+            "env-waste-summary"
+          ]
+        },
+        "agriculture_and_business": {
+          "state": "AVAILABLE",
+          "note": "県の事業者再出発支援制度の適用条件を確認。自治体別の利用実績は未確認。",
+          "source_ids": [
+            "kumamoto-business-restart"
+          ]
+        }
+      }
+    },
+    {
+      "entity": "芦北町",
+      "social_welfare_council": "芦北町社会福祉協議会",
+      "checked_at": "2026-12-04T13:09:51+09:00",
+      "official_homepage": "https://www.town.ashikita.lg.jp/",
+      "individual_query": "芦北町 公式 令和8年熊本地震 受援 生活再建 仮設住宅 支援 災害ボランティア 2026 11月 12月",
+      "sources_checked": [
+        {
+          "url": "https://www.town.ashikita.lg.jp/",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.town.ashikita.lg.jp/article.php?id=2111605",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.town.ashikita.lg.jp/chosei/soshiki/kenkoufukushi/2126340",
+          "status": null,
+          "error": "HTTP Error 404: Not Found"
+        }
+      ],
+      "local_notices": [
+        {
+          "label": "【令和8年熊本地震】 「義援金」、「寄附金」及び「ふるさと納税」の受付について / 芦北町",
+          "url": "https://www.town.ashikita.lg.jp/article.php?id=2111605",
+          "page_date": [
+            "更新日：2026年08月13日"
+          ]
+        }
+      ],
+      "facets": {
+        "damage_and_evacuation": {
+          "state": "OBSERVED",
+          "note": "県第74報の市町村別集計。避難者0人・避難所0か所、住家被害997棟。",
+          "source_ids": [
+            "kumamoto-report74-p3"
+          ]
+        },
+        "certification_and_livelihood": {
+          "state": "AVAILABLE",
+          "note": "被災者生活再建支援法の県全域適用。県資料の市町村窓口一覧に掲載。",
+          "source_ids": [
+            "kumamoto-livelihood"
+          ]
+        },
+        "housing": {
+          "state": "AVAILABLE",
+          "note": "災害救助法の適用あり。",
+          "source_ids": [
+            "kumamoto-emergency-repair"
+          ]
+        },
+        "community_recovery": {
+          "state": "CURRENT",
+          "note": "芦北町社会福祉協議会への委託として地域支え合いセンターを設置し、見守り等を実施。",
+          "source_ids": [
+            "kumamoto-recovery-p6"
+          ]
+        },
+        "social_welfare_and_volunteers": {
+          "state": "HISTORICAL",
+          "note": "閉所。募集終了",
+          "source_ids": [
+            "kumamoto-volunteer-coverage"
+          ]
+        },
+        "staff_dispatch": {
+          "state": "UNKNOWN",
+          "note": "12月4日現在の行政職員受入人数は公表根拠で確定できない。",
+          "source_ids": [
+            "cabinet-nov13-p19"
+          ]
+        },
+        "essential_services_and_debris": {
+          "state": "UNKNOWN",
+          "note": "県の復旧復興資料と環境省の公費解体支援資料を確認。個別市町村の12月4日現在の給水・公費解体処理数は県全体・過去集計から推定しない。",
+          "source_ids": [
+            "kumamoto-recovery-index",
+            "env-waste-summary"
+          ]
+        },
+        "agriculture_and_business": {
+          "state": "AVAILABLE",
+          "note": "県の事業者再出発支援制度の適用条件を確認。自治体別の利用実績は未確認。",
+          "source_ids": [
+            "kumamoto-business-restart"
+          ]
+        }
+      }
+    },
+    {
+      "entity": "津奈木町",
+      "social_welfare_council": "津奈木町社会福祉協議会",
+      "checked_at": "2026-12-04T13:09:51+09:00",
+      "official_homepage": "http://www.town.tsunagi.lg.jp/",
+      "individual_query": "津奈木町 公式 令和8年熊本地震 受援 生活再建 仮設住宅 支援 災害ボランティア 2026 11月 12月",
+      "sources_checked": [
+        {
+          "url": "https://www.town.tsunagi.lg.jp/kinkyu/pub/default.aspx?c_id=9",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.town.tsunagi.lg.jp/page4788.html",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.town.tsunagi.lg.jp/page4736.html?type=top",
+          "status": 200,
+          "error": null
+        }
+      ],
+      "local_notices": [],
+      "facets": {
+        "damage_and_evacuation": {
+          "state": "OBSERVED",
+          "note": "県第74報の市町村別集計。避難者0人・避難所0か所、住家被害65棟。",
+          "source_ids": [
+            "kumamoto-report74-p3"
+          ]
+        },
+        "certification_and_livelihood": {
+          "state": "AVAILABLE",
+          "note": "被災者生活再建支援法の県全域適用。県資料の市町村窓口一覧に掲載。",
+          "source_ids": [
+            "kumamoto-livelihood"
+          ]
+        },
+        "housing": {
+          "state": "AVAILABLE",
+          "note": "災害救助法の適用あり。",
+          "source_ids": [
+            "kumamoto-emergency-repair"
+          ]
+        },
+        "community_recovery": {
+          "state": "UNKNOWN",
+          "note": "県の11月27日会議資料の地域支え合いセンター12市町一覧で、この地震に係る設置を個別確認できない。一般の相談受付の有無とは別。",
+          "source_ids": [
+            "kumamoto-recovery-p6"
+          ]
+        },
+        "social_welfare_and_volunteers": {
+          "state": "UNKNOWN",
+          "note": "熊本県の災害ボランティアセンター一覧にこの地震のセンター掲載なし。常設社協窓口と臨時センターは区別。",
+          "source_ids": [
+            "kumamoto-volunteer-coverage",
+            "kumamoto-social-council-directory"
+          ]
+        },
+        "staff_dispatch": {
+          "state": "UNKNOWN",
+          "note": "12月4日現在の行政職員受入人数は公表根拠で確定できない。",
+          "source_ids": [
+            "cabinet-nov13-p19"
+          ]
+        },
+        "essential_services_and_debris": {
+          "state": "UNKNOWN",
+          "note": "県の復旧復興資料と環境省の公費解体支援資料を確認。個別市町村の12月4日現在の給水・公費解体処理数は県全体・過去集計から推定しない。",
+          "source_ids": [
+            "kumamoto-recovery-index",
+            "env-waste-summary"
+          ]
+        },
+        "agriculture_and_business": {
+          "state": "AVAILABLE",
+          "note": "県の事業者再出発支援制度の適用条件を確認。自治体別の利用実績は未確認。",
+          "source_ids": [
+            "kumamoto-business-restart"
+          ]
+        }
+      }
+    },
+    {
+      "entity": "人吉市",
+      "social_welfare_council": "人吉市社会福祉協議会",
+      "checked_at": "2026-12-04T13:09:51+09:00",
+      "official_homepage": "http://www.city.hitoyoshi.lg.jp/",
+      "individual_query": "人吉市 公式 令和8年熊本地震 受援 生活再建 仮設住宅 支援 災害ボランティア 2026 11月 12月",
+      "sources_checked": [
+        {
+          "url": "https://www.city.hitoyoshi.lg.jp/toppage/r8_jishin",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.city.hitoyoshi.lg.jp/kurashi/bosai_bohan/bosai/2503714",
+          "status": 200,
+          "error": null
+        }
+      ],
+      "local_notices": [],
+      "facets": {
+        "damage_and_evacuation": {
+          "state": "OBSERVED",
+          "note": "県第74報の市町村別集計。避難者0人・避難所0か所、住家被害71棟。",
+          "source_ids": [
+            "kumamoto-report74-p3"
+          ]
+        },
+        "certification_and_livelihood": {
+          "state": "AVAILABLE",
+          "note": "被災者生活再建支援法の県全域適用。個別の受付件数及び窓口の稼働状況は要確認。",
+          "source_ids": [
+            "kumamoto-livelihood"
+          ]
+        },
+        "housing": {
+          "state": "UNKNOWN",
+          "note": "県掲載の適用21市町村には含まれない。個別住宅支援の有無は要確認。",
+          "source_ids": [
+            "kumamoto-emergency-repair"
+          ]
+        },
+        "community_recovery": {
+          "state": "UNKNOWN",
+          "note": "県の11月27日会議資料の地域支え合いセンター12市町一覧で、この地震に係る設置を個別確認できない。一般の相談受付の有無とは別。",
+          "source_ids": [
+            "kumamoto-recovery-p6"
+          ]
+        },
+        "social_welfare_and_volunteers": {
+          "state": "UNKNOWN",
+          "note": "熊本県の災害ボランティアセンター一覧にこの地震のセンター掲載なし。常設社協窓口と臨時センターは区別。",
+          "source_ids": [
+            "kumamoto-volunteer-coverage",
+            "kumamoto-social-council-directory"
+          ]
+        },
+        "staff_dispatch": {
+          "state": "UNKNOWN",
+          "note": "12月4日現在の行政職員受入人数は公表根拠で確定できない。",
+          "source_ids": [
+            "cabinet-nov13-p19"
+          ]
+        },
+        "essential_services_and_debris": {
+          "state": "UNKNOWN",
+          "note": "県の復旧復興資料と環境省の公費解体支援資料を確認。個別市町村の12月4日現在の給水・公費解体処理数は県全体・過去集計から推定しない。",
+          "source_ids": [
+            "kumamoto-recovery-index",
+            "env-waste-summary"
+          ]
+        },
+        "agriculture_and_business": {
+          "state": "AVAILABLE",
+          "note": "県の事業者再出発支援制度の適用条件を確認。自治体別の利用実績は未確認。",
+          "source_ids": [
+            "kumamoto-business-restart"
+          ]
+        }
+      }
+    },
+    {
+      "entity": "錦町",
+      "social_welfare_council": "錦町社会福祉協議会",
+      "checked_at": "2026-12-04T13:09:51+09:00",
+      "official_homepage": "https://www.town.kumamoto-nishiki.lg.jp/",
+      "individual_query": "錦町 公式 令和8年熊本地震 受援 生活再建 仮設住宅 支援 災害ボランティア 2026 11月 12月",
+      "sources_checked": [
+        {
+          "url": "https://www.town.kumamoto-nishiki.lg.jp/",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.town.kumamoto-nishiki.lg.jp/kiji0031245/index.html",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.town.kumamoto-nishiki.lg.jp/kiji0031246/index.html",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.town.kumamoto-nishiki.lg.jp/bousai/kiji0031246/index.html",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.town.kumamoto-nishiki.lg.jp/kiji0031254/index.html",
+          "status": null,
+          "error": "HTTP Error 404: Not Found"
+        }
+      ],
+      "local_notices": [],
+      "facets": {
+        "damage_and_evacuation": {
+          "state": "OBSERVED",
+          "note": "県第74報の市町村別集計。避難者0人・避難所0か所、住家被害0棟。",
+          "source_ids": [
+            "kumamoto-report74-p3"
+          ]
+        },
+        "certification_and_livelihood": {
+          "state": "AVAILABLE",
+          "note": "被災者生活再建支援法の県全域適用。個別の受付件数及び窓口の稼働状況は要確認。",
+          "source_ids": [
+            "kumamoto-livelihood"
+          ]
+        },
+        "housing": {
+          "state": "UNKNOWN",
+          "note": "県掲載の適用21市町村には含まれない。個別住宅支援の有無は要確認。",
+          "source_ids": [
+            "kumamoto-emergency-repair"
+          ]
+        },
+        "community_recovery": {
+          "state": "UNKNOWN",
+          "note": "県の11月27日会議資料の地域支え合いセンター12市町一覧で、この地震に係る設置を個別確認できない。一般の相談受付の有無とは別。",
+          "source_ids": [
+            "kumamoto-recovery-p6"
+          ]
+        },
+        "social_welfare_and_volunteers": {
+          "state": "UNKNOWN",
+          "note": "熊本県の災害ボランティアセンター一覧にこの地震のセンター掲載なし。常設社協窓口と臨時センターは区別。",
+          "source_ids": [
+            "kumamoto-volunteer-coverage",
+            "kumamoto-social-council-directory"
+          ]
+        },
+        "staff_dispatch": {
+          "state": "UNKNOWN",
+          "note": "12月4日現在の行政職員受入人数は公表根拠で確定できない。",
+          "source_ids": [
+            "cabinet-nov13-p19"
+          ]
+        },
+        "essential_services_and_debris": {
+          "state": "UNKNOWN",
+          "note": "県の復旧復興資料と環境省の公費解体支援資料を確認。個別市町村の12月4日現在の給水・公費解体処理数は県全体・過去集計から推定しない。",
+          "source_ids": [
+            "kumamoto-recovery-index",
+            "env-waste-summary"
+          ]
+        },
+        "agriculture_and_business": {
+          "state": "AVAILABLE",
+          "note": "県の事業者再出発支援制度の適用条件を確認。自治体別の利用実績は未確認。",
+          "source_ids": [
+            "kumamoto-business-restart"
+          ]
+        }
+      }
+    },
+    {
+      "entity": "多良木町",
+      "social_welfare_council": "多良木町社会福祉協議会",
+      "checked_at": "2026-12-04T13:09:51+09:00",
+      "official_homepage": "http://www.town.taragi.lg.jp/",
+      "individual_query": "多良木町 公式 令和8年熊本地震 受援 生活再建 仮設住宅 支援 災害ボランティア 2026 11月 12月",
+      "sources_checked": [
+        {
+          "url": "https://www.town.taragi.lg.jp/gyousei/chosei_gikai/gyosei/oshirase/3433.html",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.town.taragi.lg.jp/material/files/group/12/situmon9.pdf",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.town.taragi.lg.jp/material/files/group/3/202610kouhoutaragi.pdf",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.town.taragi.lg.jp/gyousei/soshiki/kikakukanko/mati_osirase/2878.html",
+          "status": 200,
+          "error": null
+        }
+      ],
+      "local_notices": [],
+      "facets": {
+        "damage_and_evacuation": {
+          "state": "OBSERVED",
+          "note": "県第74報の市町村別集計。避難者0人・避難所0か所、住家被害11棟。",
+          "source_ids": [
+            "kumamoto-report74-p3"
+          ]
+        },
+        "certification_and_livelihood": {
+          "state": "AVAILABLE",
+          "note": "被災者生活再建支援法の県全域適用。個別の受付件数及び窓口の稼働状況は要確認。",
+          "source_ids": [
+            "kumamoto-livelihood"
+          ]
+        },
+        "housing": {
+          "state": "UNKNOWN",
+          "note": "県掲載の適用21市町村には含まれない。個別住宅支援の有無は要確認。",
+          "source_ids": [
+            "kumamoto-emergency-repair"
+          ]
+        },
+        "community_recovery": {
+          "state": "UNKNOWN",
+          "note": "県の11月27日会議資料の地域支え合いセンター12市町一覧で、この地震に係る設置を個別確認できない。一般の相談受付の有無とは別。",
+          "source_ids": [
+            "kumamoto-recovery-p6"
+          ]
+        },
+        "social_welfare_and_volunteers": {
+          "state": "UNKNOWN",
+          "note": "熊本県の災害ボランティアセンター一覧にこの地震のセンター掲載なし。常設社協窓口と臨時センターは区別。",
+          "source_ids": [
+            "kumamoto-volunteer-coverage",
+            "kumamoto-social-council-directory"
+          ]
+        },
+        "staff_dispatch": {
+          "state": "UNKNOWN",
+          "note": "12月4日現在の行政職員受入人数は公表根拠で確定できない。",
+          "source_ids": [
+            "cabinet-nov13-p19"
+          ]
+        },
+        "essential_services_and_debris": {
+          "state": "UNKNOWN",
+          "note": "県の復旧復興資料と環境省の公費解体支援資料を確認。個別市町村の12月4日現在の給水・公費解体処理数は県全体・過去集計から推定しない。",
+          "source_ids": [
+            "kumamoto-recovery-index",
+            "env-waste-summary"
+          ]
+        },
+        "agriculture_and_business": {
+          "state": "AVAILABLE",
+          "note": "県の事業者再出発支援制度の適用条件を確認。自治体別の利用実績は未確認。",
+          "source_ids": [
+            "kumamoto-business-restart"
+          ]
+        }
+      }
+    },
+    {
+      "entity": "湯前町",
+      "social_welfare_council": "湯前町社会福祉協議会",
+      "checked_at": "2026-12-04T13:09:51+09:00",
+      "official_homepage": "https://www.town.yunomae.lg.jp/",
+      "individual_query": "湯前町 公式 令和8年熊本地震 受援 生活再建 仮設住宅 支援 災害ボランティア 2026 11月 12月",
+      "sources_checked": [
+        {
+          "url": "https://www.town.yunomae.lg.jp/",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.town.yunomae.lg.jp/kiji0035742/index.html",
+          "status": 200,
+          "error": null
+        }
+      ],
+      "local_notices": [],
+      "facets": {
+        "damage_and_evacuation": {
+          "state": "OBSERVED",
+          "note": "県第74報の市町村別集計。避難者0人・避難所0か所、住家被害2棟。",
+          "source_ids": [
+            "kumamoto-report74-p3"
+          ]
+        },
+        "certification_and_livelihood": {
+          "state": "AVAILABLE",
+          "note": "被災者生活再建支援法の県全域適用。個別の受付件数及び窓口の稼働状況は要確認。",
+          "source_ids": [
+            "kumamoto-livelihood"
+          ]
+        },
+        "housing": {
+          "state": "UNKNOWN",
+          "note": "県掲載の適用21市町村には含まれない。個別住宅支援の有無は要確認。",
+          "source_ids": [
+            "kumamoto-emergency-repair"
+          ]
+        },
+        "community_recovery": {
+          "state": "UNKNOWN",
+          "note": "県の11月27日会議資料の地域支え合いセンター12市町一覧で、この地震に係る設置を個別確認できない。一般の相談受付の有無とは別。",
+          "source_ids": [
+            "kumamoto-recovery-p6"
+          ]
+        },
+        "social_welfare_and_volunteers": {
+          "state": "UNKNOWN",
+          "note": "熊本県の災害ボランティアセンター一覧にこの地震のセンター掲載なし。常設社協窓口と臨時センターは区別。",
+          "source_ids": [
+            "kumamoto-volunteer-coverage",
+            "kumamoto-social-council-directory"
+          ]
+        },
+        "staff_dispatch": {
+          "state": "UNKNOWN",
+          "note": "12月4日現在の行政職員受入人数は公表根拠で確定できない。",
+          "source_ids": [
+            "cabinet-nov13-p19"
+          ]
+        },
+        "essential_services_and_debris": {
+          "state": "UNKNOWN",
+          "note": "県の復旧復興資料と環境省の公費解体支援資料を確認。個別市町村の12月4日現在の給水・公費解体処理数は県全体・過去集計から推定しない。",
+          "source_ids": [
+            "kumamoto-recovery-index",
+            "env-waste-summary"
+          ]
+        },
+        "agriculture_and_business": {
+          "state": "AVAILABLE",
+          "note": "県の事業者再出発支援制度の適用条件を確認。自治体別の利用実績は未確認。",
+          "source_ids": [
+            "kumamoto-business-restart"
+          ]
+        }
+      }
+    },
+    {
+      "entity": "水上村",
+      "social_welfare_council": "水上村社会福祉協議会",
+      "checked_at": "2026-12-04T13:09:51+09:00",
+      "official_homepage": "http://www.vill.mizukami.lg.jp/",
+      "individual_query": "水上村 公式 令和8年熊本地震 受援 生活再建 仮設住宅 支援 災害ボランティア 2026 11月 12月",
+      "sources_checked": [
+        {
+          "url": "https://www.vill.mizukami.lg.jp/kiji0031340/index.html",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.vill.mizukami.lg.jp/kiji003436/3_436_6_dl_q_2608_filelib_6fcacd6241561c25a12acbf906cf7caf.pdf",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.vill.mizukami.lg.jp/kiji003452/3_452_7_dl_q_688_filelib_d03c83fa5121c25c63488c02c7ce8d6b.pdf",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.vill.mizukami.lg.jp/list00008.html",
+          "status": 200,
+          "error": null
+        }
+      ],
+      "local_notices": [],
+      "facets": {
+        "damage_and_evacuation": {
+          "state": "OBSERVED",
+          "note": "県第74報の市町村別集計。避難者0人・避難所0か所、住家被害0棟。",
+          "source_ids": [
+            "kumamoto-report74-p3"
+          ]
+        },
+        "certification_and_livelihood": {
+          "state": "AVAILABLE",
+          "note": "被災者生活再建支援法の県全域適用。個別の受付件数及び窓口の稼働状況は要確認。",
+          "source_ids": [
+            "kumamoto-livelihood"
+          ]
+        },
+        "housing": {
+          "state": "UNKNOWN",
+          "note": "県掲載の適用21市町村には含まれない。個別住宅支援の有無は要確認。",
+          "source_ids": [
+            "kumamoto-emergency-repair"
+          ]
+        },
+        "community_recovery": {
+          "state": "UNKNOWN",
+          "note": "県の11月27日会議資料の地域支え合いセンター12市町一覧で、この地震に係る設置を個別確認できない。一般の相談受付の有無とは別。",
+          "source_ids": [
+            "kumamoto-recovery-p6"
+          ]
+        },
+        "social_welfare_and_volunteers": {
+          "state": "UNKNOWN",
+          "note": "熊本県の災害ボランティアセンター一覧にこの地震のセンター掲載なし。常設社協窓口と臨時センターは区別。",
+          "source_ids": [
+            "kumamoto-volunteer-coverage",
+            "kumamoto-social-council-directory"
+          ]
+        },
+        "staff_dispatch": {
+          "state": "UNKNOWN",
+          "note": "12月4日現在の行政職員受入人数は公表根拠で確定できない。",
+          "source_ids": [
+            "cabinet-nov13-p19"
+          ]
+        },
+        "essential_services_and_debris": {
+          "state": "UNKNOWN",
+          "note": "県の復旧復興資料と環境省の公費解体支援資料を確認。個別市町村の12月4日現在の給水・公費解体処理数は県全体・過去集計から推定しない。",
+          "source_ids": [
+            "kumamoto-recovery-index",
+            "env-waste-summary"
+          ]
+        },
+        "agriculture_and_business": {
+          "state": "AVAILABLE",
+          "note": "県の事業者再出発支援制度の適用条件を確認。自治体別の利用実績は未確認。",
+          "source_ids": [
+            "kumamoto-business-restart"
+          ]
+        }
+      }
+    },
+    {
+      "entity": "相良村",
+      "social_welfare_council": "相良村社会福祉協議会",
+      "checked_at": "2026-12-04T13:09:51+09:00",
+      "official_homepage": "http://www.vill.sagara.lg.jp/",
+      "individual_query": "相良村 公式 令和8年熊本地震 受援 生活再建 仮設住宅 支援 災害ボランティア 2026 11月 12月",
+      "sources_checked": [
+        {
+          "url": "https://www.vill.sagara.lg.jp/q/aview/34/3176.html",
+          "status": null,
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://www.vill.sagara.lg.jp/q/aview/34/207.html",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.vill.sagara.lg.jp/dl?q=6103_filelib_39fed7633eb040a03684714cf104c991.pdf",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.vill.sagara.lg.jp/dl?q=970_filelib_f30e77a31ae2dc2106a77f4e17c23feb.pdf",
+          "status": 200,
+          "error": null
+        }
+      ],
+      "local_notices": [],
+      "facets": {
+        "damage_and_evacuation": {
+          "state": "OBSERVED",
+          "note": "県第74報の市町村別集計。避難者0人・避難所0か所、住家被害3棟。",
+          "source_ids": [
+            "kumamoto-report74-p3"
+          ]
+        },
+        "certification_and_livelihood": {
+          "state": "AVAILABLE",
+          "note": "被災者生活再建支援法の県全域適用。個別の受付件数及び窓口の稼働状況は要確認。",
+          "source_ids": [
+            "kumamoto-livelihood"
+          ]
+        },
+        "housing": {
+          "state": "UNKNOWN",
+          "note": "県掲載の適用21市町村には含まれない。個別住宅支援の有無は要確認。",
+          "source_ids": [
+            "kumamoto-emergency-repair"
+          ]
+        },
+        "community_recovery": {
+          "state": "UNKNOWN",
+          "note": "県の11月27日会議資料の地域支え合いセンター12市町一覧で、この地震に係る設置を個別確認できない。一般の相談受付の有無とは別。",
+          "source_ids": [
+            "kumamoto-recovery-p6"
+          ]
+        },
+        "social_welfare_and_volunteers": {
+          "state": "UNKNOWN",
+          "note": "熊本県の災害ボランティアセンター一覧にこの地震のセンター掲載なし。常設社協窓口と臨時センターは区別。",
+          "source_ids": [
+            "kumamoto-volunteer-coverage",
+            "kumamoto-social-council-directory"
+          ]
+        },
+        "staff_dispatch": {
+          "state": "UNKNOWN",
+          "note": "12月4日現在の行政職員受入人数は公表根拠で確定できない。",
+          "source_ids": [
+            "cabinet-nov13-p19"
+          ]
+        },
+        "essential_services_and_debris": {
+          "state": "UNKNOWN",
+          "note": "県の復旧復興資料と環境省の公費解体支援資料を確認。個別市町村の12月4日現在の給水・公費解体処理数は県全体・過去集計から推定しない。",
+          "source_ids": [
+            "kumamoto-recovery-index",
+            "env-waste-summary"
+          ]
+        },
+        "agriculture_and_business": {
+          "state": "AVAILABLE",
+          "note": "県の事業者再出発支援制度の適用条件を確認。自治体別の利用実績は未確認。",
+          "source_ids": [
+            "kumamoto-business-restart"
+          ]
+        }
+      }
+    },
+    {
+      "entity": "五木村",
+      "social_welfare_council": "五木村社会福祉協議会",
+      "checked_at": "2026-12-04T13:09:51+09:00",
+      "official_homepage": "http://www.vill.itsuki.lg.jp/",
+      "individual_query": "五木村 公式 令和8年熊本地震 受援 生活再建 仮設住宅 支援 災害ボランティア 2026 11月 12月",
+      "sources_checked": [
+        {
+          "url": "https://www.vill.itsuki.lg.jp/kiji003269/3_269_3_dl_q%3D5127_filelib_63ade110a91ec9cfd067e0297a7f3004.pdf",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.vill.itsuki.lg.jp/kiji003242/3_242_3_dl_q%3D4345_filelib_cbb51d2d1feeb82f0d14ac6dce89fda1.pdf",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.vill.itsuki.lg.jp/kiji003242/3_242_2_dl_q%3D4344_filelib_c70f899b90353e60b7cb55ca47b530ae.pdf",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.vill.itsuki.lg.jp/kiji003244/3_244_2_dl_q%3D4381_filelib_d2c3fcebcba902d4169bfadc1c852399.pdf",
+          "status": 200,
+          "error": null
+        }
+      ],
+      "local_notices": [],
+      "facets": {
+        "damage_and_evacuation": {
+          "state": "OBSERVED",
+          "note": "県第74報の市町村別集計。避難者0人・避難所0か所、住家被害0棟。",
+          "source_ids": [
+            "kumamoto-report74-p3"
+          ]
+        },
+        "certification_and_livelihood": {
+          "state": "AVAILABLE",
+          "note": "被災者生活再建支援法の県全域適用。個別の受付件数及び窓口の稼働状況は要確認。",
+          "source_ids": [
+            "kumamoto-livelihood"
+          ]
+        },
+        "housing": {
+          "state": "UNKNOWN",
+          "note": "県掲載の適用21市町村には含まれない。個別住宅支援の有無は要確認。",
+          "source_ids": [
+            "kumamoto-emergency-repair"
+          ]
+        },
+        "community_recovery": {
+          "state": "UNKNOWN",
+          "note": "県の11月27日会議資料の地域支え合いセンター12市町一覧で、この地震に係る設置を個別確認できない。一般の相談受付の有無とは別。",
+          "source_ids": [
+            "kumamoto-recovery-p6"
+          ]
+        },
+        "social_welfare_and_volunteers": {
+          "state": "UNKNOWN",
+          "note": "熊本県の災害ボランティアセンター一覧にこの地震のセンター掲載なし。常設社協窓口と臨時センターは区別。",
+          "source_ids": [
+            "kumamoto-volunteer-coverage",
+            "kumamoto-social-council-directory"
+          ]
+        },
+        "staff_dispatch": {
+          "state": "UNKNOWN",
+          "note": "12月4日現在の行政職員受入人数は公表根拠で確定できない。",
+          "source_ids": [
+            "cabinet-nov13-p19"
+          ]
+        },
+        "essential_services_and_debris": {
+          "state": "UNKNOWN",
+          "note": "県の復旧復興資料と環境省の公費解体支援資料を確認。個別市町村の12月4日現在の給水・公費解体処理数は県全体・過去集計から推定しない。",
+          "source_ids": [
+            "kumamoto-recovery-index",
+            "env-waste-summary"
+          ]
+        },
+        "agriculture_and_business": {
+          "state": "AVAILABLE",
+          "note": "県の事業者再出発支援制度の適用条件を確認。自治体別の利用実績は未確認。",
+          "source_ids": [
+            "kumamoto-business-restart"
+          ]
+        }
+      }
+    },
+    {
+      "entity": "山江村",
+      "social_welfare_council": "山江村社会福祉協議会",
+      "checked_at": "2026-12-04T13:09:51+09:00",
+      "official_homepage": "http://www.vill.yamae.lg.jp/",
+      "individual_query": "山江村 公式 令和8年熊本地震 受援 生活再建 仮設住宅 支援 災害ボランティア 2026 11月 12月",
+      "sources_checked": [
+        {
+          "url": "https://www.vill.yamae.lg.jp/kankou/kiji0031093/index.html",
+          "status": null,
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://www.vill.yamae.lg.jp/kiji00359/3_59_8_maruoka-No64.pdf",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.vill.yamae.lg.jp/kiji0031523/3_1523_shiryou1_ebitop28.pdf",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.vill.yamae.lg.jp/kiji003432/3_432_3_03kikaku2016.pdf",
+          "status": 200,
+          "error": null
+        }
+      ],
+      "local_notices": [],
+      "facets": {
+        "damage_and_evacuation": {
+          "state": "OBSERVED",
+          "note": "県第74報の市町村別集計。避難者0人・避難所0か所、住家被害0棟。",
+          "source_ids": [
+            "kumamoto-report74-p3"
+          ]
+        },
+        "certification_and_livelihood": {
+          "state": "AVAILABLE",
+          "note": "被災者生活再建支援法の県全域適用。個別の受付件数及び窓口の稼働状況は要確認。",
+          "source_ids": [
+            "kumamoto-livelihood"
+          ]
+        },
+        "housing": {
+          "state": "UNKNOWN",
+          "note": "県掲載の適用21市町村には含まれない。個別住宅支援の有無は要確認。",
+          "source_ids": [
+            "kumamoto-emergency-repair"
+          ]
+        },
+        "community_recovery": {
+          "state": "UNKNOWN",
+          "note": "県の11月27日会議資料の地域支え合いセンター12市町一覧で、この地震に係る設置を個別確認できない。一般の相談受付の有無とは別。",
+          "source_ids": [
+            "kumamoto-recovery-p6"
+          ]
+        },
+        "social_welfare_and_volunteers": {
+          "state": "UNKNOWN",
+          "note": "熊本県の災害ボランティアセンター一覧にこの地震のセンター掲載なし。常設社協窓口と臨時センターは区別。",
+          "source_ids": [
+            "kumamoto-volunteer-coverage",
+            "kumamoto-social-council-directory"
+          ]
+        },
+        "staff_dispatch": {
+          "state": "UNKNOWN",
+          "note": "12月4日現在の行政職員受入人数は公表根拠で確定できない。",
+          "source_ids": [
+            "cabinet-nov13-p19"
+          ]
+        },
+        "essential_services_and_debris": {
+          "state": "UNKNOWN",
+          "note": "県の復旧復興資料と環境省の公費解体支援資料を確認。個別市町村の12月4日現在の給水・公費解体処理数は県全体・過去集計から推定しない。",
+          "source_ids": [
+            "kumamoto-recovery-index",
+            "env-waste-summary"
+          ]
+        },
+        "agriculture_and_business": {
+          "state": "AVAILABLE",
+          "note": "県の事業者再出発支援制度の適用条件を確認。自治体別の利用実績は未確認。",
+          "source_ids": [
+            "kumamoto-business-restart"
+          ]
+        }
+      }
+    },
+    {
+      "entity": "球磨村",
+      "social_welfare_council": "球磨村社会福祉協議会",
+      "checked_at": "2026-12-04T13:09:51+09:00",
+      "official_homepage": "http://www.kumamura.com/",
+      "individual_query": "球磨村 公式 令和8年熊本地震 受援 生活再建 仮設住宅 支援 災害ボランティア 2026 11月 12月",
+      "sources_checked": [
+        {
+          "url": "https://www.kumamura.com/list00108.html",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.kumamura.com/list00006.html",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.kumamura.com/kiji003356/3_356_3_9ba8c34ef6f45ccd73f3ba02261d2ce9.pdf",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.kumamura.com/gyousei/wp-content/uploads/2021/05/fef772831c2b0d6aa4b0d87fa12dc601.pdf",
+          "status": null,
+          "error": "HTTP Error 404: Not Found"
+        }
+      ],
+      "local_notices": [],
+      "facets": {
+        "damage_and_evacuation": {
+          "state": "OBSERVED",
+          "note": "県第74報の市町村別集計。避難者0人・避難所0か所、住家被害2棟。",
+          "source_ids": [
+            "kumamoto-report74-p3"
+          ]
+        },
+        "certification_and_livelihood": {
+          "state": "AVAILABLE",
+          "note": "被災者生活再建支援法の県全域適用。個別の受付件数及び窓口の稼働状況は要確認。",
+          "source_ids": [
+            "kumamoto-livelihood"
+          ]
+        },
+        "housing": {
+          "state": "UNKNOWN",
+          "note": "県掲載の適用21市町村には含まれない。個別住宅支援の有無は要確認。",
+          "source_ids": [
+            "kumamoto-emergency-repair"
+          ]
+        },
+        "community_recovery": {
+          "state": "UNKNOWN",
+          "note": "県の11月27日会議資料の地域支え合いセンター12市町一覧で、この地震に係る設置を個別確認できない。一般の相談受付の有無とは別。",
+          "source_ids": [
+            "kumamoto-recovery-p6"
+          ]
+        },
+        "social_welfare_and_volunteers": {
+          "state": "UNKNOWN",
+          "note": "熊本県の災害ボランティアセンター一覧にこの地震のセンター掲載なし。常設社協窓口と臨時センターは区別。",
+          "source_ids": [
+            "kumamoto-volunteer-coverage",
+            "kumamoto-social-council-directory"
+          ]
+        },
+        "staff_dispatch": {
+          "state": "UNKNOWN",
+          "note": "12月4日現在の行政職員受入人数は公表根拠で確定できない。",
+          "source_ids": [
+            "cabinet-nov13-p19"
+          ]
+        },
+        "essential_services_and_debris": {
+          "state": "UNKNOWN",
+          "note": "県の復旧復興資料と環境省の公費解体支援資料を確認。個別市町村の12月4日現在の給水・公費解体処理数は県全体・過去集計から推定しない。",
+          "source_ids": [
+            "kumamoto-recovery-index",
+            "env-waste-summary"
+          ]
+        },
+        "agriculture_and_business": {
+          "state": "AVAILABLE",
+          "note": "県の事業者再出発支援制度の適用条件を確認。自治体別の利用実績は未確認。",
+          "source_ids": [
+            "kumamoto-business-restart"
+          ]
+        }
+      }
+    },
+    {
+      "entity": "あさぎり町",
+      "social_welfare_council": "あさぎり町社会福祉協議会",
+      "checked_at": "2026-12-04T13:09:51+09:00",
+      "official_homepage": "https://www.town.asagiri.lg.jp/",
+      "individual_query": "あさぎり町 公式 令和8年熊本地震 受援 生活再建 仮設住宅 支援 災害ボランティア 2026 11月 12月",
+      "sources_checked": [
+        {
+          "url": "https://www.town.asagiri.lg.jp/",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.town.asagiri.lg.jp/kiji0035203/index.html",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.town.asagiri.lg.jp/kiji0035204/index.html",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.town.asagiri.lg.jp/list00008.html",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.town.asagiri.lg.jp/kiji0033915/3_3915_37_dl_q_18977_filelib_d545551840f6ddd225f64b5b568df4df.pdf",
+          "status": 200,
+          "error": null
+        }
+      ],
+      "local_notices": [],
+      "facets": {
+        "damage_and_evacuation": {
+          "state": "OBSERVED",
+          "note": "県第74報の市町村別集計。避難者0人・避難所0か所、住家被害1棟。",
+          "source_ids": [
+            "kumamoto-report74-p3"
+          ]
+        },
+        "certification_and_livelihood": {
+          "state": "AVAILABLE",
+          "note": "被災者生活再建支援法の県全域適用。個別の受付件数及び窓口の稼働状況は要確認。",
+          "source_ids": [
+            "kumamoto-livelihood"
+          ]
+        },
+        "housing": {
+          "state": "UNKNOWN",
+          "note": "県掲載の適用21市町村には含まれない。個別住宅支援の有無は要確認。",
+          "source_ids": [
+            "kumamoto-emergency-repair"
+          ]
+        },
+        "community_recovery": {
+          "state": "UNKNOWN",
+          "note": "県の11月27日会議資料の地域支え合いセンター12市町一覧で、この地震に係る設置を個別確認できない。一般の相談受付の有無とは別。",
+          "source_ids": [
+            "kumamoto-recovery-p6"
+          ]
+        },
+        "social_welfare_and_volunteers": {
+          "state": "UNKNOWN",
+          "note": "熊本県の災害ボランティアセンター一覧にこの地震のセンター掲載なし。常設社協窓口と臨時センターは区別。",
+          "source_ids": [
+            "kumamoto-volunteer-coverage",
+            "kumamoto-social-council-directory"
+          ]
+        },
+        "staff_dispatch": {
+          "state": "UNKNOWN",
+          "note": "12月4日現在の行政職員受入人数は公表根拠で確定できない。",
+          "source_ids": [
+            "cabinet-nov13-p19"
+          ]
+        },
+        "essential_services_and_debris": {
+          "state": "UNKNOWN",
+          "note": "県の復旧復興資料と環境省の公費解体支援資料を確認。個別市町村の12月4日現在の給水・公費解体処理数は県全体・過去集計から推定しない。",
+          "source_ids": [
+            "kumamoto-recovery-index",
+            "env-waste-summary"
+          ]
+        },
+        "agriculture_and_business": {
+          "state": "AVAILABLE",
+          "note": "県の事業者再出発支援制度の適用条件を確認。自治体別の利用実績は未確認。",
+          "source_ids": [
+            "kumamoto-business-restart"
+          ]
+        }
+      }
+    },
+    {
+      "entity": "上天草市",
+      "social_welfare_council": "上天草市社会福祉協議会",
+      "checked_at": "2026-12-04T13:09:51+09:00",
+      "official_homepage": "http://www.city.kamiamakusa.kumamoto.jp/",
+      "individual_query": "上天草市 公式 令和8年熊本地震 受援 生活再建 仮設住宅 支援 災害ボランティア 2026 11月 12月",
+      "sources_checked": [
+        {
+          "url": "https://www.city.kamiamakusa.kumamoto.jp/q/aview/545/23366.html",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.city.kamiamakusa.kumamoto.jp/q/aview/545/23393.html",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.city.kamiamakusa.kumamoto.jp/q/aview/400/23163.html",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.city.kamiamakusa.kumamoto.jp/q/list/542.html",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.city.kamiamakusa.kumamoto.jp/q/aview/545/23180.html",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.city.kamiamakusa.kumamoto.jp/q/aview/400/23374.html",
+          "status": 200,
+          "error": null
+        }
+      ],
+      "local_notices": [],
+      "facets": {
+        "damage_and_evacuation": {
+          "state": "OBSERVED",
+          "note": "県第74報の市町村別集計。避難者0人・避難所0か所、住家被害1114棟。",
+          "source_ids": [
+            "kumamoto-report74-p3"
+          ]
+        },
+        "certification_and_livelihood": {
+          "state": "AVAILABLE",
+          "note": "被災者生活再建支援法の県全域適用。県資料の市町村窓口一覧に掲載。",
+          "source_ids": [
+            "kumamoto-livelihood"
+          ]
+        },
+        "housing": {
+          "state": "AVAILABLE",
+          "note": "災害救助法の適用あり。",
+          "source_ids": [
+            "kumamoto-emergency-repair"
+          ]
+        },
+        "community_recovery": {
+          "state": "CURRENT",
+          "note": "市直営として地域支え合いセンターを設置し、見守り等を実施。",
+          "source_ids": [
+            "kumamoto-recovery-p6"
+          ]
+        },
+        "social_welfare_and_volunteers": {
+          "state": "UNKNOWN",
+          "note": "熊本県の災害ボランティアセンター一覧にこの地震のセンター掲載なし。常設社協窓口と臨時センターは区別。",
+          "source_ids": [
+            "kumamoto-volunteer-coverage",
+            "kumamoto-social-council-directory"
+          ]
+        },
+        "staff_dispatch": {
+          "state": "UNKNOWN",
+          "note": "12月4日現在の行政職員受入人数は公表根拠で確定できない。",
+          "source_ids": [
+            "cabinet-nov13-p19"
+          ]
+        },
+        "essential_services_and_debris": {
+          "state": "UNKNOWN",
+          "note": "県の復旧復興資料と環境省の公費解体支援資料を確認。個別市町村の12月4日現在の給水・公費解体処理数は県全体・過去集計から推定しない。",
+          "source_ids": [
+            "kumamoto-recovery-index",
+            "env-waste-summary"
+          ]
+        },
+        "agriculture_and_business": {
+          "state": "AVAILABLE",
+          "note": "県の事業者再出発支援制度の適用条件を確認。自治体別の利用実績は未確認。",
+          "source_ids": [
+            "kumamoto-business-restart"
+          ]
+        }
+      }
+    },
+    {
+      "entity": "天草市",
+      "social_welfare_council": "天草市社会福祉協議会",
+      "checked_at": "2026-12-04T13:09:51+09:00",
+      "official_homepage": "http://www.city.amakusa.kumamoto.jp/",
+      "individual_query": "天草市 公式 令和8年熊本地震 受援 生活再建 仮設住宅 支援 災害ボランティア 2026 11月 12月",
+      "sources_checked": [
+        {
+          "url": "https://www.city.amakusa.kumamoto.jp/bousai/kiji00314592/index.html",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.city.amakusa.kumamoto.jp/bousai/kiji00314571/index.html",
+          "status": null,
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://www.city.amakusa.kumamoto.jp/kiji00314600/index.html",
+          "status": 200,
+          "error": null
+        }
+      ],
+      "local_notices": [],
+      "facets": {
+        "damage_and_evacuation": {
+          "state": "OBSERVED",
+          "note": "県第74報の市町村別集計。避難者0人・避難所0か所、住家被害251棟。",
+          "source_ids": [
+            "kumamoto-report74-p3"
+          ]
+        },
+        "certification_and_livelihood": {
+          "state": "AVAILABLE",
+          "note": "被災者生活再建支援法の県全域適用。県資料の市町村窓口一覧に掲載。",
+          "source_ids": [
+            "kumamoto-livelihood"
+          ]
+        },
+        "housing": {
+          "state": "AVAILABLE",
+          "note": "災害救助法の適用あり。",
+          "source_ids": [
+            "kumamoto-emergency-repair"
+          ]
+        },
+        "community_recovery": {
+          "state": "UNKNOWN",
+          "note": "県の11月27日会議資料の地域支え合いセンター12市町一覧で、この地震に係る設置を個別確認できない。一般の相談受付の有無とは別。",
+          "source_ids": [
+            "kumamoto-recovery-p6"
+          ]
+        },
+        "social_welfare_and_volunteers": {
+          "state": "UNKNOWN",
+          "note": "熊本県の災害ボランティアセンター一覧にこの地震のセンター掲載なし。常設社協窓口と臨時センターは区別。",
+          "source_ids": [
+            "kumamoto-volunteer-coverage",
+            "kumamoto-social-council-directory"
+          ]
+        },
+        "staff_dispatch": {
+          "state": "UNKNOWN",
+          "note": "12月4日現在の行政職員受入人数は公表根拠で確定できない。",
+          "source_ids": [
+            "cabinet-nov13-p19"
+          ]
+        },
+        "essential_services_and_debris": {
+          "state": "UNKNOWN",
+          "note": "県の復旧復興資料と環境省の公費解体支援資料を確認。個別市町村の12月4日現在の給水・公費解体処理数は県全体・過去集計から推定しない。",
+          "source_ids": [
+            "kumamoto-recovery-index",
+            "env-waste-summary"
+          ]
+        },
+        "agriculture_and_business": {
+          "state": "AVAILABLE",
+          "note": "県の事業者再出発支援制度の適用条件を確認。自治体別の利用実績は未確認。",
+          "source_ids": [
+            "kumamoto-business-restart"
+          ]
+        }
+      }
+    },
+    {
+      "entity": "苓北町",
+      "social_welfare_council": "苓北町社会福祉協議会",
+      "checked_at": "2026-12-04T13:09:51+09:00",
+      "official_homepage": "https://reihoku-kumamoto.jp/",
+      "individual_query": "苓北町 公式 令和8年熊本地震 受援 生活再建 仮設住宅 支援 災害ボランティア 2026 11月 12月",
+      "sources_checked": [
+        {
+          "url": "https://reihoku-kumamoto.jp/",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://reihoku-kumamoto.jp/kiji0031035/3_1035_shiryo1_reihoku1803.pdf",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://reihoku-kumamoto.jp/kiji0031016/3_1016_shiryo1_reihoku1608.pdf",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://reihoku-kumamoto.jp/default.html?site=1",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://reihoku-kumamoto.jp/kiji0031020/3_1020_shiryo1_reihoku1612.pdf",
+          "status": 200,
+          "error": null
+        }
+      ],
+      "local_notices": [],
+      "facets": {
+        "damage_and_evacuation": {
+          "state": "OBSERVED",
+          "note": "県第74報の市町村別集計。避難者0人・避難所0か所、住家被害0棟。",
+          "source_ids": [
+            "kumamoto-report74-p3"
+          ]
+        },
+        "certification_and_livelihood": {
+          "state": "AVAILABLE",
+          "note": "被災者生活再建支援法の県全域適用。個別の受付件数及び窓口の稼働状況は要確認。",
+          "source_ids": [
+            "kumamoto-livelihood"
+          ]
+        },
+        "housing": {
+          "state": "UNKNOWN",
+          "note": "県掲載の適用21市町村には含まれない。個別住宅支援の有無は要確認。",
+          "source_ids": [
+            "kumamoto-emergency-repair"
+          ]
+        },
+        "community_recovery": {
+          "state": "UNKNOWN",
+          "note": "県の11月27日会議資料の地域支え合いセンター12市町一覧で、この地震に係る設置を個別確認できない。一般の相談受付の有無とは別。",
+          "source_ids": [
+            "kumamoto-recovery-p6"
+          ]
+        },
+        "social_welfare_and_volunteers": {
+          "state": "UNKNOWN",
+          "note": "熊本県の災害ボランティアセンター一覧にこの地震のセンター掲載なし。常設社協窓口と臨時センターは区別。",
+          "source_ids": [
+            "kumamoto-volunteer-coverage",
+            "kumamoto-social-council-directory"
+          ]
+        },
+        "staff_dispatch": {
+          "state": "UNKNOWN",
+          "note": "12月4日現在の行政職員受入人数は公表根拠で確定できない。",
+          "source_ids": [
+            "cabinet-nov13-p19"
+          ]
+        },
+        "essential_services_and_debris": {
+          "state": "UNKNOWN",
+          "note": "県の復旧復興資料と環境省の公費解体支援資料を確認。個別市町村の12月4日現在の給水・公費解体処理数は県全体・過去集計から推定しない。",
+          "source_ids": [
+            "kumamoto-recovery-index",
+            "env-waste-summary"
+          ]
+        },
+        "agriculture_and_business": {
+          "state": "AVAILABLE",
+          "note": "県の事業者再出発支援制度の適用条件を確認。自治体別の利用実績は未確認。",
+          "source_ids": [
+            "kumamoto-business-restart"
+          ]
+        }
+      }
+    }
+  ]
+}
