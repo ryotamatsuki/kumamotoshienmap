@@ -1,5 +1,5 @@
 {
-  "reference_at": "2026-09-24T18:27:00+09:00",
+  "reference_at": "2026-12-04T13:04:58+09:00",
   "sources": [
     {
       "source_id": "tokyo-wave-0814",
@@ -474,8 +474,272 @@
       "checked_at": "2026-09-24T18:27:00+09:00",
       "rechecked_at": "2026-09-24T18:27:00+09:00",
       "note": "募金箱は2026年10月23日まで設置予定。9月24日時点で受付期間内の現行公式案内。"
+    },
+    {
+      "source_id": "check-20261204-9167246486187",
+      "title": "松山市公式の支援情報",
+      "publisher": "松山市",
+      "url": "https://www.city.matsuyama.ehime.jp/bosyu/kumamotojishinn.html",
+      "tier": 1,
+      "checked_at": "2026-12-04T13:12:31+09:00"
+    },
+    {
+      "source_id": "check-20261204-9d0e552a3d2ab",
+      "title": "四国中央市公式の支援情報",
+      "publisher": "四国中央市",
+      "url": "https://www.city.shikokuchuo.ehime.jp/life/sub/2/index-2.html",
+      "tier": 1,
+      "checked_at": "2026-12-04T13:12:31+09:00"
+    },
+    {
+      "source_id": "check-20261204-f0c505d58aa05",
+      "title": "東温市公式の支援情報",
+      "publisher": "東温市",
+      "url": "https://www.city.toon.ehime.jp/soshiki/8/14509.html",
+      "tier": 1,
+      "checked_at": "2026-12-04T13:12:31+09:00"
+    },
+    {
+      "source_id": "check-20261204-1f075b1a40700",
+      "title": "大洲市公式の支援情報",
+      "publisher": "大洲市",
+      "url": "https://www.city.ozu.ehime.jp/soshiki/kikakujoho/74527.html",
+      "tier": 1,
+      "checked_at": "2026-12-04T13:12:31+09:00"
+    },
+    {
+      "source_id": "check-20261204-33d3734014b90",
+      "title": "西予市公式の支援情報",
+      "publisher": "西予市",
+      "url": "https://www.city.seiyo.ehime.jp/shisei/index.html",
+      "tier": 1,
+      "checked_at": "2026-12-04T13:12:31+09:00"
+    },
+    {
+      "source_id": "check-20261204-e536e71c914ec",
+      "title": "内子町公式の支援情報",
+      "publisher": "内子町",
+      "url": "https://www.town.uchiko.ehime.jp/soshiki/53/furusatoouenkifukin2.html",
+      "tier": 1,
+      "checked_at": "2026-12-04T13:12:31+09:00"
+    },
+    {
+      "source_id": "check-20261204-9ab9eeedcf107",
+      "title": "西条市公式の派遣発表",
+      "publisher": "西条市",
+      "url": "https://www.city.saijo.ehime.jp/soshiki/kikikanri/kumamotohaken7.html",
+      "tier": 1,
+      "checked_at": "2026-12-04T13:12:31+09:00"
+    },
+    {
+      "source_id": "check-20261204-d890b301fa064",
+      "title": "由利本荘市公式の支援情報",
+      "publisher": "由利本荘市",
+      "url": "https://www.city.yurihonjo.lg.jp/1000007/1009445/1013711.html",
+      "tier": 1,
+      "checked_at": "2026-12-04T13:12:31+09:00"
+    },
+    {
+      "source_id": "check-20261204-7f4a37d9be4f1",
+      "title": "所沢市公式の支援情報",
+      "publisher": "所沢市",
+      "url": "https://www.city.tokorozawa.saitama.jp/kenko/chiikifukushi/nisseki/r8kumamoto.html",
+      "tier": 1,
+      "checked_at": "2026-12-04T13:12:31+09:00"
+    },
+    {
+      "source_id": "check-20261204-98e7db1dbabab",
+      "title": "二宮町公式の支援情報",
+      "publisher": "二宮町",
+      "url": "https://www.town.ninomiya.kanagawa.jp/0000003536.html",
+      "tier": 1,
+      "checked_at": "2026-12-04T13:12:31+09:00"
+    },
+    {
+      "source_id": "check-20261204-0eedc45584045",
+      "title": "千葉市公式の支援情報",
+      "publisher": "千葉市",
+      "url": "https://www.city.chiba.jp/hokenfukushi/kenkofukushi/chiikifukushi/2026kumamotojisinn.html",
+      "tier": 1,
+      "checked_at": "2026-12-04T13:12:31+09:00"
+    },
+    {
+      "source_id": "check-20261204-30e4e6c2b6c0e",
+      "title": "秦野市公式の支援情報",
+      "publisher": "秦野市",
+      "url": "https://www.city.hadano.kanagawa.jp/soshiki/5/1034/3/1/1/13919.html",
+      "tier": 1,
+      "checked_at": "2026-12-04T13:12:31+09:00"
+    },
+    {
+      "source_id": "check-20261204-f3e6814c5e843",
+      "title": "高島市公式の支援情報",
+      "publisher": "高島市",
+      "url": "https://www.city.takashima.lg.jp/soshiki/kenkofukushibu/shakaifukushika/1/15760.html",
+      "tier": 1,
+      "checked_at": "2026-12-04T13:12:31+09:00"
+    },
+    {
+      "source_id": "check-20261204-e59c2c9ecc864",
+      "title": "下関市公式の支援情報",
+      "publisher": "下関市",
+      "url": "https://www.city.shimonoseki.lg.jp/site/bosai/141259.html",
+      "tier": 1,
+      "checked_at": "2026-12-04T13:12:31+09:00"
+    },
+    {
+      "source_id": "check-20261204-436fdcd67816d",
+      "title": "大刀洗町公式の支援情報",
+      "publisher": "大刀洗町",
+      "url": "https://www.town.tachiarai.fukuoka.jp/bousai/kiji0032260/index.html",
+      "tier": 1,
+      "checked_at": "2026-12-04T13:12:31+09:00"
+    },
+    {
+      "source_id": "check-20261204-e8ba9ddf49fd0",
+      "title": "筑紫野市公式の支援情報",
+      "publisher": "筑紫野市",
+      "url": "https://www.city.chikushino.fukuoka.jp/soshiki/21/52729.html",
+      "tier": 1,
+      "checked_at": "2026-12-04T13:12:31+09:00"
+    },
+    {
+      "source_id": "check-20261204-3ce4f5587dba0",
+      "title": "那珂川市公式の支援情報",
+      "publisher": "那珂川市",
+      "url": "https://www.city.nakagawa.lg.jp/soshiki/53/kumamotozisinngiennkinn.html",
+      "tier": 1,
+      "checked_at": "2026-12-04T13:12:31+09:00"
+    },
+    {
+      "source_id": "check-20261204-e875dc612dbf7",
+      "title": "文京区公式の支援情報",
+      "publisher": "文京区",
+      "url": "https://www.city.bunkyo.lg.jp/b011/p001381.html",
+      "tier": 1,
+      "checked_at": "2026-12-04T13:12:31+09:00"
+    },
+    {
+      "source_id": "check-20261204-986902011139a",
+      "title": "葛飾区公式の支援情報",
+      "publisher": "葛飾区",
+      "url": "https://www2.city.katsushika.lg.jp/information/1000082/1005920/1043122.html",
+      "tier": 1,
+      "checked_at": "2026-12-04T13:12:31+09:00"
+    },
+    {
+      "source_id": "check-20261204-953d8fcd20185",
+      "title": "栃木市公式の支援情報",
+      "publisher": "栃木市",
+      "url": "https://www.city.tochigi.lg.jp/soshiki/25/92584.html",
+      "tier": 1,
+      "checked_at": "2026-12-04T13:12:31+09:00"
+    },
+    {
+      "source_id": "check-20261204-d6bba898e4a12",
+      "title": "多摩市公式の支援情報",
+      "publisher": "多摩市",
+      "url": "https://www.city.tama.lg.jp/kenkofukushi/danjyo/1010706/1021012.html",
+      "tier": 1,
+      "checked_at": "2026-12-04T13:12:31+09:00"
+    },
+    {
+      "source_id": "check-20261204-0b6e7c226fdfe",
+      "title": "山口市公式の支援情報",
+      "publisher": "山口市",
+      "url": "https://www.city.yamaguchi.lg.jp/soshiki/54/197941.html",
+      "tier": 1,
+      "checked_at": "2026-12-04T13:12:31+09:00"
+    },
+    {
+      "source_id": "check-20261204-ecae7650804d0",
+      "title": "萩市公式の支援情報",
+      "publisher": "萩市",
+      "url": "https://www.city.hagi.lg.jp/soshiki/33/h72342.html",
+      "tier": 1,
+      "checked_at": "2026-12-04T13:12:31+09:00"
+    },
+    {
+      "source_id": "check-20261204-6bcf9e8e6e4ca",
+      "title": "小松島市公式の支援情報",
+      "publisher": "小松島市",
+      "url": "https://www.city.komatsushima.lg.jp/docs/6111575.html",
+      "tier": 1,
+      "checked_at": "2026-12-04T13:12:31+09:00"
+    },
+    {
+      "source_id": "check-20261204-b366042a9fa53",
+      "title": "桐生市公式の支援情報",
+      "publisher": "桐生市",
+      "url": "https://www.city.kiryu.lg.jp/kurashi/fukushi/gienkin/1027446.html",
+      "tier": 1,
+      "checked_at": "2026-12-04T13:12:31+09:00"
+    },
+    {
+      "source_id": "check-20261204-760dda18d56c7",
+      "title": "福智町公式の支援情報",
+      "publisher": "福智町",
+      "url": "https://www.town.fukuchi.lg.jp/soshiki/kanzai/bousaikanri/bousaiinformation/3670.html",
+      "tier": 1,
+      "checked_at": "2026-12-04T13:12:31+09:00"
+    },
+    {
+      "source_id": "check-20261204-5e1815b4849dd",
+      "title": "川西町公式の支援情報",
+      "publisher": "川西町",
+      "url": "https://www.town.nara-kawanishi.lg.jp/0000008934.html",
+      "tier": 1,
+      "checked_at": "2026-12-04T13:12:31+09:00"
+    },
+    {
+      "source_id": "check-20261204-2a355dca17f8a",
+      "title": "潮来市公式の支援情報",
+      "publisher": "潮来市",
+      "url": "https://www.city.itako.lg.jp/furusato/furusato-info/page009057.html",
+      "tier": 1,
+      "checked_at": "2026-12-04T13:12:31+09:00"
+    },
+    {
+      "source_id": "check-20261204-45f8b0157ea39",
+      "title": "群馬県の熊本市派遣終了",
+      "publisher": "群馬県",
+      "url": "https://www.pref.gunma.jp/site/houdou/776891.html",
+      "tier": 2,
+      "checked_at": "2026-12-04T13:12:31+09:00"
+    },
+    {
+      "source_id": "check-20261204-db9c6fdb410aa",
+      "title": "秋田県派遣職員帰任報告",
+      "publisher": "秋田県",
+      "url": "https://www.pref.akita.lg.jp/pages/archive/99784",
+      "tier": 2,
+      "checked_at": "2026-12-04T13:12:31+09:00"
+    },
+    {
+      "source_id": "check-20261204-2fc4a51c1eca0",
+      "title": "取手市地震災害ボランティア情報",
+      "publisher": "取手市",
+      "url": "https://www.city.toride.ibaraki.jp/anzen-anshin/bosai/hisaishien/volunteer/r8kumamotojisin.html",
+      "tier": 1,
+      "checked_at": "2026-12-04T13:12:31+09:00"
+    },
+    {
+      "source_id": "check-20261204-3eec03095d05a",
+      "title": "指定都市市長会 対口支援実績",
+      "publisher": "指定都市市長会",
+      "url": "https://www.siteitosi.jp/conference/actionplan/r08_09_01_01.html",
+      "tier": 4,
+      "checked_at": "2026-12-04T13:12:31+09:00"
+    },
+    {
+      "source_id": "check-20261204-3117fff094c0f",
+      "title": "非常災害復旧復興本部 第2回資料",
+      "publisher": "防災庁・文部科学省",
+      "url": "https://www.bousai.go.jp/updates/r8kumamoto_jishin/pdf/hukkyuhonbu_dai2kai.pdf",
+      "tier": 4,
+      "checked_at": "2026-12-04T13:12:31+09:00"
     }
   ],
-  "checked_at": "2026-09-24T18:27:00+09:00",
-  "rechecked_at": "2026-09-24T18:27:00+09:00"
+  "checked_at": "2026-12-04T13:12:31+09:00",
+  "rechecked_at": "2026-12-04T13:12:31+09:00"
 }

@@ -26,6 +26,9 @@ function weekday(v){const d=new Date(v);return Number.isNaN(d.getTime())?'':new 
 
 let html=sourceHtml;
 const sourceLabel=(source,fallback)=>[source?.publisher,source?.title].filter(Boolean).join(' ')||fallback;
+const reportLabel=snapshot.damage_report
+ ? `熊本県第${snapshot.damage_report}報`
+ : '熊本県復旧・復興本部資料';
 const cards=[
  {id:'evacuees',label:'避難生活',value:`${n(snapshot.evacuees)}人`,note:`${snapshot.shelters}避難所・${snapshot.shelter_municipalities}市町／避難者${snapshot.evacuee_municipalities}市町（熊本県 ${mdhm(snapshot.as_of)}）`,href:prefectureSource.url,source:sourceLabel(prefectureSource,'熊本県 復旧・復興本部資料')},
  {id:'water',label:'上水道断水',value:water.display_value,note:water.display_note,href:waterSource.url,source:sourceLabel(waterSource,'熊本県 復旧・復興本部資料')},
@@ -40,11 +43,18 @@ html=html.slice(0,ks)+kpiHtml+html.slice(ke);
 function replaceOverview(impact,label,value,unit){
  const p=new RegExp(`<button class="overview-kpi" data-overview-impact="${impact}" type="button">[\\s\\S]*?<\\/button>`,'u');
  if(!p.test(html))throw new Error('overview KPI missing: '+impact);
- html=html.replace(p,`<button class="overview-kpi" data-overview-impact="${impact}" type="button"><div class="overview-kpi-label">${esc(label)}</div><div class="overview-kpi-value">${n(value)}<span class="overview-kpi-unit">${esc(unit)}</span></div><div class="overview-kpi-note">${esc(mdhm(snapshot.as_of))}・熊本県復旧・復興本部資料</div></button>`);
+ html=html.replace(p,`<button class="overview-kpi" data-overview-impact="${impact}" type="button"><div class="overview-kpi-label">${esc(label)}</div><div class="overview-kpi-value">${n(value)}<span class="overview-kpi-unit">${esc(unit)}</span></div><div class="overview-kpi-note">${esc(mdhm(snapshot.as_of))}・${esc(reportLabel)}</div></button>`);
 }
 replaceOverview('evacuees','避難者',snapshot.evacuees,'人');
 replaceOverview('casualties','人的被害',snapshot.human_damage,'人');
 replaceOverview('houses','住家被害',snapshot.housing_damage,'棟');
+const mapSnapshot=/(<div class="notice"><strong>読み方：<\/strong>支援情報は市町村等の<strong>支援ハブ<\/strong>に集約しています。被害・避難状況の県報スナップショットは)[^。]+(。現行避難所地図は)/u;
+if(snapshot.damage_report){
+ if(!mapSnapshot.test(html))throw new Error('map prefectural snapshot missing');
+ const label=`${reportLabel}（${mdhm(snapshot.as_of)}）の避難所${n(snapshot.shelters)}か所・避難者${n(snapshot.evacuees)}人です`;
+ html=html.replace(mapSnapshot,(_match,before,after)=>before+esc(label)+after);
+}
+
 
 const start='/* NEEDS_KPI_SOURCE_FIX_20260915_START */',end='/* NEEDS_KPI_SOURCE_FIX_20260915_END */';
 const os=html.indexOf(start);
@@ -56,7 +66,7 @@ const sourceJson={
 };
 const d=isoDate(snapshot.as_of),dateLabel=md(snapshot.as_of),time=String(snapshot.as_of).slice(11,16),wd=weekday(snapshot.as_of);
 let overlay=`${start}
-{const S=${JSON.stringify(snapshot)},SRC=${JSON.stringify(sourceJson)};const event=TIMELINE_EVENTS.find(v=>v.id==='t-current-status');if(event)Object.assign(event,{date:'${d}',dateLabel:'${dateLabel}',weekday:'${wd}',time:'${time}',phase:'recovery',actor:'kumamoto',title:'熊本県復旧・復興本部資料で被害・避難状況を更新',summary:'避難者'+S.evacuees.toLocaleString('ja-JP')+'人、開設避難所'+S.shelters+'か所、人的被害'+S.human_damage+'人、住家被害'+S.housing_damage.toLocaleString('ja-JP')+'棟。',detail:'熊本県復旧・復興本部の${mdhm(snapshot.as_of)}県全体値。公式避難所JSONは別定義・別時点で表示し、県公表'+S.shelters+'か所へ機械的に合わせない。',sourceLabel:SRC.prefecture.label,sourceUrl:SRC.prefecture.url,tags:['熊本県復旧・復興本部','${mdhm(snapshot.as_of)}','最新確認']});const U={'p-shelter':{title:'避難所運営・保健福祉',level:'very-high',observed:'熊本県${mdhm(snapshot.as_of)}資料では避難所'+S.shelters+'か所、避難者'+S.evacuees.toLocaleString('ja-JP')+'人。現行公式避難所JSONは取得時点の開設施設を別定義で表示する。',sourceLabel:SRC.prefecture.label,sourceUrl:SRC.prefecture.url},'p-water':{title:'井戸等の生活用水復旧・衛生支援',level:'medium',observed:${JSON.stringify(water.display_note)},sourceLabel:SRC.water.label,sourceUrl:SRC.water.url},'p-admin':{observed:'熊本県${mdhm(snapshot.as_of)}資料では住家被害'+S.housing_damage.toLocaleString('ja-JP')+'棟。市町別旧スナップショットとは時点が異なるため、県計と旧内訳を分離する。',sourceLabel:SRC.prefecture.label,sourceUrl:SRC.prefecture.url},'p-housing':{observed:'熊本県${mdhm(snapshot.as_of)}資料では住家被害'+S.housing_damage.toLocaleString('ja-JP')+'棟。確認済み県計を超えて推測しない。',sourceLabel:SRC.prefecture.label,sourceUrl:SRC.prefecture.url},'p-waste':{observed:${JSON.stringify(waste.display_note)},sourceLabel:SRC.waste.label,sourceUrl:SRC.waste.url}};for(const [id,v] of Object.entries(U)){const item=PROVINCE_NEEDS.find(q=>q.id===id);if(item)Object.assign(item,v);}const waterRecord=RECORDS.find(v=>v.id==='national-water');if(waterRecord)Object.assign(waterRecord,{status:'上水道の断水解消を確認',scale:'上水道断水：解消確認',period:'熊本県 8月31日復旧・復興本部',detail:${JSON.stringify(water.display_note)},asOf:'熊本県 8月31日',sourceLabel:SRC.water.label,sourceUrl:SRC.water.url});}
+{const S=${JSON.stringify(snapshot)},SRC=${JSON.stringify(sourceJson)};const event=TIMELINE_EVENTS.find(v=>v.id==='t-current-status');if(event)Object.assign(event,{date:'${d}',dateLabel:'${dateLabel}',weekday:'${wd}',time:'${time}',phase:'recovery',actor:'kumamoto',title:${JSON.stringify(reportLabel+'で被害・避難状況を更新')},summary:'避難者'+S.evacuees.toLocaleString('ja-JP')+'人、開設避難所'+S.shelters+'か所、人的被害'+S.human_damage+'人、住家被害'+S.housing_damage.toLocaleString('ja-JP')+'棟。',detail:'${reportLabel}（${mdhm(snapshot.as_of)}）の県全体値。公式避難所JSONは別定義・別時点で表示し、県公表'+S.shelters+'か所へ機械的に合わせない。',sourceLabel:SRC.prefecture.label,sourceUrl:SRC.prefecture.url,tags:[${JSON.stringify(reportLabel)},'${mdhm(snapshot.as_of)}','最新確認']});const U={'p-shelter':{title:'避難所運営・保健福祉',level:'very-high',observed:'${reportLabel}（${mdhm(snapshot.as_of)}）では避難所'+S.shelters+'か所、避難者'+S.evacuees.toLocaleString('ja-JP')+'人。現行公式避難所JSONは取得時点の開設施設を別定義で表示する。',sourceLabel:SRC.prefecture.label,sourceUrl:SRC.prefecture.url},'p-water':{title:'井戸等の生活用水復旧・衛生支援',level:'medium',observed:${JSON.stringify(water.display_note)},sourceLabel:SRC.water.label,sourceUrl:SRC.water.url},'p-admin':{observed:'${reportLabel}（${mdhm(snapshot.as_of)}）では住家被害'+S.housing_damage.toLocaleString('ja-JP')+'棟。市町別旧スナップショットとは時点が異なるため、県計と旧内訳を分離する。',sourceLabel:SRC.prefecture.label,sourceUrl:SRC.prefecture.url},'p-housing':{observed:'${reportLabel}（${mdhm(snapshot.as_of)}）では住家被害'+S.housing_damage.toLocaleString('ja-JP')+'棟。確認済み県計を超えて推測しない。',sourceLabel:SRC.prefecture.label,sourceUrl:SRC.prefecture.url},'p-waste':{observed:${JSON.stringify(waste.display_note)},sourceLabel:SRC.waste.label,sourceUrl:SRC.waste.url}};for(const [id,v] of Object.entries(U)){const item=PROVINCE_NEEDS.find(q=>q.id===id);if(item)Object.assign(item,v);}const waterRecord=RECORDS.find(v=>v.id==='national-water');if(waterRecord)Object.assign(waterRecord,{status:'上水道の断水解消を確認',scale:'上水道断水：解消確認',period:'熊本県 8月31日復旧・復興本部',detail:${JSON.stringify(water.display_note)},asOf:'熊本県 8月31日',sourceLabel:SRC.water.label,sourceUrl:SRC.water.url});}
 ${end}`;
 
 const material=audit.material_support||null,wellRecovery=audit.well_recovery||null,localShelters=Array.isArray(audit.local_shelter_updates)?audit.local_shelter_updates:[];

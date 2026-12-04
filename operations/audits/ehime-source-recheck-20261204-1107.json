@@ -1,0 +1,276 @@
+{
+  "schema_version": 1,
+  "reference_at": "2026-12-04T11:42:31+09:00",
+  "checked_at": "2026-12-04T11:42:31+09:00",
+  "source_url": "https://www.pref.ehime.jp/uploaded/attachment/195652.pdf",
+  "source_as_of": "2026-11-27T12:00:00+09:00",
+  "human_support": {
+    "total": {
+      "persons": 499,
+      "person_days": 2752
+    },
+    "counterpart_support": {
+      "persons": 285,
+      "person_days": 1663,
+      "period": "8/1～終期未定",
+      "current_headcount": null,
+      "dispatch_round": 20,
+      "prepared_round": 21,
+      "prefecture_persons": 95,
+      "municipal_persons": 190,
+      "prefecture_person_days": 554,
+      "municipal_person_days": 1109,
+      "current": true
+    },
+    "public_health": {
+      "persons": 44,
+      "person_days": 260,
+      "started_on": "2026-08-02",
+      "ended_on": "2026-09-30",
+      "state": "HISTORICAL"
+    },
+    "dwat": {
+      "persons": 52,
+      "person_days": 153,
+      "started_on": "2026-08-12",
+      "ended_on": "2026-09-30",
+      "state": "HISTORICAL"
+    }
+  },
+  "counterpart": {
+    "persons": 285,
+    "person_days": 1663
+  },
+  "health": {
+    "persons": 44,
+    "person_days": 260
+  },
+  "dwat": {
+    "persons": 52,
+    "person_days": 153
+  },
+  "programs": {
+    "dmat": {
+      "persons": 39,
+      "person_days": 150,
+      "started_on": "2026-07-31",
+      "ended_on": "2026-08-25",
+      "state": "HISTORICAL"
+    },
+    "dpat": {
+      "persons": 8,
+      "person_days": 32,
+      "started_on": "2026-08-02",
+      "ended_on": "2026-08-12",
+      "state": "HISTORICAL"
+    },
+    "police_total": {
+      "persons": 69,
+      "person_days": 488,
+      "started_on": "2026-08-01",
+      "ended_on": "2026-10-08",
+      "state": "HISTORICAL"
+    },
+    "volunteer_dispatch": {
+      "persons": 81,
+      "person_days": 162,
+      "started_on": "2026-08-27",
+      "ended_on": "2026-11-22",
+      "state": "HISTORICAL"
+    },
+    "jrat": {
+      "persons": 15,
+      "person_days": 66,
+      "started_on": "2026-08-17",
+      "ended_on": "2026-09-25",
+      "state": "HISTORICAL"
+    },
+    "social_welfare_council_staff": {
+      "persons": 33,
+      "person_days": 165,
+      "started_on": "2026-08-16",
+      "ended_on": "2026-11-16",
+      "state": "HISTORICAL"
+    },
+    "social_welfare_facility_staff": {
+      "persons": 11,
+      "person_days": 48,
+      "started_on": "2026-09-05",
+      "ended_on": "2026-10-19",
+      "state": "HISTORICAL"
+    },
+    "building_risk_assessor": {
+      "persons": 2,
+      "person_days": 6,
+      "started_on": "2026-08-08",
+      "ended_on": "2026-08-10",
+      "state": "HISTORICAL"
+    },
+    "redcross_relief": {
+      "persons": 20,
+      "person_days": 106,
+      "state": "HISTORICAL",
+      "ended_on": "2026-09-09"
+    },
+    "redcross_medical_coordination": {
+      "persons": 3,
+      "person_days": 18,
+      "state": "HISTORICAL",
+      "ended_on": "2026-08-25"
+    },
+    "redcross_mental_care": {
+      "persons": 4,
+      "person_days": 20,
+      "state": "HISTORICAL",
+      "ended_on": "2026-08-27"
+    }
+  },
+  "material_support": {
+    "prefectural_large_toilet_truck": {
+      "location": "竜北中学校",
+      "ended_on": "2026-09-07"
+    },
+    "shower_wash_system": {
+      "ended_on": "2026-08-26"
+    },
+    "consultation_housing": {
+      "available_units": 163
+    }
+  },
+  "donations": {
+    "amount_yen": 38763793,
+    "as_of_date": "2026-11-26",
+    "first_remittance_yen": 37690040
+  },
+  "blocking_unresolved": [],
+  "recheck_note": "公式ページに掲載されている11月27日12時版の全5ページを確認。12月4日版は11時台の確認時に未掲載。",
+  "source_index_url": "https://www.pref.ehime.jp/page/154856.html",
+  "medium_long_term": {
+    "persons": 2,
+    "period": "2026-11-01～2027-03-31",
+    "destinations": [
+      [
+        "宇城市",
+        "建築",
+        1
+      ],
+      [
+        "熊本県庁",
+        "行政事務",
+        1
+      ]
+    ],
+    "note": "資料上の中長期派遣2人は別掲。人的支援総計に合算しない。派遣先・派遣期間を公式資料で確認。"
+  },
+  "dashboard_record_updates": {
+    "ehime-management": {
+      "status": "11月27日資料で継続を確認",
+      "scale": "285人／延1,663人日（累計）",
+      "period": "8月1日～終期未定",
+      "detail": "氷川町への対口支援。県95人・市町190人の累計。第1～20陣、第21陣まで準備済み。現在派遣中の人数は未確認。"
+    },
+    "ehime-health": {
+      "status": "活動終了（9月30日）",
+      "scale": "44人（延260人日）",
+      "period": "8月2日～9月30日",
+      "detail": "保健師等第1～12班を氷川町健康センターへ派遣。"
+    },
+    "ehime-dwat": {
+      "status": "活動終了（9月30日）",
+      "scale": "52人（延153人日）",
+      "period": "8月12日～9月30日",
+      "detail": "DWAT第1～17班を八代市・宇城市内避難所等へ派遣。"
+    },
+    "ehime-dmat": {
+      "status": "活動終了（8月25日）",
+      "scale": "39人（延150人日）",
+      "period": "7月31日～8月25日",
+      "detail": "愛媛DMAT第1～2陣とコーディネーションチーム第1～3陣の派遣実績。"
+    },
+    "ehime-dpat": {
+      "status": "活動終了（8月12日）",
+      "scale": "8人（延32人日）",
+      "period": "8月2日～8月12日",
+      "detail": "愛媛DPAT第1～2陣は活動終了。"
+    },
+    "ehime-police": {
+      "status": "活動終了（10月8日）",
+      "scale": "69人（延488人日）",
+      "period": "8月1日～10月8日",
+      "detail": "県警各部隊の派遣実績。特別自動車警ら部隊は10月8日に活動終了。"
+    },
+    "ehime-assessor": {
+      "status": "活動終了（8月10日）",
+      "scale": "2人（延6人日）",
+      "period": "8月8日～8月10日",
+      "detail": "被災建築物応急危険度判定第1班を熊本市へ派遣。"
+    },
+    "ehime-jrat": {
+      "status": "活動終了（9月25日）",
+      "scale": "15人（延66人日）",
+      "period": "8月17日～9月25日",
+      "detail": "JRAT第1～5班を八代市・氷川町を中心とした地域へ派遣。"
+    },
+    "ehime-social-welfare": {
+      "status": "活動終了（11月16日）",
+      "scale": "33人（延165人日）",
+      "period": "8月16日～11月16日",
+      "detail": "県・市町社協職員の第1～13班を宇城市災害ボランティアセンターへ派遣。"
+    },
+    "ehime-volunteer-dispatch": {
+      "status": "活動終了（11月22日）",
+      "scale": "81人（延162人日）",
+      "period": "8月27日～11月22日",
+      "detail": "災害ボランティア第1～6陣を宇城市・八代市へ派遣。"
+    },
+    "ehime-social-welfare-facility": {
+      "status": "活動終了（10月19日）",
+      "scale": "11人（延48人日）",
+      "period": "9月5日～10月19日",
+      "detail": "社会福祉施設職員の第1～6班を社会福祉施設・福祉避難所へ派遣。"
+    },
+    "ehime-base": {
+      "status": "愛媛県の公表値",
+      "scale": "提供可能住宅163戸",
+      "period": "11月27日12時資料",
+      "detail": "県・市町営住宅等163戸を提供可能。県大型トイレカーは9月7日、循環式シャワー・手洗機等は8月26日に運用終了。"
+    },
+    "ehime-redcross": {
+      "status": "活動終了（9月9日）",
+      "scale": "20人（延106人日）",
+      "period": "8月8日～9月9日",
+      "detail": "日本赤十字社愛媛県支部救護班第1～3班。"
+    },
+    "ehime-redcross-medcoord": {
+      "status": "活動終了（8月25日）",
+      "scale": "3人（延18人日）",
+      "period": "8月20日～8月25日",
+      "detail": "災害医療コーディネートチーム。"
+    },
+    "ehime-redcross-mental": {
+      "status": "活動終了（8月27日）",
+      "scale": "4人（延20人日）",
+      "period": "8月23日～8月27日",
+      "detail": "こころのケア班。"
+    }
+  },
+  "dashboard_record_additions": [
+    {
+      "id": "ehime-medium-long-term",
+      "provider": "ehime",
+      "category": "administration",
+      "hubIds": [
+        "uki",
+        "kumamoto-hq"
+      ],
+      "title": "愛媛県の中長期職員派遣",
+      "providers": [
+        "愛媛県"
+      ],
+      "status": "県公表の派遣対象",
+      "scale": "2人（県資料の別掲）",
+      "period": "2026年11月1日～2027年3月31日",
+      "detail": "宇城市に建築職1人、熊本県庁に行政事務1人。対口支援等の短期派遣の人的支援総計499人には含まれない。"
+    }
+  ]
+}

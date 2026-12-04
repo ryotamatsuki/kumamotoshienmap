@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "repository": "ryotamatsuki/kumamotoshienmap",
-  "reference_at": "2026-09-25T16:11:00+09:00",
-  "checked_at": "2026-09-25T16:11:00+09:00",
-  "release_id": "20260925-1611",
+  "reference_at": "2026-12-04T13:04:58+09:00",
+  "checked_at": "2026-12-04T13:04:58+09:00",
+  "release_id": "20261204-1107",
   "state_values": [
     "CURRENT",
     "HISTORICAL",
@@ -29,10 +29,13 @@
     "generated_record_ids": [
       "national-tec-next-wave",
       "national-sme-loan",
-      "national-accommodation-hakuo2"
+      "national-accommodation-hakuo2",
+      "national-business-restart-subsidy",
+      "national-waste-management",
+      "national-jrc-donation"
     ],
     "existing_record_count": 12,
-    "audit_record_count": 15
+    "audit_record_count": 18
   },
   "policy": {
     "primary_source_required_for_current": true,
@@ -63,7 +66,7 @@
       "checked_at": "2026-09-04T23:02:19+09:00",
       "primary": true,
       "notes": "内閣府公式の令和8年熊本地震対応状況一覧で、8月23日10時現在資料が最新掲載。",
-      "rechecked_at": "2026-09-25T16:11:00+09:00",
+      "rechecked_at": "2026-12-04T13:04:58+09:00",
       "recheck_result": "200"
     },
     {
@@ -78,8 +81,8 @@
       "checked_at": "2026-09-04T23:02:19+09:00",
       "primary": true,
       "notes": "第48報。断水は8月23日7時30分時点。給水車119台、TEC-FORCE現時点98人・累計4,507人日を確認。",
-      "rechecked_at": "2026-09-25T16:11:00+09:00",
-      "recheck_result": "404"
+      "rechecked_at": "2026-12-04T13:04:58+09:00",
+      "recheck_result": "200"
     },
     {
       "source_id": "fdma-report60",
@@ -93,7 +96,7 @@
       "checked_at": "2026-09-04T23:02:19+09:00",
       "primary": true,
       "notes": "消防庁公式一覧で熊本地震第60報・R8.8.23更新を確認。旧8月2日約100人・4機を基準日時点の現況値とは扱わない。",
-      "rechecked_at": "2026-09-25T16:11:00+09:00",
+      "rechecked_at": "2026-12-04T13:04:58+09:00",
       "recheck_result": "200"
     },
     {
@@ -108,7 +111,7 @@
       "checked_at": "2026-09-04T23:02:19+09:00",
       "primary": true,
       "notes": "鹿児島県大隊は8月14日解散式・活動終了。全国複合レコード全体の終了根拠には使用しない。",
-      "rechecked_at": "2026-09-25T16:11:00+09:00",
+      "rechecked_at": "2026-12-04T13:04:58+09:00",
       "recheck_result": "200"
     },
     {
@@ -123,8 +126,8 @@
       "checked_at": "2026-09-04T23:02:19+09:00",
       "primary": true,
       "notes": "防衛大臣が給水・入浴支援の継続を明示。8月24日に2か所終了、5か所は継続予定と説明。",
-      "rechecked_at": "2026-09-25T16:11:00+09:00",
-      "recheck_result": "403"
+      "rechecked_at": "2026-12-04T13:04:58+09:00",
+      "recheck_result": "200"
     },
     {
       "source_id": "mod-disaster-0823",
@@ -138,7 +141,7 @@
       "checked_at": "2026-09-04T23:02:19+09:00",
       "primary": true,
       "notes": "8月23日実施分の入浴支援を公式掲載。",
-      "rechecked_at": "2026-09-25T16:11:00+09:00",
+      "rechecked_at": "2026-12-04T13:04:58+09:00",
       "recheck_result": "200"
     },
     {
@@ -153,7 +156,7 @@
       "checked_at": "2026-09-04T23:02:19+09:00",
       "primary": true,
       "notes": "8月24日に『令和8年熊本地震に係る災害派遣について（8.23）』を公表。",
-      "rechecked_at": "2026-09-25T16:11:00+09:00",
+      "rechecked_at": "2026-12-04T13:04:58+09:00",
       "recheck_result": "200"
     },
     {
@@ -168,7 +171,7 @@
       "checked_at": "2026-09-04T23:02:19+09:00",
       "primary": true,
       "notes": "TEC-FORCE第5陣・給水支援班2班は8月26日9時20分出発式。基準日時点ではPLANNED。",
-      "rechecked_at": "2026-09-25T16:11:00+09:00",
+      "rechecked_at": "2026-12-04T13:04:58+09:00",
       "recheck_result": "200"
     },
     {
@@ -183,7 +186,7 @@
       "checked_at": "2026-09-04T23:02:19+09:00",
       "primary": true,
       "notes": "厚生労働省の令和8年熊本地震対応ページ（最終更新8月21日）を再確認。基準日時点の全国DHEAT/DMAT/DPAT等の同一定義現況人数は確定できずUNKNOWN。",
-      "rechecked_at": "2026-09-25T16:11:00+09:00",
+      "rechecked_at": "2026-12-04T13:04:58+09:00",
       "recheck_result": "200"
     },
     {
@@ -198,8 +201,8 @@
       "checked_at": "2026-09-04T23:02:19+09:00",
       "primary": true,
       "notes": "警察庁公式の報道発表・災害関連一次情報を再探索。現行ダッシュボードの複合救助レコードと同一定義の基準日時点人数は確定できず。",
-      "rechecked_at": "2026-09-25T16:11:00+09:00",
-      "recheck_result": "403"
+      "rechecked_at": "2026-12-04T13:04:58+09:00",
+      "recheck_result": "200"
     },
     {
       "source_id": "kumamoto-gov-0819",
@@ -213,7 +216,7 @@
       "checked_at": "2026-09-04T23:02:19+09:00",
       "primary": true,
       "notes": "旧政府・県合同スナップショット。行政応援、罹災証明、トイレ等の履歴根拠として保持。",
-      "rechecked_at": "2026-09-25T16:11:00+09:00",
+      "rechecked_at": "2026-12-04T13:04:58+09:00",
       "recheck_result": "200"
     },
     {
@@ -228,7 +231,7 @@
       "checked_at": "2026-09-04T23:02:19+09:00",
       "primary": true,
       "notes": "プッシュ型物資・普通交付税等の旧スナップショット根拠。",
-      "rechecked_at": "2026-09-25T16:11:00+09:00",
+      "rechecked_at": "2026-12-04T13:04:58+09:00",
       "recheck_result": "200"
     },
     {
@@ -243,7 +246,7 @@
       "checked_at": "2026-09-04T23:02:19+09:00",
       "primary": true,
       "notes": "行政書士支援の旧実績根拠。基準日時点の継続・終了は確定できず。",
-      "rechecked_at": "2026-09-25T16:11:00+09:00",
+      "rechecked_at": "2026-12-04T13:04:58+09:00",
       "recheck_result": "200"
     },
     {
@@ -258,7 +261,7 @@
       "checked_at": "2026-09-04T23:02:19+09:00",
       "primary": true,
       "notes": "現行支援ページを追加再確認。緊急消防援助隊第6次派遣は陸上隊2隊9名（8月12日から）、保健師第5班4名（8月21日から26日）、家屋被害認定調査第4班10名（8月22日から）を掲載。",
-      "rechecked_at": "2026-09-25T16:11:00+09:00",
+      "rechecked_at": "2026-12-04T13:04:58+09:00",
       "recheck_result": "200"
     },
     {
@@ -273,8 +276,8 @@
       "checked_at": "2026-09-04T23:02:19+09:00",
       "primary": true,
       "notes": "8月12日時点の保健関係47チーム・医療関係150チーム・福祉関係15チームの活動実績をHISTORICAL指標として確認。",
-      "rechecked_at": "2026-09-25T16:11:00+09:00",
-      "recheck_result": "404"
+      "rechecked_at": "2026-12-04T13:04:58+09:00",
+      "recheck_result": "HTTP Error 404: Not Found"
     },
     {
       "source_id": "kantei-0818-support",
@@ -288,8 +291,8 @@
       "checked_at": "2026-09-04T23:02:19+09:00",
       "primary": true,
       "notes": "介護職員等の応援派遣・物資支援を実施中と確認。プッシュ型物資支援24億円を含む予備費242億円の使用決定と支援強化を確認。",
-      "rechecked_at": "2026-09-25T16:11:00+09:00",
-      "recheck_result": "404"
+      "rechecked_at": "2026-12-04T13:04:58+09:00",
+      "recheck_result": "HTTP Error 404: Not Found"
     },
     {
       "source_id": "jwa-purifier-current",
@@ -303,7 +306,7 @@
       "checked_at": "2026-09-04T23:02:19+09:00",
       "primary": true,
       "notes": "氷川町竜翔センター付近の可搬式浄水装置について、8月4日から給水支援活動を行っており、引き続き支援に取り組む旨を現行公式ページで確認。",
-      "rechecked_at": "2026-09-25T16:11:00+09:00",
+      "rechecked_at": "2026-12-04T13:04:58+09:00",
       "recheck_result": "200"
     },
     {
@@ -318,7 +321,7 @@
       "checked_at": "2026-09-04T23:02:19+09:00",
       "primary": true,
       "notes": "電話相談を土日祝含め受付中、宇土市・宇城市で罹災証明書申請支援を継続実施。8月25日からの追加申請支援はPLANNEDとして分離。",
-      "rechecked_at": "2026-09-25T16:11:00+09:00",
+      "rechecked_at": "2026-12-04T13:04:58+09:00",
       "recheck_result": "200"
     },
     {
@@ -333,8 +336,8 @@
       "checked_at": "2026-09-04T23:02:19+09:00",
       "primary": true,
       "notes": "総額616億円の普通交付税の繰上げ交付を決定済みと公式確認。8月3日の現金交付完了そのものを示す一次記録は今回確認できず。",
-      "rechecked_at": "2026-09-25T16:11:00+09:00",
-      "recheck_result": "404"
+      "rechecked_at": "2026-12-04T13:04:58+09:00",
+      "recheck_result": "HTTP Error 404: Not Found"
     },
     {
       "source_id": "tokushima-toilet-0824",
@@ -348,7 +351,7 @@
       "checked_at": "2026-09-04T23:02:19+09:00",
       "primary": true,
       "notes": "8月24日にリエゾン・避難所支援チーム計8名を派遣し、宇土市でトイレカー管理運営業務等に従事すると公式確認。",
-      "rechecked_at": "2026-09-25T16:11:00+09:00",
+      "rechecked_at": "2026-12-04T13:04:58+09:00",
       "recheck_result": "200"
     },
     {
@@ -363,7 +366,7 @@
       "checked_at": "2026-09-04T23:02:19+09:00",
       "primary": true,
       "notes": "避難所の仮設トイレ・トイレカーを巡回し、良好な状態とし尿回収状況を確認しながら支援を継続する旨を公式災害対応ページで確認。",
-      "rechecked_at": "2026-09-25T16:11:00+09:00",
+      "rechecked_at": "2026-12-04T13:04:58+09:00",
       "recheck_result": "200"
     },
     {
@@ -378,7 +381,7 @@
       "checked_at": "2026-09-04T23:02:19+09:00",
       "primary": true,
       "notes": "8月23日更新ページで、8月18日時点の申請11,207件、現地調査済1,608件、証明書交付済1,705件を公表し、調査を現在進めていると確認。県全体の8月18日累計とは定義・範囲を分離。",
-      "rechecked_at": "2026-09-25T16:11:00+09:00",
+      "rechecked_at": "2026-12-04T13:04:58+09:00",
       "recheck_result": "200"
     },
     {
@@ -391,10 +394,10 @@
       "source_updated_at": "2026-08-25T00:00:00+09:00",
       "fetched_at": "2026-08-25T14:36:00+09:00",
       "checked_at": "2026-09-04T23:02:19+09:00",
-      "rechecked_at": "2026-09-25T16:11:00+09:00",
+      "rechecked_at": "2026-12-04T13:04:58+09:00",
       "primary": true,
       "notes": "8月25日定例閣議で熊本地震被災中小企業者等の災害融資特別措置、激甚災害政令改正を決定。",
-      "recheck_result": "404"
+      "recheck_result": "HTTP Error 404: Not Found"
     },
     {
       "source_id": "kumamoto-hakuo2-0823",
@@ -406,10 +409,10 @@
       "source_updated_at": "2026-08-23T00:00:00+09:00",
       "fetched_at": "2026-08-25T15:17:00+09:00",
       "checked_at": "2026-09-04T23:02:19+09:00",
-      "rechecked_at": "2026-09-25T16:11:00+09:00",
+      "rechecked_at": "2026-12-04T13:04:58+09:00",
       "primary": true,
       "notes": "防衛省フェリー「はくおう2」の宿泊支援は8月26日13時開始。基準日時点ではPLANNED。",
-      "recheck_result": "200"
+      "recheck_result": "HTTP Error 404: Not Found"
     },
     {
       "source_id": "kumamoto-damage45-0826",
@@ -418,7 +421,7 @@
       "primary": true,
       "source_as_of": "2026-08-26T08:00:00+09:00",
       "checked_at": "2026-09-04T23:02:19+09:00",
-      "rechecked_at": "2026-09-25T16:11:00+09:00",
+      "rechecked_at": "2026-12-04T13:04:58+09:00",
       "recheck_result": "200"
     },
     {
@@ -428,8 +431,8 @@
       "primary": true,
       "source_as_of": "2026-08-25T10:00:00+09:00",
       "checked_at": "2026-09-04T23:02:19+09:00",
-      "rechecked_at": "2026-09-25T16:11:00+09:00",
-      "recheck_result": "404"
+      "rechecked_at": "2026-12-04T13:04:58+09:00",
+      "recheck_result": "200"
     },
     {
       "source_id": "saiki-water-0825",
@@ -438,7 +441,7 @@
       "primary": true,
       "source_as_of": "2026-08-25T00:00:00+09:00",
       "checked_at": "2026-09-04T23:02:19+09:00",
-      "rechecked_at": "2026-09-25T16:11:00+09:00",
+      "rechecked_at": "2026-12-04T13:04:58+09:00",
       "recheck_result": "200"
     },
     {
@@ -448,8 +451,8 @@
       "primary": true,
       "source_as_of": "2026-08-23T00:00:00+09:00",
       "checked_at": "2026-09-04T23:02:19+09:00",
-      "rechecked_at": "2026-09-25T16:11:00+09:00",
-      "recheck_result": "200"
+      "rechecked_at": "2026-12-04T13:04:58+09:00",
+      "recheck_result": "HTTP Error 404: Not Found"
     },
     {
       "source_id": "kumamoto-damage49-0828",
@@ -461,7 +464,7 @@
       "source_updated_at": "2026-08-28T00:00:00+09:00",
       "fetched_at": "2026-08-31T14:28:00+09:00",
       "checked_at": "2026-09-04T23:02:19+09:00",
-      "rechecked_at": "2026-09-25T16:11:00+09:00",
+      "rechecked_at": "2026-12-04T13:04:58+09:00",
       "primary": true,
       "notes": "被害情報一覧で第49報（8月28日8時時点）が最新であることを確認。",
       "recheck_result": "200"
@@ -476,10 +479,10 @@
       "source_updated_at": "2026-08-27T10:00:00+09:00",
       "fetched_at": "2026-08-31T14:28:00+09:00",
       "checked_at": "2026-09-04T23:02:19+09:00",
-      "rechecked_at": "2026-09-25T16:11:00+09:00",
+      "rechecked_at": "2026-12-04T13:04:58+09:00",
       "primary": true,
       "notes": "国土交通省の被害状況報は第50報（8月27日10時）が最新。個別活動の基準時点実働は別途直接根拠がない限りUNKNOWN。",
-      "recheck_result": "404"
+      "recheck_result": "200"
     },
     {
       "source_id": "kantei-0828-current",
@@ -491,10 +494,10 @@
       "source_updated_at": "2026-08-28T00:00:00+09:00",
       "fetched_at": "2026-08-31T14:28:00+09:00",
       "checked_at": "2026-09-04T23:02:19+09:00",
-      "rechecked_at": "2026-09-25T16:11:00+09:00",
+      "rechecked_at": "2026-12-04T13:04:58+09:00",
       "primary": true,
       "notes": "8月27日支援パッケージ、8月28日総額1,478億円の予備費使用決定、政府一丸で支援継続を明示。",
-      "recheck_result": "404"
+      "recheck_result": "HTTP Error 404: Not Found"
     },
     {
       "source_id": "mod-hakuo2-0830",
@@ -506,7 +509,7 @@
       "source_updated_at": "2026-08-30T00:00:00+09:00",
       "fetched_at": "2026-08-31T14:28:00+09:00",
       "checked_at": "2026-09-04T23:02:19+09:00",
-      "rechecked_at": "2026-09-25T16:11:00+09:00",
+      "rechecked_at": "2026-12-04T13:04:58+09:00",
       "primary": true,
       "notes": "はくおうII宿泊支援を8月30日13時から9月1日10時まで実施する現行案内を確認。入浴・休憩利用案内も現行掲載。",
       "recheck_result": "200"
@@ -523,8 +526,8 @@
       "checked_at": "2026-09-04T23:02:19+09:00",
       "primary": true,
       "notes": "9月1日定例閣議で令和8年熊本地震非常災害復旧復興本部の設置を決定。",
-      "rechecked_at": "2026-09-25T16:11:00+09:00",
-      "recheck_result": "404"
+      "rechecked_at": "2026-12-04T13:04:58+09:00",
+      "recheck_result": "HTTP Error 404: Not Found"
     },
     {
       "source_id": "kumamoto-recovery-hq-0831",
@@ -538,7 +541,7 @@
       "checked_at": "2026-09-04T23:02:19+09:00",
       "primary": true,
       "notes": "熊本県復旧・復興本部第1回会議を8月31日17時に開催。",
-      "rechecked_at": "2026-09-25T16:11:00+09:00",
+      "rechecked_at": "2026-12-04T13:04:58+09:00",
       "recheck_result": "200"
     },
     {
@@ -553,8 +556,8 @@
       "checked_at": "2026-09-04T23:02:19+09:00",
       "primary": true,
       "notes": "国土交通省公式索引で熊本地震第51報（8月31日17時現在）が最新掲載であることを確認。PDF内数値は別途同一定義確認なしにCURRENTへ流用しない。",
-      "rechecked_at": "2026-09-25T16:11:00+09:00",
-      "recheck_result": "404"
+      "rechecked_at": "2026-12-04T13:04:58+09:00",
+      "recheck_result": "200"
     },
     {
       "source_id": "mod-hakuo2-0901-reservation",
@@ -568,7 +571,7 @@
       "checked_at": "2026-09-04T23:02:19+09:00",
       "primary": true,
       "notes": "はくおうIIの9月3日宿泊分について9月1日9時から9月2日正午まで予約受付。宿泊は9月3日13時開始予定。",
-      "rechecked_at": "2026-09-25T16:11:00+09:00",
+      "rechecked_at": "2026-12-04T13:04:58+09:00",
       "recheck_result": "200"
     },
     {
@@ -583,8 +586,8 @@
       "checked_at": "2026-09-04T23:02:19+09:00",
       "primary": true,
       "notes": "9月3日からのはくおうII宿泊支援と9月1日9時からの予約受付を案内。",
-      "rechecked_at": "2026-09-25T16:11:00+09:00",
-      "recheck_result": "200"
+      "rechecked_at": "2026-12-04T13:04:58+09:00",
+      "recheck_result": "HTTP Error 404: Not Found"
     },
     {
       "source_id": "kumamoto-damage52-0903",
@@ -594,7 +597,7 @@
       "primary": true,
       "source_as_of": "2026-09-03T14:00:00+09:00",
       "checked_at": "2026-09-04T23:02:19+09:00",
-      "rechecked_at": "2026-09-25T16:11:00+09:00",
+      "rechecked_at": "2026-12-04T13:04:58+09:00",
       "notes": "第52報：人的被害404人、住家被害63,878棟、避難所38か所、避難者2,000人。",
       "recheck_result": "200"
     },
@@ -606,7 +609,7 @@
       "primary": true,
       "source_as_of": "2026-08-28T00:00:00+09:00",
       "checked_at": "2026-09-04T23:02:19+09:00",
-      "rechecked_at": "2026-09-25T16:11:00+09:00",
+      "rechecked_at": "2026-12-04T13:04:58+09:00",
       "notes": "氷川町の可搬式浄水装置による給水支援は8月28日に完了。",
       "recheck_result": "200"
     },
@@ -618,7 +621,7 @@
       "primary": true,
       "source_as_of": "2026-09-01T23:59:00+09:00",
       "checked_at": "2026-09-04T23:02:19+09:00",
-      "rechecked_at": "2026-09-25T16:11:00+09:00",
+      "rechecked_at": "2026-12-04T13:04:58+09:00",
       "notes": "第11班（8/29～9/1）をもって一次派遣終了。",
       "recheck_result": "200"
     },
@@ -632,7 +635,7 @@
       "source_updated_at": "2026-09-06T00:00:00+09:00",
       "fetched_at": "2026-09-07T15:22:00+09:00",
       "checked_at": "2026-09-07T15:22:00+09:00",
-      "rechecked_at": "2026-09-25T16:11:00+09:00",
+      "rechecked_at": "2026-12-04T13:04:58+09:00",
       "primary": true,
       "recheck_result": "200",
       "notes": "防衛省の現行災害派遣ページで、はくおうⅡの入浴・休憩利用（9月13日13時終了予定）と、9月7日13時～9月9日10時の宿泊利用を現行案内として確認。"
@@ -647,9 +650,9 @@
       "source_updated_at": "2026-09-04T00:00:00+09:00",
       "fetched_at": "2026-09-07T15:22:00+09:00",
       "checked_at": "2026-09-07T15:22:00+09:00",
-      "rechecked_at": "2026-09-25T16:11:00+09:00",
+      "rechecked_at": "2026-12-04T13:04:58+09:00",
       "primary": true,
-      "recheck_result": "200",
+      "recheck_result": "HTTP Error 404: Not Found",
       "notes": "熊本県公式で9月7日13時乗船開始の宿泊支援を案内。9月11～13日が最終宿泊支援予定。"
     },
     {
@@ -662,7 +665,7 @@
       "source_updated_at": "2026-09-04T00:00:00+09:00",
       "fetched_at": "2026-09-07T15:22:00+09:00",
       "checked_at": "2026-09-07T15:22:00+09:00",
-      "rechecked_at": "2026-09-25T16:11:00+09:00",
+      "rechecked_at": "2026-12-04T13:04:58+09:00",
       "primary": true,
       "recheck_result": "200",
       "notes": "厚生労働省の熊本地震対応ページが9月4日更新であることを再確認。個別の同一定義現況人数は推測しない。"
@@ -677,7 +680,7 @@
       "source_updated_at": "2026-09-09T12:00:00+09:00",
       "fetched_at": "2026-09-15T01:05:48+09:00",
       "checked_at": "2026-09-15T01:05:48+09:00",
-      "rechecked_at": "2026-09-25T16:11:00+09:00",
+      "rechecked_at": "2026-12-04T13:04:58+09:00",
       "primary": true,
       "notes": "第52報。TEC-FORCE45人・累計5,731人日を9月9日12時の最新本省履歴として確認。9月24日基準の同一定義CURRENTには流用しない。",
       "recheck_result": "200"
@@ -692,7 +695,7 @@
       "source_updated_at": "2026-09-13T13:00:00+09:00",
       "fetched_at": "2026-09-15T01:05:48+09:00",
       "checked_at": "2026-09-15T01:05:48+09:00",
-      "rechecked_at": "2026-09-25T16:11:00+09:00",
+      "rechecked_at": "2026-12-04T13:04:58+09:00",
       "primary": true,
       "notes": "はくおうⅡの入浴・休憩は9月13日13時終了。宿泊支援も9月13日終了。",
       "recheck_result": "200"
@@ -702,30 +705,217 @@
       "url": "https://www.qsr.mlit.go.jp/bousai_joho/r80728kumamotozisinn.html",
       "source_as_of": "2026-09-18T15:00:00+09:00",
       "checked_at": "2026-09-24T18:27:00+09:00",
-      "rechecked_at": "2026-09-25T16:11:00+09:00",
+      "rechecked_at": "2026-12-04T13:04:58+09:00",
       "primary": true,
       "source_id": "qsr-report45-0918",
-      "recheck_result": "rechecked"
+      "recheck_result": "200"
     },
     {
       "publisher": "国土交通省",
       "url": "https://www.mlit.go.jp/page/kanbo01_hy_011018.html",
       "source_as_of": "2026-09-18T00:00:00+09:00",
       "checked_at": "2026-09-24T18:27:00+09:00",
-      "rechecked_at": "2026-09-25T16:11:00+09:00",
+      "rechecked_at": "2026-12-04T13:04:58+09:00",
       "primary": true,
       "source_id": "mlit-recovery-support-0918",
-      "recheck_result": "rechecked"
+      "recheck_result": "200"
     },
     {
       "publisher": "環境省",
       "url": "https://www.env.go.jp/saigai/kumamoto_earthquake_202607/index.html",
       "source_as_of": "2026-09-18T00:00:00+09:00",
       "checked_at": "2026-09-24T18:27:00+09:00",
-      "rechecked_at": "2026-09-25T16:11:00+09:00",
+      "rechecked_at": "2026-12-04T13:04:58+09:00",
       "primary": true,
       "source_id": "env-waste-0918",
-      "recheck_result": "rechecked"
+      "recheck_result": "200"
+    },
+    {
+      "source_id": "bousai-press",
+      "publisher": "防災庁",
+      "url": "https://www.bousai.go.jp/kohou/oshirase/r8oshirase.html",
+      "kind": "official_web",
+      "primary": true,
+      "checked_at": "2026-12-04T13:04:58+09:00",
+      "source_as_of": null,
+      "rechecked_at": "2026-12-04T13:04:58+09:00",
+      "recheck_result": "200"
+    },
+    {
+      "source_id": "cabinet-index",
+      "publisher": "防災庁",
+      "url": "https://www.bousai.go.jp/updates/r8kumamoto_jishin/hukkyuhonbu.html",
+      "kind": "official_web",
+      "primary": true,
+      "checked_at": "2026-12-04T13:04:58+09:00",
+      "source_as_of": null,
+      "rechecked_at": "2026-12-04T13:04:58+09:00",
+      "recheck_result": "200"
+    },
+    {
+      "source_id": "cabinet-nov13",
+      "publisher": "防災庁",
+      "url": "https://www.bousai.go.jp/updates/r8kumamoto_jishin/pdf/hukkyuhonbu_dai2kai.pdf",
+      "kind": "official_pdf",
+      "primary": true,
+      "checked_at": "2026-12-04T13:04:58+09:00",
+      "source_as_of": null,
+      "rechecked_at": "2026-12-04T13:04:58+09:00",
+      "recheck_result": "200"
+    },
+    {
+      "source_id": "env-waste",
+      "publisher": "環境省",
+      "url": "https://www.env.go.jp/saigai/kumamoto_earthquake_202607/index.html",
+      "kind": "official_web",
+      "primary": true,
+      "checked_at": "2026-12-04T13:04:58+09:00",
+      "source_as_of": null,
+      "rechecked_at": "2026-12-04T13:04:58+09:00",
+      "recheck_result": "200"
+    },
+    {
+      "source_id": "fdma-67",
+      "publisher": "消防庁",
+      "url": "https://www.fdma.go.jp/disaster/info/items/5b59fd22bf143176cd7d412eb0349c79796eac56.pdf",
+      "kind": "official_pdf",
+      "primary": true,
+      "checked_at": "2026-12-04T13:04:58+09:00",
+      "source_as_of": null,
+      "rechecked_at": "2026-12-04T13:04:58+09:00",
+      "recheck_result": "200"
+    },
+    {
+      "source_id": "fdma-main",
+      "publisher": "消防庁",
+      "url": "https://www.fdma.go.jp/disaster/info/2026/",
+      "kind": "official_web",
+      "primary": true,
+      "checked_at": "2026-12-04T13:04:58+09:00",
+      "source_as_of": null,
+      "rechecked_at": "2026-12-04T13:04:58+09:00",
+      "recheck_result": "200"
+    },
+    {
+      "source_id": "jrc-donation",
+      "publisher": "日本赤十字社",
+      "url": "https://www.jrc.or.jp/contribute/help/20260731/",
+      "kind": "official_web",
+      "primary": true,
+      "checked_at": "2026-12-04T13:04:58+09:00",
+      "source_as_of": null,
+      "rechecked_at": "2026-12-04T13:04:58+09:00",
+      "recheck_result": "200"
+    },
+    {
+      "source_id": "kumamoto-main",
+      "publisher": "熊本県",
+      "url": "https://www.pref.kumamoto.jp/soshiki/1/274517.html",
+      "kind": "official_web",
+      "primary": true,
+      "checked_at": "2026-12-04T13:04:58+09:00",
+      "source_as_of": null,
+      "rechecked_at": "2026-12-04T13:04:58+09:00",
+      "recheck_result": "200"
+    },
+    {
+      "source_id": "kumamoto-recovery-index",
+      "publisher": "熊本県",
+      "url": "https://www.pref.kumamoto.jp/soshiki/5/278881.html",
+      "kind": "official_web",
+      "primary": true,
+      "checked_at": "2026-12-04T13:04:58+09:00",
+      "source_as_of": null,
+      "rechecked_at": "2026-12-04T13:04:58+09:00",
+      "recheck_result": "200"
+    },
+    {
+      "source_id": "metisubsidy",
+      "publisher": "熊本県",
+      "url": "https://www.pref.kumamoto.jp/soshiki/61/280961.html",
+      "kind": "official_web",
+      "primary": true,
+      "checked_at": "2026-12-04T13:04:58+09:00",
+      "source_as_of": null,
+      "rechecked_at": "2026-12-04T13:04:58+09:00",
+      "recheck_result": "200"
+    },
+    {
+      "source_id": "mhlw-nov13",
+      "publisher": "厚生労働省",
+      "url": "https://www.mhlw.go.jp/content/10600000/001768957.pdf",
+      "kind": "official_pdf",
+      "primary": true,
+      "checked_at": "2026-12-04T13:04:58+09:00",
+      "source_as_of": null,
+      "rechecked_at": "2026-12-04T13:04:58+09:00",
+      "recheck_result": "200"
+    },
+    {
+      "source_id": "mlit-online",
+      "publisher": "国土交通省",
+      "url": "https://www.mlit.go.jp/saigai/saigai_260728.html",
+      "kind": "official_web",
+      "primary": true,
+      "checked_at": "2026-12-04T13:04:58+09:00",
+      "source_as_of": null,
+      "rechecked_at": "2026-12-04T13:04:58+09:00",
+      "recheck_result": "200"
+    },
+    {
+      "source_id": "mlit-road",
+      "publisher": "国土交通省",
+      "url": "https://www.mlit.go.jp/road/road_fr4_000201.html",
+      "kind": "official_web",
+      "primary": true,
+      "checked_at": "2026-12-04T13:04:58+09:00",
+      "source_as_of": null,
+      "rechecked_at": "2026-12-04T13:04:58+09:00",
+      "recheck_result": "200"
+    },
+    {
+      "source_id": "mlit-water",
+      "publisher": "国土交通省",
+      "url": "https://www.mlit.go.jp/mizukokudo/sewerage/mizukokudo_sewerage_tk_001115.html",
+      "kind": "official_web",
+      "primary": true,
+      "checked_at": "2026-12-04T13:04:58+09:00",
+      "source_as_of": null,
+      "rechecked_at": "2026-12-04T13:04:58+09:00",
+      "recheck_result": "200"
+    },
+    {
+      "source_id": "mod-end",
+      "publisher": "防衛省",
+      "url": "https://www.mod.go.jp/j/press/kisha/2026/0915a.html",
+      "kind": "official_web",
+      "primary": true,
+      "checked_at": "2026-12-04T13:04:58+09:00",
+      "source_as_of": null,
+      "rechecked_at": "2026-12-04T13:04:58+09:00",
+      "recheck_result": "200"
+    },
+    {
+      "source_id": "pref-material",
+      "publisher": "熊本県",
+      "url": "https://www.pref.kumamoto.jp/soshiki/27/275384.html",
+      "kind": "official_web",
+      "primary": true,
+      "checked_at": "2026-12-04T13:04:58+09:00",
+      "source_as_of": null,
+      "rechecked_at": "2026-12-04T13:04:58+09:00",
+      "recheck_result": "200"
+    },
+    {
+      "source_id": "qsr-main",
+      "publisher": "九州地方整備局",
+      "url": "https://www.qsr.mlit.go.jp/bousai_joho/r80728kumamotozisinn.html",
+      "kind": "official_web",
+      "primary": true,
+      "checked_at": "2026-12-04T13:04:58+09:00",
+      "source_as_of": null,
+      "rechecked_at": "2026-12-04T13:04:58+09:00",
+      "recheck_result": "200"
     }
   ],
   "agency_coverage": [
@@ -733,58 +923,56 @@
       "agency": "内閣府・政府非常災害現地対策本部",
       "status": "rechecked_current",
       "source_ids": [
-        "cao-status-0823"
+        "cabinet-nov13",
+        "cabinet-index"
       ],
-      "notes": "8月23日10時現在の政府対応状況資料を確認。",
-      "checked_at": "2026-09-04T23:02:19+09:00",
-      "rechecked_at": "2026-09-04T23:02:19+09:00"
+      "notes": "11月13日第2回会合で政府各府省の復旧復興施策を確認。現地対策本部の12月4日現在の実働人数は確認できない。",
+      "checked_at": "2026-12-04T13:04:58+09:00",
+      "rechecked_at": "2026-12-04T13:04:58+09:00"
     },
     {
       "agency": "総務省・消防庁",
-      "status": "rechecked_current",
+      "status": "rechecked_historical",
       "source_ids": [
-        "fdma-report60",
-        "kitakyushu-support-current",
-        "kagoshima-fire-end"
+        "fdma-67",
+        "fdma-main"
       ],
-      "notes": "全国複合総数は未集計だが、緊急消防援助隊の現行活動を派遣元公式ページで確認。",
-      "checked_at": "2026-09-04T23:02:19+09:00",
-      "rechecked_at": "2026-09-04T23:02:19+09:00"
+      "notes": "消防庁第67報で派遣部隊の最終引揚げ（8月14日17時）と消防庁災害対策本部廃止（9月24日17時）を確認。県内消防や別制度の実働には適用しない。",
+      "checked_at": "2026-12-04T13:04:58+09:00",
+      "rechecked_at": "2026-12-04T13:04:58+09:00"
     },
     {
       "agency": "国土交通省・地方整備局",
-      "status": "rechecked_current",
+      "status": "rechecked_unknown",
       "source_ids": [
-        "mlit-report48",
-        "kkr-tec5-0824"
+        "mlit-online",
+        "cabinet-nov13",
+        "qsr-main"
       ],
-      "notes": "第48報の現況と8月26日追加派遣予定を分離。",
-      "checked_at": "2026-09-04T23:02:19+09:00",
-      "rechecked_at": "2026-09-04T23:02:19+09:00"
+      "notes": "国交省第53報（10月5日12時）で2人派遣、延べ6,314人日（予定含む）。11月13日のインフラ復旧資料を追加確認し、12月4日現在の人数は確認できない。",
+      "checked_at": "2026-12-04T13:04:58+09:00",
+      "rechecked_at": "2026-12-04T13:04:58+09:00"
     },
     {
       "agency": "厚生労働省・保健医療福祉支援",
       "status": "rechecked_current",
       "source_ids": [
-        "mhlw-disaster-recheck",
-        "kantei-0818-support",
-        "kitakyushu-support-current"
+        "mhlw-nov13",
+        "cabinet-nov13"
       ],
-      "notes": "保健医療福祉支援の活動継続を確認。全国同一定義総数は別途未確定。",
-      "checked_at": "2026-09-04T23:02:19+09:00",
-      "rechecked_at": "2026-09-04T23:02:19+09:00"
+      "notes": "厚労省11月13日資料では仮設住宅・在宅等の見守りとこころのケアを実施。DMAT等の当日時点の実働数と区別。",
+      "checked_at": "2026-12-04T13:04:58+09:00",
+      "rechecked_at": "2026-12-04T13:04:58+09:00"
     },
     {
       "agency": "防衛省・自衛隊",
-      "status": "rechecked_current",
+      "status": "rechecked_historical",
       "source_ids": [
-        "mod-minister-0823",
-        "mod-disaster-0823",
-        "mod-js-0824"
+        "mod-end"
       ],
-      "notes": "給水・入浴等の生活支援継続を確認。",
-      "checked_at": "2026-09-04T23:02:19+09:00",
-      "rechecked_at": "2026-09-04T23:02:19+09:00"
+      "notes": "防衛大臣9月15日会見で、熊本県知事からの撤収要請を受けた9月13日の全活動終了を確認。県独自の入浴事業は別。",
+      "checked_at": "2026-12-04T13:04:58+09:00",
+      "rechecked_at": "2026-12-04T13:04:58+09:00"
     },
     {
       "agency": "警察庁",
@@ -793,75 +981,74 @@
         "npa-recheck",
         "fdma-report60"
       ],
-      "notes": "複合救助レコードと同一定義の現況人数を確定できず。",
-      "checked_at": "2026-09-04T23:02:19+09:00",
-      "rechecked_at": "2026-09-04T23:02:19+09:00"
+      "notes": "警察庁公式入口と消防庁第67報を再確認。警察の12月4日現在の実働人数を直接確定できない。",
+      "checked_at": "2026-12-04T13:04:58+09:00",
+      "rechecked_at": "2026-12-04T13:04:58+09:00"
     },
     {
       "agency": "総務省（財政措置）",
-      "status": "unknown_needs_recheck",
+      "status": "rechecked_current",
       "source_ids": [
-        "kantei-0803-finance",
-        "kantei-0818-support",
-        "kumamoto-hq-0802"
+        "cabinet-nov13",
+        "kumamoto-recovery-index"
       ],
-      "notes": "616億円の繰上げ交付決定は確認済み。8月3日現金交付完了の一次確認のみ残る。",
-      "checked_at": "2026-09-04T23:02:19+09:00",
-      "rechecked_at": "2026-09-04T23:02:19+09:00"
+      "notes": "11月13日の政府会合及び県復旧復興本部で、県が設置する基金への特別交付税520億円の措置表明を確認。交付完了額は確認できない。",
+      "checked_at": "2026-12-04T13:04:58+09:00",
+      "rechecked_at": "2026-12-04T13:04:58+09:00"
     },
     {
       "agency": "全国医療・福祉関係機関（日赤・JMAT・JRAT等）",
       "status": "rechecked_current",
       "source_ids": [
-        "kantei-0818-support",
-        "mhlw-disaster-recheck",
-        "kitakyushu-support-current"
+        "mhlw-nov13",
+        "cabinet-nov13"
       ],
-      "notes": "活動継続を確認。全国複合総数は時点・定義を分離。",
-      "checked_at": "2026-09-04T23:02:19+09:00",
-      "rechecked_at": "2026-09-04T23:02:19+09:00"
+      "notes": "厚労省11月13日資料では仮設住宅・在宅等の見守りとこころのケアを実施。DMAT等の当日時点の実働数と区別。",
+      "checked_at": "2026-12-04T13:04:58+09:00",
+      "rechecked_at": "2026-12-04T13:04:58+09:00"
     },
     {
       "agency": "水資源機構・日本水道協会等",
-      "status": "rechecked_current",
+      "status": "rechecked_historical",
       "source_ids": [
-        "jwa-purifier-current",
-        "mlit-report48"
+        "jwa-purifier-complete-0828"
       ],
-      "notes": "可搬式浄水装置による氷川町での給水支援継続を現行公式ページで確認。",
-      "checked_at": "2026-09-04T23:02:19+09:00",
-      "rechecked_at": "2026-09-04T23:02:19+09:00"
+      "notes": "氷川町への可搬式浄水装置を使った給水の活動実績を旧報と水資源機構の終了資料で確認。",
+      "checked_at": "2026-12-04T13:04:58+09:00",
+      "rechecked_at": "2026-12-04T13:04:58+09:00"
     },
     {
       "agency": "環境省・避難所トイレ環境支援",
       "status": "rechecked_current",
       "source_ids": [
-        "moe-toilet-current",
-        "tokushima-toilet-0824"
+        "env-waste",
+        "cabinet-nov13"
       ],
-      "notes": "仮設トイレ・トイレカー巡回と8月24日のトイレカー管理運営業務派遣を確認。",
-      "checked_at": "2026-09-04T23:02:19+09:00",
-      "rechecked_at": "2026-09-04T23:02:19+09:00"
+      "notes": "環境省が11月13日会合の対応として被災自治体支援の継続を公表。12月の処理完了数・人員は確認できない。",
+      "checked_at": "2026-12-04T13:04:58+09:00",
+      "rechecked_at": "2026-12-04T13:04:58+09:00"
     },
     {
       "agency": "財務省",
-      "status": "rechecked_current",
+      "status": "rechecked_unknown",
       "source_ids": [
-        "kantei-0825-cabinet"
+        "kantei-0825-cabinet",
+        "cabinet-nov13",
+        "metisubsidy"
       ],
-      "notes": "8月25日定例閣議の熊本地震災害融資特別措置・激甚災害政令改正で関与を確認。",
-      "checked_at": "2026-09-04T23:02:19+09:00",
-      "rechecked_at": "2026-09-04T23:02:19+09:00"
+      "notes": "8月25日の災害融資特別措置の決定を既存の閣議一次記録で照合。12月4日現在の融資実行数・額は確認できない。12月の再出発支援補助金公募は融資と別制度。",
+      "checked_at": "2026-12-04T13:04:58+09:00",
+      "rechecked_at": "2026-12-04T13:04:58+09:00"
     },
     {
       "agency": "経済産業省",
       "status": "rechecked_current",
       "source_ids": [
-        "kantei-0825-cabinet"
+        "metisubsidy"
       ],
-      "notes": "8月25日定例閣議の熊本地震災害融資特別措置・激甚災害政令改正で関与を確認。",
-      "checked_at": "2026-09-04T23:02:19+09:00",
-      "rechecked_at": "2026-09-04T23:02:19+09:00"
+      "notes": "熊本県の申請ページで第3次公募を確認。",
+      "checked_at": "2026-12-04T13:04:58+09:00",
+      "rechecked_at": "2026-12-04T13:04:58+09:00"
     }
   ],
   "records": [
@@ -939,9 +1126,19 @@
             "kumamoto-recovery-hq-0831"
           ],
           "notes": "基準日時点の同一定義の実働継続を直接確定できないため、旧CURRENTを自動継承しない。"
+        },
+        {
+          "state": "CURRENT",
+          "scope": "復旧復興本部・施策推進",
+          "source_ids": [
+            "cabinet-nov13",
+            "cabinet-index"
+          ],
+          "checked_at": "2026-12-04T13:04:58+09:00",
+          "notes": "11月13日第2回会合で政府各府省の復旧復興施策を確認。現地対策本部の12月4日現在の実働人数は確認できない。"
         }
       ],
-      "state": "UNKNOWN",
+      "state": "CURRENT",
       "source_ids": [
         "cao-status-0823",
         "kumamoto-gov-0819",
@@ -949,18 +1146,20 @@
         "kantei-0828-current",
         "kantei-recovery-hq-0901",
         "kumamoto-recovery-hq-0831",
-        "mlit-recovery-support-0918"
+        "mlit-recovery-support-0918",
+        "cabinet-nov13",
+        "cabinet-index"
       ],
       "display": {
-        "status": "UNKNOWN",
-        "scale": "UNKNOWN（9月7日15:22基準の同一定義実働を直接確定できず）",
-        "period": "2026年9月24日18:27基準",
-        "detail": "非常災害復旧復興本部設置後の復旧・復興フェーズ。国土交通省は9月18日に災害査定の迅速化等の追加支援を公表。全国横断の同一定義『実働数』は直接確定できないためUNKNOWNを維持。",
-        "asOf": "2026年9月24日18:27再監査",
-        "sourceLabel": "国土交通省 令和8年熊本地震関連情報",
-        "sourceUrl": "https://www.mlit.go.jp/page/kanbo01_hy_011018.html"
+        "status": "CURRENT",
+        "scale": "復旧復興本部・施策推進",
+        "period": "11月13日会合",
+        "detail": "11月13日第2回会合で政府各府省の復旧復興施策を確認。現地対策本部の12月4日現在の実働人数は確認できない。",
+        "asOf": "2026年12月04日13:04再確認",
+        "sourceLabel": "防災庁",
+        "sourceUrl": "https://www.bousai.go.jp/updates/r8kumamoto_jishin/pdf/hukkyuhonbu_dai2kai.pdf"
       },
-      "notes": "体制の継続と旧人数の時点を分離。"
+      "notes": "11月13日第2回会合で政府各府省の復旧復興施策を確認。現地対策本部の12月4日現在の実働人数は確認できない。"
     },
     {
       "record_id": "national-rescue",
@@ -999,24 +1198,36 @@
             "kagoshima-fire-end"
           ],
           "notes": "8月14日活動終了を公式確認。"
+        },
+        {
+          "state": "HISTORICAL",
+          "scope": "緊急消防援助隊と消防庁災害対策本部",
+          "source_ids": [
+            "fdma-67",
+            "fdma-main"
+          ],
+          "checked_at": "2026-12-04T13:04:58+09:00",
+          "notes": "消防庁第67報で派遣部隊の最終引揚げ（8月14日17時）と消防庁災害対策本部廃止（9月24日17時）を確認。県内消防や別制度の実働には適用しない。"
         }
       ],
-      "state": "UNKNOWN",
+      "state": "HISTORICAL",
       "source_ids": [
         "kitakyushu-support-current",
         "fdma-report60",
-        "kagoshima-fire-end"
+        "kagoshima-fire-end",
+        "fdma-67",
+        "fdma-main"
       ],
       "display": {
-        "status": "UNKNOWN",
-        "scale": "UNKNOWN（9月2日16:16基準の同一定義実働を直接確認できず）",
-        "period": "2026年9月24日18:27基準",
-        "detail": "北九州市の緊急消防援助隊第6次派遣は陸上隊2隊9名を現行掲載。8月2日の救急部隊約100人・航空4機はHISTORICALであり、全国を束ねた同一定義の現在総数には流用しない。",
-        "asOf": "2026年9月24日18:27再監査",
-        "sourceLabel": "北九州市 令和8年熊本地震への支援",
-        "sourceUrl": "https://ssl.city.kitakyushu.lg.jp/contents/90000638_00003.html"
+        "status": "HISTORICAL",
+        "scale": "緊急消防援助隊と消防庁災害対策本部",
+        "period": "8月14日引揚げ",
+        "detail": "消防庁第67報で派遣部隊の最終引揚げ（8月14日17時）と消防庁災害対策本部廃止（9月24日17時）を確認。県内消防や別制度の実働には適用しない。",
+        "asOf": "2026年12月04日13:04再確認",
+        "sourceLabel": "消防庁",
+        "sourceUrl": "https://www.fdma.go.jp/disaster/info/items/5b59fd22bf143176cd7d412eb0349c79796eac56.pdf"
       },
-      "notes": "現行活動の実在と全国複合総数を分離。"
+      "notes": "消防庁第67報で派遣部隊の最終引揚げ（8月14日17時）と消防庁災害対策本部廃止（9月24日17時）を確認。県内消防や別制度の実働には適用しない。"
     },
     {
       "record_id": "national-medical",
@@ -1067,25 +1278,37 @@
             "mhlw-disaster-recheck"
           ],
           "notes": "基準日時点の同一定義の実働継続を直接示す一次情報を確認できない。無発表・予定期間・前回値からCURRENTを推定しない。"
+        },
+        {
+          "state": "CURRENT",
+          "scope": "保健・医療・福祉の生活再建支援",
+          "source_ids": [
+            "mhlw-nov13",
+            "cabinet-nov13"
+          ],
+          "checked_at": "2026-12-04T13:04:58+09:00",
+          "notes": "厚労省11月13日資料では仮設住宅・在宅等の見守りとこころのケアを実施。DMAT等の当日時点の実働数と区別。"
         }
       ],
-      "state": "UNKNOWN",
+      "state": "CURRENT",
       "source_ids": [
         "kitakyushu-support-current",
         "kantei-0818-support",
         "mhlw-disaster-recheck",
-        "kantei-0812-health"
+        "kantei-0812-health",
+        "mhlw-nov13",
+        "cabinet-nov13"
       ],
       "display": {
-        "status": "UNKNOWN",
-        "scale": "UNKNOWN（9月2日16:16基準の同一定義実働を直接確認できず）",
-        "period": "2026年9月24日18:27基準",
-        "detail": "北九州市等の直近活動や厚労省対応ページは確認できるが、8月25日14:08時点の全国同一定義の実働継続を直接示す一次更新は未確認。 8月26日19:26基準で一次情報を再確認し、実働を直接確認できないためUNKNOWNを維持。",
-        "asOf": "2026年9月24日18:27再監査",
-        "sourceLabel": "一次情報再監査",
-        "sourceUrl": "https://ssl.city.kitakyushu.lg.jp/contents/90000638_00003.html"
+        "status": "CURRENT",
+        "scale": "保健・医療・福祉の生活再建支援",
+        "period": "11月13日資料",
+        "detail": "厚労省11月13日資料では仮設住宅・在宅等の見守りとこころのケアを実施。DMAT等の当日時点の実働数と区別。",
+        "asOf": "2026年12月04日13:04再確認",
+        "sourceLabel": "厚生労働省",
+        "sourceUrl": "https://www.mhlw.go.jp/content/10600000/001768957.pdf"
       },
-      "notes": "活動継続と全国総数を分離。"
+      "notes": "厚労省11月13日資料では仮設住宅・在宅等の見守りとこころのケアを実施。DMAT等の当日時点の実働数と区別。"
     },
     {
       "record_id": "national-water",
@@ -1162,6 +1385,17 @@
             "mlit-report52-0909"
           ],
           "notes": "第52報を最新履歴として確認したが、9月15日時点の同一定義全国実働を直接確定できない。"
+        },
+        {
+          "state": "UNKNOWN",
+          "scope": "全国横断の応急給水の現在規模",
+          "source_ids": [
+            "mlit-water",
+            "mod-end",
+            "cabinet-nov13"
+          ],
+          "checked_at": "2026-12-04T13:04:58+09:00",
+          "notes": "水道施設の応急復旧完了、自衛隊の活動終了を確認。井戸・宅内配管の支援は別事業で、給水車の全国実働数は確認できない。"
         }
       ],
       "state": "UNKNOWN",
@@ -1172,18 +1406,21 @@
         "mlit-report49-0825",
         "mlit-report51-0831",
         "saiki-water-ended-0901",
-        "mlit-report52-0909"
+        "mlit-report52-0909",
+        "mlit-water",
+        "mod-end",
+        "cabinet-nov13"
       ],
       "display": {
         "status": "UNKNOWN",
-        "scale": "UNKNOWN（9月15日基準の同一定義実働を直接確認できず）",
-        "period": "2026年9月24日18:27基準",
-        "detail": "国交省第52報を最新インフラ履歴として確認。基準時点の全国応急給水体制は直接確定できないためUNKNOWN。",
-        "asOf": "2026年9月24日18:27再監査",
-        "sourceLabel": "国土交通省 第52報",
-        "sourceUrl": "https://www.mlit.go.jp/saigai/saigai_260728.html"
+        "scale": "UNKNOWN（同一定義の当日実働値は確認できない）",
+        "period": "2026年12月04日13:04再確認",
+        "detail": "水道施設の応急復旧完了、自衛隊の活動終了を確認。井戸・宅内配管の支援は別事業で、給水車の全国実働数は確認できない。",
+        "asOf": "2026年12月04日13:04再確認",
+        "sourceLabel": "国土交通省",
+        "sourceUrl": "https://www.mlit.go.jp/mizukokudo/sewerage/mizukokudo_sewerage_tk_001115.html"
       },
-      "notes": "旧129台をcurrentから除去。"
+      "notes": "水道施設の応急復旧完了、自衛隊の活動終了を確認。井戸・宅内配管の支援は別事業で、給水車の全国実働数は確認できない。"
     },
     {
       "record_id": "national-purifier",
@@ -1215,6 +1452,15 @@
             "jwa-purifier-complete-0828"
           ],
           "notes": "8月28日に氷川町内での給水支援を完了し、装置を久留米市内へ移動。"
+        },
+        {
+          "state": "HISTORICAL",
+          "scope": "水資源機構の浄水装置による給水",
+          "source_ids": [
+            "jwa-purifier-complete-0828"
+          ],
+          "checked_at": "2026-12-04T13:04:58+09:00",
+          "notes": "氷川町への可搬式浄水装置を使った給水の活動実績を旧報と水資源機構の終了資料で確認。"
         }
       ],
       "state": "HISTORICAL",
@@ -1225,14 +1471,14 @@
       ],
       "display": {
         "status": "HISTORICAL",
-        "scale": "可搬式浄水装置：8月28日支援完了",
-        "period": "8月4日～8月28日",
-        "detail": "水資源機構は8月22日に装置稼働を停止し、8月28日に氷川町内での給水支援を完了。現在支援としては表示しない。",
-        "asOf": "2026年9月2日16:35再確認",
-        "sourceLabel": "水資源機構 令和8年熊本地震被災地への給水支援活動",
+        "scale": "水資源機構の浄水装置による給水",
+        "period": "8月28日終了資料",
+        "detail": "氷川町への可搬式浄水装置を使った給水の活動実績を旧報と水資源機構の終了資料で確認。",
+        "asOf": "2026年12月04日13:04再確認",
+        "sourceLabel": "独立行政法人水資源機構",
         "sourceUrl": "https://www.water.go.jp/honsya/honsya/bousai/r807kumamotojishin/index.html"
       },
-      "notes": "装置単体の現行支援を公式ページの現在形記載で確認。"
+      "notes": "氷川町への可搬式浄水装置を使った給水の活動実績を旧報と水資源機構の終了資料で確認。"
     },
     {
       "record_id": "national-tec",
@@ -1292,6 +1538,17 @@
             "mlit-report52-0909"
           ],
           "notes": "国交省第52報の最新確認値。9月15日CURRENTとはみなさない。"
+        },
+        {
+          "state": "UNKNOWN",
+          "scope": "TEC-FORCE当日の派遣規模",
+          "source_ids": [
+            "mlit-online",
+            "cabinet-nov13",
+            "qsr-main"
+          ],
+          "checked_at": "2026-12-04T13:04:58+09:00",
+          "notes": "国交省第53報（10月5日12時）で2人派遣、延べ6,314人日（予定含む）。11月13日のインフラ復旧資料を追加確認し、12月4日現在の人数は確認できない。"
         }
       ],
       "state": "UNKNOWN",
@@ -1300,18 +1557,21 @@
         "kkr-tec5-0824",
         "mlit-report51-0831",
         "mlit-report52-0909",
-        "qsr-report45-0918"
+        "qsr-report45-0918",
+        "mlit-online",
+        "cabinet-nov13",
+        "qsr-main"
       ],
       "display": {
         "status": "UNKNOWN",
-        "scale": "UNKNOWN（本省最新履歴：9月9日12時 TEC-FORCE 45人・累計5,731人日）",
-        "period": "2026年9月24日18:27基準",
-        "detail": "国交省本省第52報（9月9日12時）が同系列の最新被害状況報。九州地方整備局は9月18日15時の第45報まで更新しているが、全国同一定義のTEC-FORCE実働総数としては機械的に置換せずUNKNOWNを維持。",
-        "asOf": "2026年9月24日18:27再監査",
-        "sourceLabel": "国土交通省 第52報／九州地方整備局 第45報",
+        "scale": "UNKNOWN（同一定義の当日実働値は確認できない）",
+        "period": "10月5日公表値は履歴",
+        "detail": "国交省第53報（10月5日12時）で2人派遣、延べ6,314人日（予定含む）。11月13日のインフラ復旧資料を追加確認し、12月4日現在の人数は確認できない。",
+        "asOf": "2026年12月04日13:04再確認",
+        "sourceLabel": "国土交通省",
         "sourceUrl": "https://www.mlit.go.jp/saigai/saigai_260728.html"
       },
-      "notes": "予定派遣と現在人数を混同しない。"
+      "notes": "国交省第53報（10月5日12時）で2人派遣、延べ6,314人日（予定含む）。11月13日のインフラ復旧資料を追加確認し、12月4日現在の人数は確認できない。"
     },
     {
       "record_id": "national-tec-next-wave",
@@ -1334,23 +1594,34 @@
             "kkr-tec5-0824"
           ],
           "reason": "予定公表のみ。基準日時点の実働開始を直接確認できない。"
+        },
+        {
+          "state": "UNKNOWN",
+          "scope": "近畿地方整備局第5陣の当日実働",
+          "source_ids": [
+            "kkr-tec5-0824",
+            "mlit-online"
+          ],
+          "checked_at": "2026-12-04T13:04:58+09:00",
+          "notes": "8月24日の派遣予告と国交省第53報を照合。12月4日の同一班実働は確認できない。"
         }
       ],
       "state": "UNKNOWN",
       "source_ids": [
         "kkr-tec5-0824",
-        "mlit-report49-0825"
+        "mlit-report49-0825",
+        "mlit-online"
       ],
       "display": {
         "status": "UNKNOWN",
-        "scale": "UNKNOWN（9月2日16:16基準の同一定義実働を直接確認できず）",
-        "period": "2026年9月24日18:27基準",
-        "detail": "近畿地方整備局は第5陣の8月26日出発式を事前公表したが、基準日時点で実出発・活動開始を直接確認できる一次情報を確認できない。予定時刻経過のみでCURRENTにしない。 8月26日19:26基準で一次情報を再確認し、実働を直接確認できないためUNKNOWNを維持。",
-        "asOf": "2026年9月24日18:27再監査",
-        "sourceLabel": "国土交通省",
+        "scale": "UNKNOWN（同一定義の当日実働値は確認できない）",
+        "period": "2026年12月04日13:04再確認",
+        "detail": "8月24日の派遣予告と国交省第53報を照合。12月4日の同一班実働は確認できない。",
+        "asOf": "2026年12月04日13:04再確認",
+        "sourceLabel": "国土交通省近畿地方整備局",
         "sourceUrl": "https://www.kkr.mlit.go.jp/news/top/press/2026/20260824-2tec-forcedai5jin.html"
       },
-      "notes": "予定を実績化しない。"
+      "notes": "8月24日の派遣予告と国交省第53報を照合。12月4日の同一班実働は確認できない。"
     },
     {
       "record_id": "national-push",
@@ -1382,24 +1653,34 @@
             "cao-status-0823"
           ],
           "notes": "8月18日以降、同一定義のプッシュ型物資スキームが基準日時点で継続中かを直接示す一次情報を確認できない。無発表を終了・継続の根拠にしない。"
+        },
+        {
+          "state": "HISTORICAL",
+          "scope": "熊本県の一般支援物資受付",
+          "source_ids": [
+            "pref-material"
+          ],
+          "checked_at": "2026-12-04T13:04:58+09:00",
+          "notes": "県公式ページで必要物資が概ね行き渡り、県での支援物資の受付を終了した旨を確認。義援金などは別の受付。"
         }
       ],
-      "state": "UNKNOWN",
+      "state": "HISTORICAL",
       "source_ids": [
         "kantei-0818-support",
         "cao-status-0823",
-        "kumamoto-hq-0802"
+        "kumamoto-hq-0802",
+        "pref-material"
       ],
       "display": {
-        "status": "UNKNOWN",
-        "scale": "UNKNOWN（9月2日16:16基準の同一定義実働を直接確認できず）",
-        "period": "2026年9月24日18:27基準",
-        "detail": "8月18日に水・食料、段ボールベッド、スポットクーラー等のプッシュ型物資支援へ24億円を計上し支援強化を確認。一方、8月25日基準で同一スキームが継続中かを直接示す一次情報は確認できず、CURRENTには推定昇格しない。 8月26日19:26基準で一次情報を再確認し、実働を直接確認できないためUNKNOWNを維持。",
-        "asOf": "2026年9月24日18:27再監査",
-        "sourceLabel": "首相官邸 8月18日非常災害対策本部会議",
-        "sourceUrl": "https://www.kantei.go.jp/jp/105/actions/202608/18hijoukaigi_chibagouu.html"
+        "status": "HISTORICAL",
+        "scale": "熊本県の一般支援物資受付",
+        "period": "熊本県公式の終了公表",
+        "detail": "県公式ページで必要物資が概ね行き渡り、県での支援物資の受付を終了した旨を確認。義援金などは別の受付。",
+        "asOf": "2026年12月04日13:04再確認",
+        "sourceLabel": "熊本県",
+        "sourceUrl": "https://www.pref.kumamoto.jp/soshiki/27/275384.html"
       },
-      "notes": "最新確認済み活動時点と基準時点の継続確認を分離。"
+      "notes": "県公式ページで必要物資が概ね行き渡り、県での支援物資の受付を終了した旨を確認。義援金などは別の受付。"
     },
     {
       "record_id": "national-cert",
@@ -1440,24 +1721,36 @@
             "yatsushiro-cert-0823"
           ],
           "notes": "8月23日更新の八代市公式ページで調査を現在進めていると確認。掲載数値自体は8月18日時点。"
+        },
+        {
+          "state": "UNKNOWN",
+          "scope": "コーディネーター派遣の現在実働",
+          "source_ids": [
+            "bousai-press",
+            "kumamoto-main"
+          ],
+          "checked_at": "2026-12-04T13:04:58+09:00",
+          "notes": "防災庁報道一覧で八代市等への派遣公表を確認。県第74報の調査・交付進捗は、コーディネーターの12月4日現在人数を示さない。"
         }
       ],
       "state": "UNKNOWN",
       "source_ids": [
         "kitakyushu-support-current",
         "yatsushiro-cert-0823",
-        "kumamoto-gov-0819"
+        "kumamoto-gov-0819",
+        "bousai-press",
+        "kumamoto-main"
       ],
       "display": {
         "status": "UNKNOWN",
-        "scale": "UNKNOWN（9月2日16:16基準の同一定義実働を直接確認できず）",
-        "period": "2026年9月24日18:27基準",
-        "detail": "罹災証明に直結する住家被害認定調査は継続中。北九州市第4班10名を8月22日からの現行派遣として確認。県全体の申請50,932件・調査27,818件・交付12,496件は8月18日HISTORICALで、それ以後の県全体同一定義集計は未確定。",
-        "asOf": "2026年9月24日18:27再監査",
-        "sourceLabel": "北九州市 家屋被害認定調査員派遣・八代市進捗",
-        "sourceUrl": "https://ssl.city.kitakyushu.lg.jp/contents/90000638_00003.html"
+        "scale": "UNKNOWN（同一定義の当日実働値は確認できない）",
+        "period": "2026年12月04日13:04再確認",
+        "detail": "防災庁報道一覧で八代市等への派遣公表を確認。県第74報の調査・交付進捗は、コーディネーターの12月4日現在人数を示さない。",
+        "asOf": "2026年12月04日13:04再確認",
+        "sourceLabel": "防災庁",
+        "sourceUrl": "https://www.bousai.go.jp/kohou/oshirase/r8oshirase.html"
       },
-      "notes": "現在の業務継続と県全体累計の時点を分離。"
+      "notes": "防災庁報道一覧で八代市等への派遣公表を確認。県第74報の調査・交付進捗は、コーディネーターの12月4日現在人数を示さない。"
     },
     {
       "record_id": "national-scrivener",
@@ -1487,23 +1780,34 @@
             "kumagyou-0814-current"
           ],
           "notes": "8月25日開始予定としていた追加支援は、基準日時点の実働開始を直接確認できないためUNKNOWNへ再裁定。"
+        },
+        {
+          "state": "UNKNOWN",
+          "scope": "行政書士の自治体派遣の現在実働",
+          "source_ids": [
+            "bousai-press",
+            "kumagyou-0814-current"
+          ],
+          "checked_at": "2026-12-04T13:04:58+09:00",
+          "notes": "熊本県行政書士会の8～9月の公表で派遣実施と9月11日までの継続予定を確認。12月4日の派遣・終了を示す一次資料は取得できない。"
         }
       ],
       "state": "UNKNOWN",
       "source_ids": [
         "kumagyou-0814-current",
-        "cao-scrivener-0731"
+        "cao-scrivener-0731",
+        "bousai-press"
       ],
       "display": {
         "status": "UNKNOWN",
-        "scale": "UNKNOWN（9月2日16:16基準の同一定義実働を直接確認できず）",
-        "period": "2026年9月24日18:27基準",
-        "detail": "熊本県行政書士会は宇土市・宇城市で罹災証明書申請支援を継続実施し、土日祝を含む電話相談も受付中。8月25日からの追加申請支援は基準日時点ではPLANNEDとして分離する。",
-        "asOf": "2026年9月24日18:27再監査",
-        "sourceLabel": "熊本県行政書士会 罹災証明書申請支援",
-        "sourceUrl": "https://www.kumagyou.jp/news/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E7%86%8A%E6%9C%AC%E5%9C%B0%E9%9C%87%E3%81%AB%E4%BF%82%E3%82%8B%E3%80%8C%E7%BD%B9%E7%81%BD%E8%A8%BC%E6%98%8E%E6%9B%B8%E7%94%B3%E8%AB%8B%E6%94%AF%E6%8F%B4%E3%80%8D%E3%81%AB/"
+        "scale": "UNKNOWN（同一定義の当日実働値は確認できない）",
+        "period": "2026年12月04日13:04再確認",
+        "detail": "熊本県行政書士会の8～9月の公表で派遣実施と9月11日までの継続予定を確認。12月4日の派遣・終了を示す一次資料は取得できない。",
+        "asOf": "2026年12月04日13:04再確認",
+        "sourceLabel": "防災庁",
+        "sourceUrl": "https://www.bousai.go.jp/kohou/oshirase/r8oshirase.html"
       },
-      "notes": "旧7月31日値ではなく現行支援ページへ更新。"
+      "notes": "熊本県行政書士会の8～9月の公表で派遣実施と9月11日までの継続予定を確認。12月4日の派遣・終了を示す一次資料は取得できない。"
     },
     {
       "record_id": "national-bath",
@@ -1588,6 +1892,15 @@
             "mod-hakuo2-ended-0913"
           ],
           "notes": "防衛省現行ページで9月13日の終了を確認。"
+        },
+        {
+          "state": "HISTORICAL",
+          "scope": "自衛隊の入浴・給水等の生活支援",
+          "source_ids": [
+            "mod-end"
+          ],
+          "checked_at": "2026-12-04T13:04:58+09:00",
+          "notes": "防衛大臣9月15日会見で、熊本県知事からの撤収要請を受けた9月13日の全活動終了を確認。県独自の入浴事業は別。"
         }
       ],
       "state": "HISTORICAL",
@@ -1598,18 +1911,19 @@
         "mod-hakuo2-0830",
         "mod-hakuo2-0901-reservation",
         "mod-hakuo2-0907-current",
-        "mod-hakuo2-ended-0913"
+        "mod-hakuo2-ended-0913",
+        "mod-end"
       ],
       "display": {
         "status": "HISTORICAL",
-        "scale": "はくおうⅡ入浴・休憩支援は9月13日終了",
+        "scale": "自衛隊の入浴・給水等の生活支援",
         "period": "9月13日終了",
-        "detail": "防衛省・自衛隊の災害派遣は9月13日に終了。9月24日基準では現行支援ではなくHISTORICALとして表示。",
-        "asOf": "防衛省 2026年9月24日再確認",
-        "sourceLabel": "防衛省・自衛隊 災害派遣について",
-        "sourceUrl": "https://www.mod.go.jp/j/approach/defense/saigai/index.html"
+        "detail": "防衛大臣9月15日会見で、熊本県知事からの撤収要請を受けた9月13日の全活動終了を確認。県独自の入浴事業は別。",
+        "asOf": "2026年12月04日13:04再確認",
+        "sourceLabel": "防衛省",
+        "sourceUrl": "https://www.mod.go.jp/j/press/kisha/2026/0915a.html"
       },
-      "notes": "旧7か所一括値から8/24の変化を分離。"
+      "notes": "防衛大臣9月15日会見で、熊本県知事からの撤収要請を受けた9月13日の全活動終了を確認。県独自の入浴事業は別。"
     },
     {
       "record_id": "national-finance",
@@ -1643,24 +1957,36 @@
             "kumamoto-hq-0802"
           ],
           "notes": "一次情報は『決定』までは確認できるが、8月3日の現金交付完了を直接確認できる一次記録は今回見つからない。二次情報だけで実施済みに昇格しない。"
+        },
+        {
+          "state": "CURRENT",
+          "scope": "熊本県の復興基金に対する財政支援措置",
+          "source_ids": [
+            "cabinet-nov13",
+            "kumamoto-recovery-index"
+          ],
+          "checked_at": "2026-12-04T13:04:58+09:00",
+          "notes": "11月13日の政府会合及び県復旧復興本部で、県が設置する基金への特別交付税520億円の措置表明を確認。交付完了額は確認できない。"
         }
       ],
-      "state": "UNKNOWN",
+      "state": "CURRENT",
       "source_ids": [
         "kantei-0803-finance",
         "kantei-0818-support",
-        "kumamoto-hq-0802"
+        "kumamoto-hq-0802",
+        "cabinet-nov13",
+        "kumamoto-recovery-index"
       ],
       "display": {
-        "status": "UNKNOWN",
-        "scale": "UNKNOWN（9月2日16:16基準の同一定義実働を直接確認できず）",
-        "period": "2026年9月24日18:27基準",
-        "detail": "政府一次情報で普通交付税総額616億円の繰上げ交付決定は確認済み。一方、旧県資料の『8月3日現金交付予定』が実際に完了したことを直接示す一次記録は確認できず、実施完了はUNKNOWNのままとする。 8月26日19:26基準で一次情報を再確認し、実働を直接確認できないためUNKNOWNを維持。",
-        "asOf": "2026年9月24日18:27再監査",
-        "sourceLabel": "首相官邸 8月3日会見・8月18日非常災害対策本部会議",
-        "sourceUrl": "https://www.kantei.go.jp/jp/105/statement/2026/0803kaiken.html"
+        "status": "CURRENT",
+        "scale": "520億円の措置を表明",
+        "period": "11月13日措置表明",
+        "detail": "11月13日の政府会合及び県復旧復興本部で、県が設置する基金への特別交付税520億円の措置表明を確認。交付完了額は確認できない。",
+        "asOf": "2026年12月04日13:04再確認",
+        "sourceLabel": "防災庁",
+        "sourceUrl": "https://www.bousai.go.jp/updates/r8kumamoto_jishin/pdf/hukkyuhonbu_dai2kai.pdf"
       },
-      "notes": "決定と現金交付完了を分離。"
+      "notes": "11月13日の政府会合及び県復旧復興本部で、県が設置する基金への特別交付税520億円の措置表明を確認。交付完了額は確認できない。"
     },
     {
       "record_id": "national-toilets",
@@ -1692,24 +2018,36 @@
             "kumamoto-gov-0819"
           ],
           "notes": "8月19日設備数はHISTORICALであり、現在総数には流用しない。"
+        },
+        {
+          "state": "CURRENT",
+          "scope": "防災用コンテナ型トイレ派遣",
+          "source_ids": [
+            "mlit-road",
+            "cabinet-nov13"
+          ],
+          "checked_at": "2026-12-04T13:04:58+09:00",
+          "notes": "国交省の11月19日更新ページで被災地への派遣を掲載。全国の12月4日現在の設置・運用台数は確認できない。"
         }
       ],
-      "state": "UNKNOWN",
+      "state": "CURRENT",
       "source_ids": [
         "tokushima-toilet-0824",
         "moe-toilet-current",
-        "kumamoto-gov-0819"
+        "kumamoto-gov-0819",
+        "mlit-road",
+        "cabinet-nov13"
       ],
       "display": {
-        "status": "UNKNOWN",
-        "scale": "UNKNOWN（9月2日16:16基準の同一定義実働を直接確認できず）",
-        "period": "2026年9月24日18:27基準",
-        "detail": "徳島県は8月24日にリエゾン・避難所支援チーム計8名を派遣し、宇土市でトイレカー管理運営業務等に従事。環境省も避難所の仮設トイレ・トイレカーを巡回し、状態・し尿回収を確認しながら支援を継続している。8月19日の計296設備はHISTORICAL。",
-        "asOf": "2026年9月24日18:27再監査",
-        "sourceLabel": "徳島県派遣情報・環境省災害対応",
-        "sourceUrl": "https://www.pref.tokushima.lg.jp/anshin/kinkyu/saigai-info/7315847/"
+        "status": "CURRENT",
+        "scale": "防災用コンテナ型トイレ派遣",
+        "period": "11月19日国交省更新",
+        "detail": "国交省の11月19日更新ページで被災地への派遣を掲載。全国の12月4日現在の設置・運用台数は確認できない。",
+        "asOf": "2026年12月04日13:04再確認",
+        "sourceLabel": "国土交通省",
+        "sourceUrl": "https://www.mlit.go.jp/road/road_fr4_000201.html"
       },
-      "notes": "現在の活動継続と過去設備総数を分離。"
+      "notes": "国交省の11月19日更新ページで被災地への派遣を掲載。全国の12月4日現在の設置・運用台数は確認できない。"
     },
     {
       "record_id": "national-sme-loan",
@@ -1725,22 +2063,35 @@
             "kantei-0825-cabinet"
           ],
           "notes": "8月25日定例閣議で特別措置を決定。予定ではなく同日決定済みの政策措置。"
+        },
+        {
+          "state": "UNKNOWN",
+          "scope": "災害融資の実行状況",
+          "source_ids": [
+            "kantei-0825-cabinet",
+            "cabinet-nov13",
+            "metisubsidy"
+          ],
+          "checked_at": "2026-12-04T13:04:58+09:00",
+          "notes": "8月25日の災害融資特別措置の決定を既存の閣議一次記録で照合。12月4日現在の融資実行数・額は確認できない。12月の再出発支援補助金公募は融資と別制度。"
         }
       ],
       "state": "UNKNOWN",
       "source_ids": [
-        "kantei-0825-cabinet"
+        "kantei-0825-cabinet",
+        "cabinet-nov13",
+        "metisubsidy"
       ],
       "display": {
         "status": "UNKNOWN",
-        "scale": "UNKNOWN（9月2日16:16基準の同一定義実働を直接確認できず）",
-        "period": "2026年9月24日18:27基準",
-        "detail": "財務省・内閣府・厚生労働省・経済産業省の案件として、令和8年熊本地震被災中小企業者等に対する災害融資の特別措置を閣議決定。激甚災害指定政令の改正も同日決定。",
-        "asOf": "2026年9月24日18:27再監査",
-        "sourceLabel": "首相官邸 令和8年8月25日定例閣議案件",
-        "sourceUrl": "https://www.kantei.go.jp/jp/kakugi/2026/kakugi-2026082501.html"
+        "scale": "UNKNOWN（同一定義の当日実働値は確認できない）",
+        "period": "2026年12月04日13:04再確認",
+        "detail": "8月25日の災害融資特別措置の決定を既存の閣議一次記録で照合。12月4日現在の融資実行数・額は確認できない。12月の再出発支援補助金公募は融資と別制度。",
+        "asOf": "2026年12月04日13:04再確認",
+        "sourceLabel": "防災庁",
+        "sourceUrl": "https://www.bousai.go.jp/updates/r8kumamoto_jishin/pdf/hukkyuhonbu_dai2kai.pdf"
       },
-      "notes": "基準日当日の新規一次情報として追加。"
+      "notes": "8月25日の災害融資特別措置の決定を既存の閣議一次記録で照合。12月4日現在の融資実行数・額は確認できない。12月の再出発支援補助金公募は融資と別制度。"
     },
     {
       "record_id": "national-accommodation-hakuo2",
@@ -1817,6 +2168,15 @@
             "mod-hakuo2-ended-0913"
           ],
           "notes": "防衛省現行ページで9月13日の終了を確認。"
+        },
+        {
+          "state": "HISTORICAL",
+          "scope": "自衛隊の災害派遣での船舶支援",
+          "source_ids": [
+            "mod-end"
+          ],
+          "checked_at": "2026-12-04T13:04:58+09:00",
+          "notes": "防衛省が9月13日の災害派遣全活動終了を公表。はくおう2の過去の宿泊・休憩は既存記録に保持。"
         }
       ],
       "state": "HISTORICAL",
@@ -1828,32 +2188,128 @@
         "kumamoto-hakuo2-0831",
         "mod-hakuo2-0907-current",
         "kumamoto-hakuo2-0907",
-        "mod-hakuo2-ended-0913"
+        "mod-hakuo2-ended-0913",
+        "mod-end"
       ],
       "display": {
         "status": "HISTORICAL",
-        "scale": "はくおうⅡ宿泊支援は9月13日終了",
-        "period": "9月13日終了",
-        "detail": "防衛省・自衛隊の災害派遣は9月13日に終了。9月24日基準では現行支援ではなくHISTORICALとして表示。",
-        "asOf": "防衛省 2026年9月24日再確認",
-        "sourceLabel": "防衛省・自衛隊 災害派遣について",
-        "sourceUrl": "https://www.mod.go.jp/j/approach/defense/saigai/index.html"
+        "scale": "自衛隊の災害派遣での船舶支援",
+        "period": "9月13日災害派遣終了",
+        "detail": "防衛省が9月13日の災害派遣全活動終了を公表。はくおう2の過去の宿泊・休憩は既存記録に保持。",
+        "asOf": "2026年12月04日13:04再確認",
+        "sourceLabel": "防衛省",
+        "sourceUrl": "https://www.mod.go.jp/j/press/kisha/2026/0915a.html"
       },
-      "notes": "活動開始前の予定支援として独立表示。"
+      "notes": "防衛省が9月13日の災害派遣全活動終了を公表。はくおう2の過去の宿泊・休憩は既存記録に保持。"
+    },
+    {
+      "record_id": "national-business-restart-subsidy",
+      "provider": "熊本県・経済産業省",
+      "category": "administration",
+      "title": "事業者再出発支援補助金",
+      "adjudications": [
+        {
+          "state": "CURRENT",
+          "scope": "くまもと事業者再出発支援補助金",
+          "source_ids": [
+            "metisubsidy"
+          ],
+          "checked_at": "2026-12-04T13:04:58+09:00",
+          "notes": "熊本県の申請ページで第3次公募を確認。"
+        }
+      ],
+      "source_ids": [
+        "metisubsidy"
+      ],
+      "state": "CURRENT",
+      "notes": "熊本県の申請ページで第3次公募を確認。",
+      "display": {
+        "status": "CURRENT",
+        "scale": "第3次公募",
+        "period": "12月1日〜16日",
+        "detail": "熊本県の申請ページで第3次公募を確認。",
+        "asOf": "2026年12月04日13:04再確認",
+        "sourceLabel": "熊本県",
+        "sourceUrl": "https://www.pref.kumamoto.jp/soshiki/61/280961.html"
+      }
+    },
+    {
+      "record_id": "national-waste-management",
+      "provider": "環境省・熊本県",
+      "category": "administration",
+      "title": "災害廃棄物処理・公費解体支援",
+      "adjudications": [
+        {
+          "state": "CURRENT",
+          "scope": "公費解体を含む災害廃棄物処理支援",
+          "source_ids": [
+            "env-waste",
+            "cabinet-nov13"
+          ],
+          "checked_at": "2026-12-04T13:04:58+09:00",
+          "notes": "環境省が11月13日会合の対応として被災自治体支援の継続を公表。12月の処理完了数・人員は確認できない。"
+        }
+      ],
+      "source_ids": [
+        "env-waste",
+        "cabinet-nov13"
+      ],
+      "state": "CURRENT",
+      "notes": "環境省が11月13日会合の対応として被災自治体支援の継続を公表。12月の処理完了数・人員は確認できない。",
+      "display": {
+        "status": "CURRENT",
+        "scale": "公費解体を含む災害廃棄物処理支援",
+        "period": "11月13日会合",
+        "detail": "環境省が11月13日会合の対応として被災自治体支援の継続を公表。12月の処理完了数・人員は確認できない。",
+        "asOf": "2026年12月04日13:04再確認",
+        "sourceLabel": "環境省",
+        "sourceUrl": "https://www.env.go.jp/saigai/kumamoto_earthquake_202607/index.html"
+      }
+    },
+    {
+      "record_id": "national-jrc-donation",
+      "provider": "日本赤十字社",
+      "category": "administration",
+      "title": "日本赤十字社の災害義援金",
+      "adjudications": [
+        {
+          "state": "CURRENT",
+          "scope": "日本赤十字社の災害義援金受付",
+          "source_ids": [
+            "jrc-donation"
+          ],
+          "checked_at": "2026-12-04T13:04:58+09:00",
+          "notes": "日赤公式ページで受付期間と11月末時点取扱報告を確認。救護班人数とは区別。"
+        }
+      ],
+      "source_ids": [
+        "jrc-donation"
+      ],
+      "state": "CURRENT",
+      "notes": "日赤公式ページで受付期間と11月末時点取扱報告を確認。救護班人数とは区別。",
+      "display": {
+        "status": "CURRENT",
+        "scale": "災害義援金受付",
+        "period": "2027年3月31日まで",
+        "detail": "日赤公式ページで受付期間と11月末時点取扱報告を確認。救護班人数とは区別。",
+        "asOf": "2026年12月04日13:04再確認",
+        "sourceLabel": "日本赤十字社",
+        "sourceUrl": "https://www.jrc.or.jp/contribute/help/20260731/"
+      }
     }
   ],
   "summary": {
     "existing_records_audited": 12,
-    "records_total": 15,
-    "CURRENT": 0,
-    "HISTORICAL": 3,
+    "records_total": 18,
+    "CURRENT": 7,
+    "HISTORICAL": 5,
     "PLANNED": 0,
-    "UNKNOWN": 12,
+    "UNKNOWN": 6,
     "CONFLICT": 0,
     "accepted_unresolved_count": 1,
     "blocking_unresolved_count": 0
   },
-  "rechecked_at": "2026-09-25T16:11:00+09:00",
+  "rechecked_at": "2026-12-04T13:04:58+09:00",
   "accepted_unresolved": [
     {
       "issue_id": "national-tec-next-wave-start",
@@ -1866,5 +2322,10 @@
       "next_review_at": "2026-09-25T09:00:00+09:00"
     }
   ],
-  "blocking_unresolved": []
+  "blocking_unresolved": [],
+  "field_review": {
+    "document": "operations/drafts/national-support-record-review-20261204.json",
+    "institution_network_closure": "REVIEWED",
+    "institution_coverage_file": "operations/audits/institution-coverage-20261204-1107.json"
+  }
 }

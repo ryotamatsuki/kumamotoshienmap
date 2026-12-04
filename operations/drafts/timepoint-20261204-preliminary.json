@@ -1,0 +1,437 @@
+{
+  "status": "PARTIAL_AUDIT_BLOCKED_NOT_FOR_RELEASE",
+  "workflow": "時点修正更新オペレーション.md Version 2.8",
+  "audit_date": "2026-12-04",
+  "base_main_sha": "4745a5342b2d2c08f37e84f8a86878809293cb67",
+  "previous_release": "20260925-1611",
+  "open_prs_at_start": [],
+  "previous_unmerged_work": {
+    "branch": "audit/timepoint-20260929-0723",
+    "ahead": 20,
+    "behind": 1,
+    "decision": "最新mainから開始。未マージの9/29監査は未検証のため採用しない。後続監査時に差分確認する。"
+  },
+  "page_reference_at_unchanged": "2026-09-25T16:11:00+09:00",
+  "sources": {
+    "damage": {
+      "publisher": "熊本県",
+      "title": "第74報",
+      "url": "https://www.pref.kumamoto.jp/uploaded/life/285806_922804_misc.pdf",
+      "index_url": "https://www.pref.kumamoto.jp/soshiki/222/276831.html",
+      "source_as_of": "2026-12-02T14:00:00+09:00",
+      "note": "PDF全4ページを表示して確認。人的被害435人。死亡43人の内訳は災害起因死36人、災害関連死6人、災害と関連する可能性がある死亡1人。最後の1人は市町村別の42人とは別行で県計に含む。"
+    },
+    "recovery": {
+      "publisher": "熊本県",
+      "title": "第8回復旧・復興本部会議",
+      "url": "https://www.pref.kumamoto.jp/uploaded/life/285654_922183_misc.pdf",
+      "source_published_date": "2026-11-27",
+      "note": "p4～6、p10～11を目視確認。他ページの全件監査は未完了。"
+    },
+    "ehime": {
+      "publisher": "愛媛県",
+      "title": "令和8年熊本地震に対する本県の支援状況",
+      "url": "https://www.pref.ehime.jp/uploaded/attachment/195652.pdf",
+      "index_url": "https://www.pref.ehime.jp/page/154856.html",
+      "source_as_of": "2026-11-27T12:00:00+09:00",
+      "note": "公式索引を再取得し11月27日12時版が掲載上の最新であることを確認。資料の人的支援7区分を合計と照合。別掲の中長期派遣2人を合算しない。",
+      "checked_at": "2026-12-04T11:40:19+09:00"
+    },
+    "volunteer_index": {
+      "publisher": "熊本市",
+      "url": "https://www.city.kumamoto.jp/kiji00372213/index.html",
+      "note": "随時更新一覧を確認。八代・氷川は各社協のより新しい募集情報あり。一覧のページ更新日表示は9/15のため活動日程と区別する。"
+    },
+    "yatsushiro": {
+      "publisher": "八代市社会福祉協議会",
+      "url": "https://www.yatsushiro-shakyo.jp/homepage_new/R08_saigai_vc_volunteer.html",
+      "source_published_date": "2026-12-03"
+    },
+    "hikawa": {
+      "publisher": "氷川町社会福祉協議会",
+      "url": "https://hikawa-syakyo.jp/news/%E3%80%90%E6%B0%B7%E5%B7%9D%E7%94%BA%E7%81%BD%E5%AE%B3%EF%BD%96%EF%BD%83%E3%80%91%E7%81%BD%E5%AE%B3%E3%83%9C%E3%83%A9%E3%83%B3%E3%83%86%E3%82%A3%E3%82%A2%E5%8B%9F%E9%9B%86%E3%81%AE%E3%81%8A-15/",
+      "source_published_date": "2026-12-01"
+    },
+    "uki": {
+      "publisher": "宇城市社会福祉協議会",
+      "url": "https://www.shakyou-uki.jp/oshirase/12239-2/",
+      "source_published_date": "2026-11-26"
+    },
+    "uto": {
+      "publisher": "宇土市社会福祉協議会",
+      "url": "https://www.utoshakyou.jp/volunteer_2026.html"
+    },
+    "waste": {
+      "publisher": "環境省",
+      "url": "https://www.env.go.jp/saigai/kumamoto_earthquake_202607/index.html",
+      "source_published_date": "2026-11-13",
+      "note": "公費解体を含む処理目標達成に向け自治体支援継続を公表。現況総数は未確認。"
+    },
+    "national": {
+      "publisher": "防災庁",
+      "url": "https://www.bousai.go.jp/updates/r8kumamoto_jishin/",
+      "note": "横断資料入口確認のみ、全機関監査未完了。",
+      "latest_status_report": {
+        "url": "https://www.bousai.go.jp/updates/r8kumamoto_jishin/status/pdf/r8kumamoto_jishin_20261005.pdf",
+        "source_as_of": "2026-10-05T12:00:00+09:00",
+        "review_status": "候補・各章の主体裁定未完了"
+      }
+    },
+    "mlit": {
+      "publisher": "国土交通省",
+      "url": "https://www.mlit.go.jp/common/002025725.pdf",
+      "note": "第53報のTEC-FORCE欄で10月5日現在2人、累計6,314人日（予定含む）。12月4日の実働人数に転用しない。同報に航空局派遣終了の記載があるが、TEC-FORCE全体の終了とは区別する。",
+      "source_as_of": "2026-10-05T12:00:00+09:00",
+      "checked_at": "2026-12-04T11:40:19+09:00"
+    },
+    "shelter_json": {
+      "url": "https://portal.bousai.pref.kumamoto.jp/data/shelter/shelter.json",
+      "result": "VALIDATED_CANDIDATE",
+      "source_updated_at": "2026-12-04T08:40:40+09:00",
+      "fetched_at": "2026-12-04T11:14:52+09:00",
+      "candidate_path": "operations/drafts/current-shelters-candidate-20261204.json",
+      "workflow_run_id": 47250065268,
+      "previous_validation_run_id": 47249927648,
+      "current_count": 17,
+      "official_coordinates": 17,
+      "unresolved": 0,
+      "conflicts": 0,
+      "note": "公式JSONを直接再取得し、GitHub Actions保存済みの17行と完全一致。作業ブランチのcurrent-shelters.jsonへ反映。第74報とは別時点・別定義。",
+      "independent_revalidation_at": "2026-12-04T11:30:27+09:00",
+      "independent_observation_matches_candidate": true
+    },
+    "mhlw": {
+      "publisher": "厚生労働省",
+      "url": "https://www.mhlw.go.jp/content/10600000/001768957.pdf",
+      "source_as_of_date": "2026-11-13",
+      "checked_at": "2026-12-04T11:40:19+09:00",
+      "note": "雇用維持、心のケア、在宅等への訪問、医療・社会福祉施設復旧支援を確認。各職種の12月実働全国計とは別の時点・定義。"
+    },
+    "nga": {
+      "publisher": "全国知事会",
+      "url": "https://www.nga.gr.jp/committee_pt/item/chuchokihaken_1016.pdf",
+      "source_as_of_date": "2026-10-16",
+      "checked_at": "2026-12-04T11:40:19+09:00",
+      "note": "広域応援協定による第2弾は要請35人、決定19人。11月1日以降順次～3月31日の決定情報で、12月4日の実派遣人数ではない。"
+    },
+    "kyushu": {
+      "publisher": "九州・山口9県被災地支援対策本部",
+      "url": "https://kyushuchijikai.jp/kiji003105/3_105_785_up_jop2upqt.pdf",
+      "source_as_of_date": "2026-09-30",
+      "checked_at": "2026-12-04T11:40:19+09:00",
+      "note": "中長期の派遣調整結果は熊本県向け32人、県内市町村向け26人。各表の派遣可能数であり、当日の実働人数ではない。"
+    }
+  },
+  "candidate": {
+    "prefectural_snapshot": {
+      "source": "damage",
+      "as_of": "2026-12-02T14:00:00+09:00",
+      "damage_report": 74,
+      "human_damage": 435,
+      "deaths": 43,
+      "disaster_related_deaths": 6,
+      "possible_disaster_related_deaths": 1,
+      "serious": 60,
+      "moderate": 97,
+      "minor": 74,
+      "unclassified_human": 161,
+      "evacuees": 722,
+      "shelters": 17,
+      "evacuee_municipalities": 5,
+      "shelter_municipalities": 5,
+      "housing_damage": 100357,
+      "housing_breakdown": {
+        "destroyed": 3199,
+        "large_scale_half_destroyed": 1551,
+        "half_destroyed": 11258,
+        "partially_damaged": 81207,
+        "unclassified": 3142
+      },
+      "certification_progress": {
+        "as_of_date": "2026-11-30",
+        "applications": 119736,
+        "actual_application_households": 100970,
+        "surveys": 117328,
+        "certificates": 96842,
+        "survey_rate_percent": 98,
+        "delivery_rate_percent": 95.9
+      },
+      "evacuation_by_municipality": [
+        [
+          "八代市",
+          10,
+          473
+        ],
+        [
+          "宇土市",
+          1,
+          19
+        ],
+        [
+          "宇城市",
+          2,
+          123
+        ],
+        [
+          "御船町",
+          1,
+          8
+        ],
+        [
+          "氷川町",
+          3,
+          99
+        ]
+      ],
+      "note": "ホテル避難者は第8回本部資料に別掲されている別時点の数値。加算しない。"
+    },
+    "recovery": {
+      "source": "recovery",
+      "hotel_evacuees": {
+        "as_of_date": "2026-11-25",
+        "persons": 221,
+        "households": 126
+      },
+      "temporary_housing": {
+        "scope": "仮設団地（自宅敷地内仮設を除く）",
+        "planned": 1224,
+        "completed": 599,
+        "planned_by_year_end_total": 928,
+        "planned_next_year": 296
+      },
+      "community_support_centers": [
+        "熊本市",
+        "八代市",
+        "宇土市",
+        "上天草市",
+        "宇城市",
+        "美里町",
+        "御船町",
+        "嘉島町",
+        "益城町",
+        "甲佐町",
+        "氷川町",
+        "芦北町"
+      ],
+      "well_recovery": {
+        "scope": "八代市11/25要望資料",
+        "damaged_approx": 4500,
+        "survey_requests_approx": 3800,
+        "needs_recovery_approx": 2400,
+        "possible_drilling_approx": 2000,
+        "needs": [
+          "水道接続推進",
+          "井戸共同化",
+          "継続的な応急給水"
+        ],
+        "note": "推計値・要望であり確定実績ではない。"
+      },
+      "funding": {
+        "source_url": "https://www.pref.kumamoto.jp/soshiki/5/278881.html",
+        "announcement_date": "2026-11-13",
+        "special_allocation_tax_yen": 52000000000,
+        "note": "復興基金への措置表明。支出実績ではない。"
+      }
+    },
+    "ehime_support": {
+      "source": "ehime",
+      "as_of": "2026-11-27T12:00:00+09:00",
+      "persons": 499,
+      "person_days": 2752,
+      "counterpart": {
+        "persons": 285,
+        "person_days": 1663,
+        "period": "8/1～終期未定",
+        "current_headcount": null,
+        "dispatch_round": 20,
+        "prepared_round": 21,
+        "prefecture_persons": 95,
+        "municipal_persons": 190,
+        "prefecture_person_days": 554,
+        "municipal_person_days": 1109
+      },
+      "dmat": {
+        "persons": 39,
+        "person_days": 150,
+        "end": "2026-08-25"
+      },
+      "dpat": {
+        "persons": 8,
+        "person_days": 32,
+        "end": "2026-08-12"
+      },
+      "public_health": {
+        "persons": 44,
+        "person_days": 260,
+        "end": "2026-09-30"
+      },
+      "dwat": {
+        "persons": 52,
+        "person_days": 153,
+        "end": "2026-09-30"
+      },
+      "building_safety": {
+        "persons": 2,
+        "person_days": 6,
+        "end": "2026-08-10"
+      },
+      "police": {
+        "persons": 69,
+        "person_days": 488,
+        "end": "2026-10-08"
+      },
+      "medium_long_term": {
+        "persons": 2,
+        "period": "2026-11-01～2027-03-31",
+        "destinations": [
+          [
+            "宇城市",
+            "建築",
+            1
+          ],
+          [
+            "熊本県庁",
+            "行政事務",
+            1
+          ]
+        ],
+        "note": "資料上の中長期派遣2人は別掲。人的支援総計に合算しない。派遣先・派遣期間を公式資料で確認。"
+      },
+      "donations": {
+        "amount_yen": 38763793,
+        "as_of_date": "2026-11-26",
+        "first_remittance_yen": 37690040
+      },
+      "volunteer": {
+        "persons": 81,
+        "person_days": 162,
+        "end": "2026-11-22"
+      },
+      "jrc": {
+        "persons": 27,
+        "person_days": 144,
+        "end": "2026-09-09"
+      },
+      "jrat": {
+        "persons": 15,
+        "person_days": 66,
+        "end": "2026-09-25"
+      },
+      "social_welfare_council": {
+        "persons": 33,
+        "person_days": 165,
+        "end": "2026-11-16"
+      },
+      "social_welfare_facility": {
+        "persons": 11,
+        "person_days": 48,
+        "end": "2026-10-19"
+      },
+      "housing_available": 163,
+      "ehime_20_municipalities_proxy_donation": "県資料に益城町向け県内20市町実施中と記載。ただし各市町個別監査は未完了。"
+    },
+    "volunteer_observations": [
+      {
+        "municipality": "八代市",
+        "source": "yatsushiro",
+        "notice": "フォーム表示の残枠：12月11日 60、12月12日 37（11:47確認）",
+        "state": "REGISTRATION_FORM_OPEN"
+      },
+      {
+        "municipality": "氷川町",
+        "source": "hikawa",
+        "notice": "12月5日分の事前登録フォームは回答の受付終了を表示。",
+        "state": "REGISTRATION_FORM_CLOSED"
+      },
+      {
+        "municipality": "宇城市",
+        "source": "uki",
+        "notice": "11/25で活動一時休止、12月以降調整中。",
+        "state": "PAUSED"
+      },
+      {
+        "municipality": "宇土市",
+        "source": "uto",
+        "notice": "第9期10/14～20。熊本市一覧で10/20までの募集終了。以後は未確認。",
+        "state": "UNKNOWN_AFTER_LAST_ROUND"
+      },
+      {
+        "municipality": "熊本市",
+        "source": "volunteer_index",
+        "notice": "熊本市一覧で閉所表示。直接の各主体公式情報は再確認未完了。",
+        "state": "CLOSED_REPORTED_BY_CITY_INDEX"
+      },
+      {
+        "municipality": "美里町",
+        "source": "volunteer_index",
+        "notice": "熊本市一覧で閉所表示。直接の各主体公式情報は再確認未完了。",
+        "state": "CLOSED_REPORTED_BY_CITY_INDEX"
+      },
+      {
+        "municipality": "御船町",
+        "source": "volunteer_index",
+        "notice": "熊本市一覧で閉所表示。直接の各主体公式情報は再確認未完了。",
+        "state": "CLOSED_REPORTED_BY_CITY_INDEX"
+      },
+      {
+        "municipality": "嘉島町",
+        "source": "volunteer_index",
+        "notice": "熊本市一覧で閉所表示。直接の各主体公式情報は再確認未完了。",
+        "state": "CLOSED_REPORTED_BY_CITY_INDEX"
+      },
+      {
+        "municipality": "益城町",
+        "source": "volunteer_index",
+        "notice": "熊本市一覧で閉所表示。直接の各主体公式情報は再確認未完了。",
+        "state": "CLOSED_REPORTED_BY_CITY_INDEX"
+      },
+      {
+        "municipality": "甲佐町",
+        "source": "volunteer_index",
+        "notice": "熊本市一覧で閉所表示。直接の各主体公式情報は再確認未完了。",
+        "state": "CLOSED_REPORTED_BY_CITY_INDEX"
+      },
+      {
+        "municipality": "芦北町",
+        "source": "volunteer_index",
+        "notice": "熊本市一覧で閉所表示。直接の各主体公式情報は再確認未完了。",
+        "state": "CLOSED_REPORTED_BY_CITY_INDEX"
+      }
+    ]
+  },
+  "blocking_unresolved": [
+    "熊本県内45市町村の支援・受援状況の分野別裁定が未完了。公式入口・個別検索は45/45を確認。",
+    "愛媛20市町・全国47都道府県の初期探索を実施。発見した全支援主体の一次情報による最終裁定とSource Mention Closureが未完了。",
+    "municipal/national旧名簿の全主体・各指標の再裁定とInstitution Coverage全パスが未完了。",
+    "全体ビルドは監査基準時点の不一致を検出して停止。Release Gate・final-head CIの合格が未完了。"
+  ],
+  "release_policy": "作業ブランチに確認済みデータを反映。ページ全体の基準時点、main、本番サイトは、すべての必須監査・Gate完了後に更新する。",
+  "additional_audit_path": "operations/drafts/sender-discovery-20261204-partial.json",
+  "initial_discovery": {
+    "ehime_municipalities_searched": 20,
+    "prefectures_searched": 47,
+    "complete": false
+  },
+  "verified_damage_municipalities": "operations/drafts/kumamoto-municipal-damage-report-74.json",
+  "staged_needs_audit": "operations/audits/needs-kpi-source-recheck-20261204-1107.json",
+  "verified_surfaces": [
+    "Overview",
+    "Needs",
+    "Timeline",
+    "Map",
+    "幹部サマリーの県計・避難所",
+    "PAGE_RECHECK_METAの県計・避難所",
+    "source/public HTML",
+    "愛媛県人的支援・中長期派遣の別掲",
+    "災害ボランティア11センター",
+    "dist ルートと source/public 一致"
+  ],
+  "volunteer_audit": "operations/audits/volunteer-source-recheck-20261204-1107.json",
+  "recipient_initial_source_discovery": "operations/drafts/recipient-source-discovery-20261204.json",
+  "staged_ehime_audit": "operations/audits/ehime-source-recheck-20261204-1107.json",
+  "recipient_discovery_coverage": {
+    "official_homepages_checked": 45,
+    "report_74_damage_rows_verified": 45,
+    "support_reception_final_adjudication": "PENDING"
+  }
+}

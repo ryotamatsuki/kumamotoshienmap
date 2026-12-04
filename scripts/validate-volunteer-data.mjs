@@ -1,43 +1,48 @@
 import assert from "node:assert/strict";
-import {readFileSync} from "node:fs";
-import {dirname,join} from "node:path";
-import {fileURLToPath} from "node:url";
-import {extractPageRecheckMeta} from "./current-page-metadata.mjs";
+import { readFileSync, readdirSync } from "node:fs";
+import { dirname, join } from "node:path";
+import { fileURLToPath } from "node:url";
+import { extractPageRecheckMeta } from "./current-page-metadata.mjs";
 
-const root=join(dirname(fileURLToPath(import.meta.url)),"..");
-const source=readFileSync(join(root,"volunteer-data.js"),"utf8");
-const m=source.match(/^globalThis\.VOLUNTEER_DATA = Object\.freeze\(([\s\S]+)\);\s*$/u);
-assert.ok(m);
-const d=JSON.parse(m[1]);
-const html=readFileSync(join(root,"ehime_kumamoto_support_geocoded_shelters_20260802.html"),"utf8");
-const pm=extractPageRecheckMeta(html);
-assert.equal(d.centers.length,11);
-assert.equal(d.all_municipalities.length,45);
-assert.equal(d.all_centers.length,45);
-assert.equal(d.meta.reference_at,"2026-09-25T16:11:00+09:00");
-assert.equal(d.meta.checked_at,pm.volunteerCheckedAt);
-assert.match(String(d.meta.latest_audit||""),/^volunteer-source-recheck-20260925-1611\.json$/u);
+const root = join(dirname(fileURLToPath(import.meta.url)), "..");
+const auditDir = join(root, "operations", "audits");
+const auditName = readdirSync(auditDir)
+  .filter((name) => /^volunteer-source-recheck-\d{8}-\d{4}\.json$/u.test(name))
+  .sort()
+  .at(-1);
+assert.ok(auditName, "latest official volunteer audit missing");
+const audit = JSON.parse(readFileSync(join(auditDir, auditName), "utf8"));
+const source = readFileSync(join(root, "volunteer-data.js"), "utf8");
+const match = source.match(/^globalThis\.VOLUNTEER_DATA = Object\.freeze\(([\s\S]+)\);\s*$/u);
+assert.ok(match, "generated volunteer data missing");
+const data = JSON.parse(match[1]);
+const page = extractPageRecheckMeta(readFileSync(join(root, "ehime_kumamoto_support_geocoded_shelters_20260802.html"), "utf8"));
 
-const C=Object.fromEntries(d.centers.map(x=>[x.municipality,x]));
-assert.ok(C["熊本市"].recruitment_status.includes("第7期"));
-assert.equal(C["熊本市"].eligibility_currently_applicable,false);
-assert.equal(C["熊本市"].activity_start_date,"2026-09-21");
-assert.equal(C["熊本市"].activity_end_date,"2026-09-27");
-assert.ok(C["宇土市"].recruitment_status.includes("第8期")&&C["宇土市"].recruitment_status.startsWith("募集中"));
-assert.equal(C["宇土市"].outside_prefecture_allowed,true);
-assert.equal(C["宇土市"].group_allowed,false);
-assert.equal(C["宇土市"].activity_start_date,"2026-09-28");
-assert.equal(C["宇土市"].activity_end_date,"2026-10-04");
-assert.ok(C["宇城市"].recruitment_status.startsWith("募集中"));
-assert.equal(C["宇城市"].eligibility_currently_applicable,true);
-assert.equal(C["宇城市"].activity_end_date,null);
-assert.ok(C["美里町"].recruitment_status.startsWith("募集中"));
-assert.ok(C["八代市"].recruitment_status.startsWith("募集中")&&C["八代市"].recruitment_status.includes("第7弾")&&C["八代市"].recruitment_status.includes("団体第6弾"));
-assert.equal(C["八代市"].group_allowed,true);
-assert.ok(C["芦北町"].center_status.includes("閉所"));
-assert.equal(C["芦北町"].eligibility_currently_applicable,false);
-assert.ok(C["御船町"].recruitment_status.startsWith("募集中")); assert.equal(C["御船町"].eligibility_currently_applicable,true); assert.ok(C["嘉島町"].center_status.includes("閉所")); assert.equal(C["嘉島町"].eligibility_currently_applicable,false); for(const n of ["益城町","甲佐町"])assert.equal(C[n].eligibility_currently_applicable,false,`${n}を旧日程から現行募集扱いしています`); assert.ok(C["氷川町"].recruitment_status.startsWith("募集中")); assert.equal(C["氷川町"].eligibility_currently_applicable,true);
-const accepting=d.centers.filter(x=>String(x.recruitment_status||"").startsWith("募集中")&&x.eligibility_currently_applicable!==false);
-assert.deepEqual(accepting.map(x=>x.municipality).sort(),["八代市","宇土市","宇城市","御船町","美里町","氷川町"].sort());
-for(const s of d.sources)assert.match(s.url,/^https?:\/\//u);
-console.log(JSON.stringify({status:"PASS",reference_at:d.meta.reference_at,currentlyAccepting:accepting.map(x=>x.municipality),centers:d.centers.length,sources:d.sources.length}));
+assert.equal(data.centers.length, 11);
+assert.equal(data.all_municipalities.length, 45);
+assert.equal(data.all_centers.length, 45);
+assert.equal(data.meta.reference_at, audit.reference_at);
+assert.equal(data.meta.checked_at, audit.checked_at);
+assert.equal(data.meta.checked_at, page.volunteerCheckedAt);
+assert.equal(data.meta.latest_audit, auditName);
+
+const centers = new Map(data.centers.map((row) => [row.municipality, row]));
+const allCenters = new Map(data.all_centers.map((row) => [row.municipality, row]));
+const reviewed = new Set(audit.municipality_overrides.map((row) => row.municipality));
+assert.deepEqual(reviewed, new Set(centers.keys()), "official audit must cover all tracked centers");
+for (const { municipality, ...fields } of audit.municipality_overrides) {
+  assert.match(fields.official_source_url, /^https:\/\//u, municipality);
+  for (const [key, expected] of Object.entries(fields)) {
+    assert.deepEqual(centers.get(municipality)?.[key], expected, `${municipality} ${key}`);
+    assert.deepEqual(allCenters.get(municipality)?.[key], expected, `${municipality} prefecture table ${key}`);
+  }
+  if (/閉所|一時休止|空き枠は詳細要確認/u.test(`${fields.center_status} ${fields.recruitment_status}`)) {
+    assert.equal(fields.eligibility_currently_applicable, false, municipality);
+  }
+  if (fields.eligibility_currently_applicable) {
+    assert.ok(!fields.activity_end_date || fields.activity_end_date >= data.meta.reference_date, municipality);
+  }
+}
+for (const s of data.sources) assert.match(s.url, /^https?:\/\//u);
+const accepting = data.centers.filter((row) => /^募集中|^募集受付中/u.test(row.recruitment_status) && row.eligibility_currently_applicable !== false);
+console.log(JSON.stringify({ status: "PASS", reference_at: data.meta.reference_at, currentlyAccepting: accepting.map((row) => row.municipality), centers: centers.size, sources: data.sources.length }));

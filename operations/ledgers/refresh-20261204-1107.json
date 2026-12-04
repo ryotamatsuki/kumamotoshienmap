@@ -1,0 +1,189 @@
+{
+  "schema_version": 2,
+  "repository": "ryotamatsuki/kumamotoshienmap",
+  "update_type": "timepoint_refresh",
+  "gate_phase": "pre_merge",
+  "update_id": "refresh-20261204-1107",
+  "release_id": "20261204-1107",
+  "reference_at": "2026-12-04T13:04:58+09:00",
+  "page_checked_at": null,
+  "base_main_sha": "4745a5342b2d2c08f37e84f8a86878809293cb67",
+  "expected_changed_files": [
+    "current-shelters.json",
+    "ehime_kumamoto_support_geocoded_shelters_20260802.html",
+    "municipal-support-audit.json",
+    "national-support-audit.json",
+    "operations/audits/ehime-source-recheck-20261204-1107.json",
+    "operations/audits/institution-coverage-20261204-1107.json",
+    "operations/audits/needs-kpi-source-recheck-20261204-1107.json",
+    "operations/audits/recipient-coverage-20261204-1107.json",
+    "operations/audits/volunteer-source-recheck-20261204-1107.json",
+    "operations/drafts/current-shelters-candidate-20261204.json",
+    "operations/drafts/kumamoto-municipal-damage-report-74.json",
+    "operations/drafts/municipal-provider-review-20261204.json",
+    "operations/drafts/national-support-record-review-20261204.json",
+    "operations/drafts/recipient-source-discovery-20261204.json",
+    "operations/drafts/sender-discovery-20261204-partial.json",
+    "operations/drafts/timepoint-20261204-preliminary.json",
+    "operations/ledgers/refresh-20261204-1107.json",
+    "public/dashboard.html",
+    "scripts/sync-current-overview-summary.mjs",
+    "scripts/sync-current-release.mjs",
+    "scripts/sync-executive-summary.mjs",
+    "scripts/sync-national-support-audit.mjs",
+    "scripts/sync-needs-kpis.mjs",
+    "scripts/test-release-gate.mjs",
+    "scripts/validate-current-state-audit.mjs",
+    "scripts/validate-currentness-surfaces.mjs",
+    "scripts/validate-institution-coverage.mjs",
+    "scripts/validate-volunteer-data.mjs",
+    "sender-audit/discovery-additions.json",
+    "sender-audit/discovery.json",
+    "sender-audit/ehime.json",
+    "sender-audit/sources-additions.json",
+    "sender-audit/timepoint-20261204-nationwide.json",
+    "sender-municipality-audit.json",
+    "volunteer-data.js"
+  ],
+  "sources": [
+    {
+      "source_id": "kumamoto-damage-report-74",
+      "publisher": "熊本県",
+      "title": "被害情報 第74報",
+      "url": "https://www.pref.kumamoto.jp/uploaded/life/285806_922804_misc.pdf",
+      "source_as_of": "2026-12-02T14:00:00+09:00",
+      "checked_at": "2026-12-04T11:32:10+09:00",
+      "notes": "PDF全4ページを表示して確認。人的被害435人。死亡43人の内訳は災害起因死36人、災害関連死6人、災害と関連する可能性がある死亡1人。最後の1人は市町村別の42人とは別行で県計に含む。"
+    },
+    {
+      "source_id": "kumamoto-shelter-20261204",
+      "publisher": "熊本県 防災情報ポータル",
+      "url": "https://portal.bousai.pref.kumamoto.jp/data/shelter/shelter.json",
+      "source_updated_at": "2026-12-04T08:40:40+09:00",
+      "fetched_at": "2026-12-04T11:30:27+09:00",
+      "checked_at": "2026-12-04T11:30:27+09:00"
+    },
+    {
+      "source_id": "ehime-20261127",
+      "publisher": "愛媛県",
+      "url": "https://www.pref.ehime.jp/uploaded/attachment/195652.pdf",
+      "source_as_of": "2026-11-27T12:00:00+09:00",
+      "checked_at": "2026-12-04T11:40:19+09:00"
+    },
+    {
+      "source_id": "yatsushiro-vc-20261203",
+      "publisher": "八代市社会福祉協議会",
+      "url": "https://www.yatsushiro-shakyo.jp/homepage_new/R08_saigai_vc_volunteer.html",
+      "source_published_date": "2026-12-03",
+      "checked_at": "2026-12-04T11:45:24+09:00"
+    },
+    {
+      "source_id": "hikawa-vc-20261201",
+      "publisher": "氷川町社会福祉協議会",
+      "url": "https://hikawa-syakyo.jp/news/%E3%80%90%E6%B0%B7%E5%B7%9D%E7%94%BA%E7%81%BD%E5%AE%B3%EF%BD%96%EF%BD%83%E3%80%91%E7%81%BD%E5%AE%B3%E3%83%9C%E3%83%A9%E3%83%B3%E3%83%86%E3%82%A3%E3%82%A2%E5%8B%9F%E9%9B%86%E3%81%AE%E3%81%8A-15/",
+      "source_published_date": "2026-12-01",
+      "checked_at": "2026-12-04T11:45:24+09:00"
+    },
+    {
+      "source_id": "cabinet-nov13",
+      "publisher": "防災庁",
+      "url": "https://www.bousai.go.jp/updates/r8kumamoto_jishin/pdf/hukkyuhonbu_dai2kai.pdf",
+      "checked_at": "2026-12-04T13:04:58+09:00"
+    },
+    {
+      "source_id": "fdma-67",
+      "publisher": "消防庁",
+      "url": "https://www.fdma.go.jp/disaster/info/items/5b59fd22bf143176cd7d412eb0349c79796eac56.pdf",
+      "checked_at": "2026-12-04T13:04:58+09:00"
+    },
+    {
+      "source_id": "mhlw-nov13",
+      "publisher": "厚生労働省",
+      "url": "https://www.mhlw.go.jp/content/10600000/001768957.pdf",
+      "checked_at": "2026-12-04T13:04:58+09:00"
+    },
+    {
+      "source_id": "jrc-donation",
+      "publisher": "日本赤十字社",
+      "url": "https://www.jrc.or.jp/contribute/help/20260731/",
+      "checked_at": "2026-12-04T13:04:58+09:00"
+    },
+    {
+      "source_id": "env-waste",
+      "publisher": "環境省",
+      "url": "https://www.env.go.jp/saigai/kumamoto_earthquake_202607/index.html",
+      "checked_at": "2026-12-04T13:04:58+09:00"
+    }
+  ],
+  "coverage": {
+    "current_shelters": {
+      "current_count": 17,
+      "unresolved": 0,
+      "conflicts": 0
+    },
+    "municipal_support": "audited",
+    "national_support": "audited",
+    "production_verification": {
+      "pages_deploy": "pending",
+      "desktop_smoke": "pending",
+      "mobile_smoke": "pending"
+    },
+    "recipient_damage_report_municipalities": 45,
+    "recipient_initial_sources_searched": 45,
+    "known_volunteer_centers_rechecked": 11,
+    "recipient_municipality_coverage": {
+      "municipalities": 45,
+      "social_welfare_councils": 45,
+      "audit_path": "operations/audits/recipient-coverage-20261204-1107.json"
+    },
+    "sender_municipality_coverage": {
+      "ehime_adjudicated": 20,
+      "prefectures_checked": 47,
+      "discovered_senders": 347,
+      "unadjudicated_source_mentions": 0
+    },
+    "institution_coverage": {
+      "entities": 214,
+      "source_mentions": 171,
+      "unadjudicated_source_mentions": 0
+    },
+    "current_surface_sync": {
+      "overview": "synced",
+      "executive_summary": "synced",
+      "needs_kpis": "synced",
+      "page_recheck_meta": "synced",
+      "timeline": "synced",
+      "dashboard": "synced",
+      "map": "synced"
+    },
+    "source_link_closure": {
+      "required_cards": 4,
+      "missing_links": 0,
+      "official_primary_only": true
+    }
+  },
+  "snapshots": {
+    "damage_report": 74,
+    "damage_source_as_of": "2026-12-02T14:00:00+09:00",
+    "evacuees": 722,
+    "human_damage": 435,
+    "housing_damage": 100357,
+    "reported_shelters": 17
+  },
+  "blocking_unresolved": [],
+  "accepted_unresolved": [
+    {
+      "issue_id": "unpublished-current-totals",
+      "state": "UNKNOWN",
+      "reason": "当日実働者数・台数など、確認できない指標は各分野の監査台帳に根拠・確認時点を記録してUNKNOWNとして表示。",
+      "owner": "timepoint-audit",
+      "source_ids": [
+        "cabinet-nov13",
+        "fdma-67",
+        "mhlw-nov13"
+      ],
+      "next_review_at": "2026-12-06T13:00:00+09:00"
+    }
+  ],
+  "rechecked_at": "2026-12-04T13:13:55+09:00"
+}

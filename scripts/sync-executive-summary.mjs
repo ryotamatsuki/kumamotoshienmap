@@ -25,6 +25,9 @@ const ehimeAuditName = auditFiles.filter((name) => /^ehime-source-recheck-\d{8}-
 if (!needsAuditName || !ehimeAuditName) throw new Error("latest needs/ehime audit file missing");
 const needsAudit = JSON.parse(await readFile(resolve(auditDir, needsAuditName), "utf8"));
 const ehimeAudit = JSON.parse(await readFile(resolve(auditDir, ehimeAuditName), "utf8"));
+const volunteerAuditName = auditFiles.filter((name) => /^volunteer-source-recheck-\d{8}-\d{4}\.json$/u.test(name)).sort().at(-1);
+if (!volunteerAuditName) throw new Error("latest volunteer audit file missing");
+const volunteerAudit = JSON.parse(await readFile(resolve(auditDir, volunteerAuditName), "utf8"));
 const damage = needsAudit.prefectural_snapshot;
 const prefSource = needsAudit.sources.find((source) => source.source_id === damage.source_id);
 if (!damage || !prefSource) throw new Error("prefectural snapshot/source missing");
@@ -72,11 +75,20 @@ const ehimeDwat = ehimeAudit.human_support?.dwat;
 const toiletTruck = ehimeAudit.material_support?.prefectural_large_toilet_truck;
 const ehimeAsOf = ehimeAudit.source_as_of || ehimeAudit.checked_at || ehimeAudit.reference_at;
 const ehimeLabel = mdhm(ehimeAsOf);
+const ehimeHealthNote = ehimeHealth?.ended_on && ehimeDwat?.ended_on
+  ? `保健師等${ehimeHealth.persons}人・DWAT${ehimeDwat.persons}人は活動終了（愛媛県${ehimeLabel}資料）`
+  : `保健師等${ehimeHealth?.persons}人・DWAT${ehimeDwat?.persons}人を${ehimeLabel}資料で確認`;
 if (!ehimeTotal || !ehimeCounterpart || !ehimeHealth || !ehimeDwat || !toiletTruck) throw new Error("Ehime executive summary data missing");
 
 const pageCheckedAt = national.reference_at;
 const majorAsOf = damage.as_of;
-const shelterAsOf = shelters.meta?.source_last_modified || shelters.meta?.fetched_at;
+const shelterUpdatedAt = shelters.meta?.source_last_modified;
+const shelterFetchedAt = shelters.meta?.fetched_at;
+const shelterAsOf = shelterUpdatedAt || shelterFetchedAt;
+const damageLabel = damage.damage_report ? `熊本県第${damage.damage_report}報` : "熊本県復旧・復興本部資料";
+const shelterTiming = shelterUpdatedAt
+  ? `公式データ更新${jst(shelterUpdatedAt)}、取得${jst(shelterFetchedAt)}`
+  : `取得${jst(shelterFetchedAt)}`;
 const currentCount = Number(shelters.meta?.current_count);
 const nationalCount = national.inventory?.audit_record_count ?? national.records?.length ?? 0;
 const nationalCurrent = national.summary?.CURRENT ?? 0;
@@ -87,7 +99,7 @@ const nationalUnknown = national.summary?.UNKNOWN ?? 0;
 const rows = [
   {
     section: "被害・支援", status: "差分あり",
-    current: `${mdhm(needsAudit.reference_at)}再確認：熊本県の最新公表県計は${mdhm(majorAsOf)}の復旧・復興本部参考資料`,
+    current: `${mdhm(needsAudit.reference_at)}再確認：${damageLabel}（${mdhm(majorAsOf)}）の県計`,
     previous: "9月10日14:00・熊本県第56報",
     difference: `避難者${damage.evacuees.toLocaleString("ja-JP")}人、避難所${damage.shelters}か所、人的被害${damage.human_damage}人、住家被害${damage.housing_damage.toLocaleString("ja-JP")}棟へ更新。`,
     source: prefSource.title || "熊本県 復旧・復興本部資料", url: prefSource.url,
@@ -96,19 +108,19 @@ const rows = [
     section: "愛媛県支援", status: "差分あり",
     current: `${ehimeLabel}版：対口支援${ehimeCounterpart.persons}人・延${Number(ehimeCounterpart.person_days).toLocaleString("ja-JP")}人日、人的支援総計${ehimeTotal.persons}人・延${Number(ehimeTotal.person_days).toLocaleString("ja-JP")}人日`,
     previous: "9月7日12時版",
-    difference: `保健師等${ehimeHealth.persons}人・DWAT${ehimeDwat.persons}人を${ehimeLabel}資料で確認。県大型トイレカーは${toiletTruck.location}で9月7日に運用終了。`,
+    difference: `${ehimeHealthNote}。県大型トイレカーは${toiletTruck.location}で9月7日に運用終了。`,
     source: "愛媛県 本県の支援状況", url: ehimeAudit.source_url,
   },
   {
     section: "避難所", status: "差分あり",
-    current: `熊本県${mdhm(majorAsOf)}資料：${damage.shelters}か所・避難者${damage.evacuees.toLocaleString("ja-JP")}人／地図JSON最終取得${currentCount}施設（${jst(shelterAsOf)}）`,
+    current: `熊本県${mdhm(majorAsOf)}資料：${damage.shelters}か所・避難者${damage.evacuees.toLocaleString("ja-JP")}人／地図JSON最終取得${currentCount}施設（${shelterTiming}）`,
     previous: "熊本県第56報・公式JSON前回取得",
-    difference: "県公表の最新避難所数を現況表示し、9月15日最終取得の地図JSONは参考レイヤとして時点・定義を分離。",
+    difference: "県の被害報と開設避難所の公式JSONは、それぞれの時点と定義で表示。",
     source: "熊本県復旧・復興本部／公式避難所JSON", url: prefSource.url,
   },
   {
     section: "支援ニーズ見通し", status: "差分あり",
-    current: `県全体は${mdhm(majorAsOf)}の熊本県参考資料へ更新。上水道断水は解消確認、災害廃棄物は${mdhm(needsAudit.waste?.source_as_of || needsAudit.sources.find(s=>s.source_id===needsAudit.waste?.source_id)?.source_as_of)}時点の処理継続を表示。`,
+    current: `県全体は${damageLabel}（${mdhm(majorAsOf)}）。上水道断水は解消確認。災害廃棄物は処理に向けた支援の継続を確認。`,
     previous: "8月時点の静的KPI",
     difference: "旧避難者・断水戸数・住家被害・仮置場数を現況表示から撤去し、一次情報リンクを付与。",
     source: "熊本県復旧・復興本部／環境省", url: prefSource.url,
@@ -129,16 +141,16 @@ const rows = [
   },
   {
     section: "災害ボランティア", status: "再確認",
-    current: `${mdhm(pageCheckedAt)}基準で県社協・市町社協の募集状況を再確認。現在形を直接確認できたものだけ現行表示。`,
+    current: `${mdhm(volunteerAudit.checked_at)}に災害ボランティアセンターの募集・活動状況を再確認。`,
     previous: "9月7日以前の確認表示",
     difference: "未確認の予定・過去募集をCURRENTとして推定しない。",
     source: "熊本県社会福祉協議会・各市町社会福祉協議会", url: "https://www.fukushi-kumamoto.or.jp/kvc/",
   },
   {
     section: "地図・境界", status: "再確認",
-    current: `地図JSON最終取得${currentCount}施設・全件座標confirmed（${jst(shelterAsOf)}）。最新県公表は${damage.shelters}か所（${mdhm(majorAsOf)}）`,
+    current: `地図JSON最終取得${currentCount}施設・全件座標確認済み（${shelterTiming}）。最新県公表は${damage.shelters}か所（${mdhm(majorAsOf)}）`,
     previous: "前回JSON",
-    difference: "9月15日最終取得の地図JSONを最新県公表値と混同せず、参考レイヤとして分離。",
+    difference: "地図の開設施設と県資料の集計は、それぞれの時点と定義で表示。",
     source: "熊本県公式避難所JSON", url: shelters.meta?.source_url || "https://portal.bousai.pref.kumamoto.jp/data/shelter/shelter.json",
   },
   {
@@ -176,18 +188,18 @@ html = replaceOnce(html, /(<div class="page-recheck-meta"><span>サイト確認�
 const municipalActor = `<button class="overview-actor" data-overview-provider="municipal" type="button"><div class="overview-actor-head"><i class="dot municipal"></i>他自治体等</div><ul><li>${mdhm(municipal.reference_at)}基準で対口支援・他自治体支援を全件再監査</li><li>CURRENT直接確認：${esc(confirmedProviders.length ? confirmedProviders.join("、") : "なし")}</li><li>8月19日行政応援971人などの旧集計は履歴スナップショットとして分離</li></ul><span class="overview-more">支援全体を確認 →</span></button>`;
 html = replaceOnce(html, /<button class="overview-actor" data-overview-provider="municipal" type="button">[\s\S]*?<\/button>/u, municipalActor, "municipal actor");
 
-const ehimeActor = `<button class="overview-actor" data-overview-provider="ehime" type="button"><div class="overview-actor-head"><i class="dot ehime"></i>愛媛県</div><ul><li>対口支援${ehimeCounterpart.persons}人、延${Number(ehimeCounterpart.person_days).toLocaleString("ja-JP")}人日。${ehimeLabel}資料で継続確認</li><li>保健師等${ehimeHealth.persons}人・DWAT${ehimeDwat.persons}人を${ehimeLabel}資料で確認</li><li>県大型トイレカーは${esc(toiletTruck.location)}で9月7日に運用終了。人的支援総計${ehimeTotal.persons}人・延${Number(ehimeTotal.person_days).toLocaleString("ja-JP")}人日</li></ul><span class="overview-more">支援全体を確認 →</span></button>`;
+const ehimeActor = `<button class="overview-actor" data-overview-provider="ehime" type="button"><div class="overview-actor-head"><i class="dot ehime"></i>愛媛県</div><ul><li>対口支援${ehimeCounterpart.persons}人、延${Number(ehimeCounterpart.person_days).toLocaleString("ja-JP")}人日。${ehimeLabel}資料で継続確認</li><li>${esc(ehimeHealthNote)}</li><li>県大型トイレカーは${esc(toiletTruck.location)}で9月7日に運用終了。人的支援総計${ehimeTotal.persons}人・延${Number(ehimeTotal.person_days).toLocaleString("ja-JP")}人日</li></ul><span class="overview-more">支援全体を確認 →</span></button>`;
 html = replaceOnce(html, /<button class="overview-actor" data-overview-provider="ehime" type="button">[\s\S]*?<\/button>/u, ehimeActor, "Ehime actor");
 
 html = replaceJsonConst(html, "PAGE_RECHECK_META", (meta) => {
   meta.checkedAt = pageCheckedAt;
-  meta.volunteerCheckedAt = pageCheckedAt;
+  meta.volunteerCheckedAt = volunteerAudit.checked_at;
   meta.rows = rows;
 });
 if (/const\s+MUNICIPAL_SUPPORT_PAGE_META\s*=\s*\{/u.test(html)) {
   html = replaceJsonConst(html, "MUNICIPAL_SUPPORT_PAGE_META", (meta) => {
     meta.checkedAt = pageCheckedAt;
-    meta.volunteerCheckedAt = pageCheckedAt;
+    meta.volunteerCheckedAt = volunteerAudit.checked_at;
     meta.rows = rows.filter((row) => row.section !== "国・関係機関");
   });
 }

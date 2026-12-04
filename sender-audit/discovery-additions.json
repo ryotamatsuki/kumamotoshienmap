@@ -1,5 +1,5 @@
 {
-  "reference_at": "2026-09-24T18:27:00+09:00",
+  "reference_at": "2026-12-04T13:04:58+09:00",
   "source_mentions": [
     [
       "三重県",
@@ -10,6 +10,11 @@
       "三重県",
       "大紀町",
       "proxy-mifune-registry"
+    ],
+    [
+      "京都府",
+      "京都市",
+      "baseline-kyoto"
     ],
     [
       "京都府",
@@ -27,6 +32,11 @@
       "proxy-hikawa-registry"
     ],
     [
+      "佐賀県",
+      "武雄市",
+      "takeo-volunteer-0831"
+    ],
+    [
       "兵庫県",
       "加西市",
       "proxy-uki-registry"
@@ -40,6 +50,11 @@
       "兵庫県",
       "新温泉町",
       "shinonsen-support"
+    ],
+    [
+      "兵庫県",
+      "神戸市",
+      "check-20261204-3eec03095d05a"
     ],
     [
       "兵庫県",
@@ -73,6 +88,11 @@
     ],
     [
       "北海道",
+      "札幌市",
+      "baseline-sapporo"
+    ],
+    [
+      "北海道",
       "豊浦町",
       "proxy-mashiki-registry"
     ],
@@ -87,14 +107,29 @@
       "proxy-kashima-registry"
     ],
     [
+      "千葉県",
+      "千葉市",
+      "check-20261204-0eedc45584045"
+    ],
+    [
       "和歌山県",
       "かつらぎ町",
       "proxy-yatsushiro-registry"
     ],
     [
       "和歌山県",
+      "新宮市",
+      "wakayama-shingu-0828"
+    ],
+    [
+      "和歌山県",
       "田辺市",
       "proxy-yatsushiro-registry"
+    ],
+    [
+      "埼玉県",
+      "さいたま市",
+      "repository-municipal-audit-0826"
     ],
     [
       "埼玉県",
@@ -105,6 +140,11 @@
       "埼玉県",
       "川越市",
       "proxy-uki-registry"
+    ],
+    [
+      "埼玉県",
+      "所沢市",
+      "check-20261204-7f4a37d9be4f1"
     ],
     [
       "埼玉県",
@@ -123,8 +163,18 @@
     ],
     [
       "埼玉県",
+      "越谷市",
+      "baseline-koshigaya"
+    ],
+    [
+      "埼玉県",
       "鴻巣市",
       "proxy-uki-registry"
+    ],
+    [
+      "大分県",
+      "佐伯市",
+      "baseline-saiki"
     ],
     [
       "大分県",
@@ -133,8 +183,23 @@
     ],
     [
       "大分県",
+      "竹田市",
+      "taketa-cert-wave-0903"
+    ],
+    [
+      "大分県",
       "臼杵市",
       "proxy-misato-registry"
+    ],
+    [
+      "大阪府",
+      "堺市",
+      "repository-municipal-audit-0826"
+    ],
+    [
+      "大阪府",
+      "大阪市",
+      "baseline-osaka"
     ],
     [
       "大阪府",
@@ -178,8 +243,58 @@
     ],
     [
       "宮城県",
+      "仙台市",
+      "miyagi-current-roster"
+    ],
+    [
+      "宮城県",
+      "南三陸町",
+      "miyagi-current-roster"
+    ],
+    [
+      "宮城県",
+      "名取市",
+      "miyagi-current-roster"
+    ],
+    [
+      "宮城県",
+      "多賀城市",
+      "miyagi-current-roster"
+    ],
+    [
+      "宮城県",
+      "大郷町",
+      "miyagi-current-roster"
+    ],
+    [
+      "宮城県",
+      "女川町",
+      "miyagi-current-roster"
+    ],
+    [
+      "宮城県",
       "富谷市",
       "proxy-mifune-registry"
+    ],
+    [
+      "宮城県",
+      "東松島市",
+      "miyagi-current-roster"
+    ],
+    [
+      "宮城県",
+      "松島町",
+      "miyagi-current-roster"
+    ],
+    [
+      "宮城県",
+      "気仙沼市",
+      "miyagi-current-roster"
+    ],
+    [
+      "宮城県",
+      "白石市",
+      "miyagi-current-roster"
     ],
     [
       "宮城県",
@@ -207,6 +322,106 @@
       "proxy-misato-registry"
     ],
     [
+      "富山県",
+      "上市町",
+      "toyama-support"
+    ],
+    [
+      "富山県",
+      "入善町",
+      "toyama-support"
+    ],
+    [
+      "富山県",
+      "南砺市",
+      "toyama-support"
+    ],
+    [
+      "富山県",
+      "富山市",
+      "toyama-support"
+    ],
+    [
+      "富山県",
+      "朝日町",
+      "toyama-support"
+    ],
+    [
+      "富山県",
+      "氷見市",
+      "toyama-support"
+    ],
+    [
+      "富山県",
+      "滑川市",
+      "toyama-support"
+    ],
+    [
+      "富山県",
+      "砺波市",
+      "toyama-support"
+    ],
+    [
+      "富山県",
+      "舟橋村",
+      "toyama-support"
+    ],
+    [
+      "富山県",
+      "高岡市",
+      "toyama-support"
+    ],
+    [
+      "富山県",
+      "魚津市",
+      "toyama-support"
+    ],
+    [
+      "富山県",
+      "黒部市",
+      "toyama-support"
+    ],
+    [
+      "山口県",
+      "下関市",
+      "check-20261204-e59c2c9ecc864"
+    ],
+    [
+      "山口県",
+      "周南市",
+      "yamaguchi-support"
+    ],
+    [
+      "山口県",
+      "宇部市",
+      "yamaguchi-support"
+    ],
+    [
+      "山口県",
+      "山口市",
+      "check-20261204-0b6e7c226fdfe"
+    ],
+    [
+      "山口県",
+      "山陽小野田市",
+      "yamaguchi-support"
+    ],
+    [
+      "山口県",
+      "萩市",
+      "check-20261204-ecae7650804d0"
+    ],
+    [
+      "山口県",
+      "長門市",
+      "yamaguchi-support"
+    ],
+    [
+      "山口県",
+      "防府市",
+      "yamaguchi-support"
+    ],
+    [
       "山梨県",
       "中央市",
       "proxy-kashima-registry"
@@ -215,6 +430,111 @@
       "山梨県",
       "甲州市",
       "proxy-misato-registry"
+    ],
+    [
+      "岡山県",
+      "井原市",
+      "okayama-support"
+    ],
+    [
+      "岡山県",
+      "倉敷市",
+      "okayama-support"
+    ],
+    [
+      "岡山県",
+      "備前市",
+      "okayama-support"
+    ],
+    [
+      "岡山県",
+      "吉備中央町",
+      "okayama-support"
+    ],
+    [
+      "岡山県",
+      "岡山市",
+      "check-20261204-3eec03095d05a"
+    ],
+    [
+      "岡山県",
+      "新見市",
+      "okayama-support"
+    ],
+    [
+      "岡山県",
+      "早島町",
+      "okayama-support"
+    ],
+    [
+      "岡山県",
+      "津山市",
+      "okayama-support"
+    ],
+    [
+      "岡山県",
+      "浅口市",
+      "okayama-support"
+    ],
+    [
+      "岡山県",
+      "瀬戸内市",
+      "okayama-support"
+    ],
+    [
+      "岡山県",
+      "玉野市",
+      "okayama-support"
+    ],
+    [
+      "岡山県",
+      "真庭市",
+      "okayama-support"
+    ],
+    [
+      "岡山県",
+      "矢掛町",
+      "okayama-support"
+    ],
+    [
+      "岡山県",
+      "笠岡市",
+      "okayama-support"
+    ],
+    [
+      "岡山県",
+      "総社市",
+      "okayama-support"
+    ],
+    [
+      "岡山県",
+      "美作市",
+      "okayama-support"
+    ],
+    [
+      "岡山県",
+      "美咲町",
+      "okayama-support"
+    ],
+    [
+      "岡山県",
+      "赤磐市",
+      "okayama-support"
+    ],
+    [
+      "岡山県",
+      "里庄町",
+      "okayama-support"
+    ],
+    [
+      "岡山県",
+      "鏡野町",
+      "okayama-support"
+    ],
+    [
+      "岡山県",
+      "高梁市",
+      "okayama-support"
     ],
     [
       "岩手県",
@@ -230,6 +550,186 @@
       "広島県",
       "安芸高田市",
       "proxy-akitakata-hikawa"
+    ],
+    [
+      "広島県",
+      "広島市",
+      "repository-municipal-audit-0826"
+    ],
+    [
+      "徳島県",
+      "つるぎ町",
+      "tokushima-0828"
+    ],
+    [
+      "徳島県",
+      "三好市",
+      "tokushima-0816"
+    ],
+    [
+      "徳島県",
+      "佐那河内村",
+      "tokushima-liaison-wave10-0901"
+    ],
+    [
+      "徳島県",
+      "勝浦町",
+      "tokushima-0812"
+    ],
+    [
+      "徳島県",
+      "小松島市",
+      "check-20261204-6bcf9e8e6e4ca"
+    ],
+    [
+      "徳島県",
+      "徳島市",
+      "tokushima-0820"
+    ],
+    [
+      "徳島県",
+      "東みよし町",
+      "tokushima-0816"
+    ],
+    [
+      "徳島県",
+      "牟岐町",
+      "tokushima-0820"
+    ],
+    [
+      "徳島県",
+      "石井町",
+      "tokushima-housing-wave3-0903"
+    ],
+    [
+      "徳島県",
+      "美波町",
+      "tokushima-0823"
+    ],
+    [
+      "徳島県",
+      "美馬市",
+      "tokushima-0812"
+    ],
+    [
+      "徳島県",
+      "那賀町",
+      "tokushima-support"
+    ],
+    [
+      "徳島県",
+      "阿南市",
+      "tokushima-housing-wave3-0903"
+    ],
+    [
+      "徳島県",
+      "鳴門市",
+      "tokushima-support"
+    ],
+    [
+      "愛媛県",
+      "上島町",
+      "ehime-proxy-discovery"
+    ],
+    [
+      "愛媛県",
+      "久万高原町",
+      "ehime-support-0924"
+    ],
+    [
+      "愛媛県",
+      "今治市",
+      "ehime-imabari-donation"
+    ],
+    [
+      "愛媛県",
+      "伊予市",
+      "ehime-iyo-support"
+    ],
+    [
+      "愛媛県",
+      "伊方町",
+      "ehime-ikata-donation"
+    ],
+    [
+      "愛媛県",
+      "八幡浜市",
+      "ehime-support-0924"
+    ],
+    [
+      "愛媛県",
+      "内子町",
+      "check-20261204-e536e71c914ec"
+    ],
+    [
+      "愛媛県",
+      "四国中央市",
+      "check-20261204-9d0e552a3d2ab"
+    ],
+    [
+      "愛媛県",
+      "大洲市",
+      "check-20261204-1f075b1a40700"
+    ],
+    [
+      "愛媛県",
+      "宇和島市",
+      "ehime-support-0924"
+    ],
+    [
+      "愛媛県",
+      "愛南町",
+      "ehime-ainan-listing"
+    ],
+    [
+      "愛媛県",
+      "新居浜市",
+      "ehime-niihama-donation-0825"
+    ],
+    [
+      "愛媛県",
+      "東温市",
+      "check-20261204-f0c505d58aa05"
+    ],
+    [
+      "愛媛県",
+      "松前町",
+      "ehime-masaki-donation"
+    ],
+    [
+      "愛媛県",
+      "松山市",
+      "check-20261204-9167246486187"
+    ],
+    [
+      "愛媛県",
+      "松野町",
+      "ehime-support-0924"
+    ],
+    [
+      "愛媛県",
+      "砥部町",
+      "ehime-tobe-donation-current"
+    ],
+    [
+      "愛媛県",
+      "西予市",
+      "check-20261204-33d3734014b90"
+    ],
+    [
+      "愛媛県",
+      "西条市",
+      "check-20261204-9ab9eeedcf107"
+    ],
+    [
+      "愛媛県",
+      "鬼北町",
+      "ehime-support-0924"
+    ],
+    [
+      "愛知県",
+      "名古屋市",
+      "baseline-nagoya"
     ],
     [
       "愛知県",
@@ -253,6 +753,11 @@
     ],
     [
       "新潟県",
+      "新潟市",
+      "repository-municipal-audit-0826"
+    ],
+    [
+      "新潟県",
       "新発田市",
       "proxy-misato-registry"
     ],
@@ -260,6 +765,16 @@
       "東京都",
       "あきる野市",
       "tokyo-wave-0814"
+    ],
+    [
+      "東京都",
+      "三鷹市",
+      "tokyo-wave-0828"
+    ],
+    [
+      "東京都",
+      "中央区",
+      "tokyo-wave-0821"
     ],
     [
       "東京都",
@@ -278,6 +793,31 @@
     ],
     [
       "東京都",
+      "台東区",
+      "tokyo-wave-0828"
+    ],
+    [
+      "東京都",
+      "品川区",
+      "tokyo-wave-0821"
+    ],
+    [
+      "東京都",
+      "国分寺市",
+      "tokyo-wave-0828"
+    ],
+    [
+      "東京都",
+      "国立市",
+      "tokyo-wave-0828"
+    ],
+    [
+      "東京都",
+      "多摩市",
+      "check-20261204-d6bba898e4a12"
+    ],
+    [
+      "東京都",
       "大田区",
       "tokyo-wave-0814"
     ],
@@ -288,13 +828,68 @@
     ],
     [
       "東京都",
+      "日野市",
+      "tokyo-wave-0821"
+    ],
+    [
+      "東京都",
+      "昭島市",
+      "tokyo-wave-0828"
+    ],
+    [
+      "東京都",
+      "東大和市",
+      "tokyo-wave-0828"
+    ],
+    [
+      "東京都",
+      "武蔵村山市",
+      "tokyo-wave-0828"
+    ],
+    [
+      "東京都",
+      "武蔵野市",
+      "tokyo-wave-0828"
+    ],
+    [
+      "東京都",
+      "江戸川区",
+      "tokyo-wave-0828"
+    ],
+    [
+      "東京都",
+      "港区",
+      "tokyo-wave-0828"
+    ],
+    [
+      "東京都",
       "町田市",
       "tokyo-wave-0814"
     ],
     [
       "東京都",
+      "目黒区",
+      "tokyo-wave-0828"
+    ],
+    [
+      "東京都",
       "福生市",
       "tokyo-wave-0814"
+    ],
+    [
+      "東京都",
+      "稲城市",
+      "tokyo-wave-0821"
+    ],
+    [
+      "東京都",
+      "立川市",
+      "tokyo-wave-0821"
+    ],
+    [
+      "東京都",
+      "練馬区",
+      "tokyo-wave-0828"
     ],
     [
       "東京都",
@@ -305,6 +900,11 @@
       "東京都",
       "葛飾区",
       "tokyo-wave-0814"
+    ],
+    [
+      "東京都",
+      "豊島区",
+      "tokyo-wave-0821"
     ],
     [
       "東京都",
@@ -325,6 +925,76 @@
       "栃木県",
       "鹿沼市",
       "proxy-yatsushiro-registry"
+    ],
+    [
+      "滋賀県",
+      "大津市",
+      "shiga-support"
+    ],
+    [
+      "滋賀県",
+      "守山市",
+      "shiga-support"
+    ],
+    [
+      "滋賀県",
+      "彦根市",
+      "shiga-support"
+    ],
+    [
+      "滋賀県",
+      "愛荘町",
+      "shiga-support"
+    ],
+    [
+      "滋賀県",
+      "日野町",
+      "shiga-support"
+    ],
+    [
+      "滋賀県",
+      "東近江市",
+      "shiga-support"
+    ],
+    [
+      "滋賀県",
+      "栗東市",
+      "shiga-support"
+    ],
+    [
+      "滋賀県",
+      "湖南市",
+      "shiga-support"
+    ],
+    [
+      "滋賀県",
+      "米原市",
+      "shiga-support"
+    ],
+    [
+      "滋賀県",
+      "草津市",
+      "shiga-support"
+    ],
+    [
+      "滋賀県",
+      "近江八幡市",
+      "shiga-support"
+    ],
+    [
+      "滋賀県",
+      "野洲市",
+      "shiga-support"
+    ],
+    [
+      "滋賀県",
+      "長浜市",
+      "shiga-support"
+    ],
+    [
+      "滋賀県",
+      "高島市",
+      "check-20261204-f3e6814c5e843"
     ],
     [
       "熊本県",
@@ -367,9 +1037,224 @@
       "proxy-uki-registry"
     ],
     [
+      "神奈川県",
+      "三浦市",
+      "kanagawa-wave1"
+    ],
+    [
+      "神奈川県",
+      "二宮町",
+      "check-20261204-98e7db1dbabab"
+    ],
+    [
+      "神奈川県",
+      "南足柄市",
+      "kanagawa-wave1"
+    ],
+    [
+      "神奈川県",
+      "厚木市",
+      "kanagawa-wave1"
+    ],
+    [
+      "神奈川県",
+      "大井町",
+      "kanagawa-wave1"
+    ],
+    [
+      "神奈川県",
+      "大和市",
+      "kanagawa-wave1"
+    ],
+    [
+      "神奈川県",
+      "大磯町",
+      "kanagawa-wave1"
+    ],
+    [
+      "神奈川県",
+      "寒川町",
+      "kanagawa-wave1"
+    ],
+    [
+      "神奈川県",
+      "小田原市",
+      "kanagawa-wave1"
+    ],
+    [
+      "神奈川県",
+      "山北町",
+      "kanagawa-wave1"
+    ],
+    [
+      "神奈川県",
+      "川崎市",
+      "baseline-kawasaki"
+    ],
+    [
+      "神奈川県",
+      "平塚市",
+      "kanagawa-wave1"
+    ],
+    [
+      "神奈川県",
+      "座間市",
+      "kanagawa-wave1"
+    ],
+    [
+      "神奈川県",
+      "愛川町",
+      "kanagawa-wave1"
+    ],
+    [
+      "神奈川県",
+      "松田町",
+      "kanagawa-wave1"
+    ],
+    [
+      "神奈川県",
+      "横浜市",
+      "check-20261204-3eec03095d05a"
+    ],
+    [
+      "神奈川県",
+      "横須賀市",
+      "kanagawa-wave1"
+    ],
+    [
+      "神奈川県",
+      "海老名市",
+      "kanagawa-wave1"
+    ],
+    [
+      "神奈川県",
+      "湯河原町",
+      "kanagawa-wave1"
+    ],
+    [
+      "神奈川県",
+      "相模原市",
+      "check-20261204-3eec03095d05a"
+    ],
+    [
+      "神奈川県",
+      "秦野市",
+      "check-20261204-30e4e6c2b6c0e"
+    ],
+    [
+      "神奈川県",
+      "箱根町",
+      "kanagawa-wave1"
+    ],
+    [
+      "神奈川県",
+      "綾瀬市",
+      "kanagawa-wave1"
+    ],
+    [
+      "神奈川県",
+      "茅ヶ崎市",
+      "kanagawa-wave1"
+    ],
+    [
+      "神奈川県",
+      "葉山町",
+      "kanagawa-wave1"
+    ],
+    [
+      "神奈川県",
+      "藤沢市",
+      "kanagawa-wave1"
+    ],
+    [
+      "神奈川県",
+      "逗子市",
+      "kanagawa-wave1"
+    ],
+    [
+      "神奈川県",
+      "鎌倉市",
+      "kanagawa-wave1"
+    ],
+    [
+      "神奈川県",
+      "開成町",
+      "kanagawa-wave1"
+    ],
+    [
+      "福岡県",
+      "うきは市",
+      "fukuoka-wave-0828"
+    ],
+    [
       "福岡県",
       "みやこ町",
       "proxy-kashima-registry"
+    ],
+    [
+      "福岡県",
+      "みやま市",
+      "fukuoka-support"
+    ],
+    [
+      "福岡県",
+      "上毛町",
+      "fukuoka-support"
+    ],
+    [
+      "福岡県",
+      "久山町",
+      "fukuoka-wave-0828"
+    ],
+    [
+      "福岡県",
+      "久留米市",
+      "fukuoka-support"
+    ],
+    [
+      "福岡県",
+      "北九州市",
+      "check-20261204-3117fff094c0f"
+    ],
+    [
+      "福岡県",
+      "嘉麻市",
+      "fukuoka-support"
+    ],
+    [
+      "福岡県",
+      "大刀洗町",
+      "check-20261204-436fdcd67816d"
+    ],
+    [
+      "福岡県",
+      "大川市",
+      "fukuoka-support"
+    ],
+    [
+      "福岡県",
+      "大木町",
+      "fukuoka-support"
+    ],
+    [
+      "福岡県",
+      "大牟田市",
+      "fukuoka-support"
+    ],
+    [
+      "福岡県",
+      "大野城市",
+      "fukuoka-support"
+    ],
+    [
+      "福岡県",
+      "太宰府市",
+      "fukuoka-support"
+    ],
+    [
+      "福岡県",
+      "宇美町",
+      "fukuoka-support-0917"
     ],
     [
       "福岡県",
@@ -378,8 +1263,168 @@
     ],
     [
       "福岡県",
+      "小竹町",
+      "fukuoka-support"
+    ],
+    [
+      "福岡県",
+      "小郡市",
+      "fukuoka-support-0917"
+    ],
+    [
+      "福岡県",
+      "岡垣町",
+      "fukuoka-support"
+    ],
+    [
+      "福岡県",
+      "川崎町",
+      "fukuoka-support-0917"
+    ],
+    [
+      "福岡県",
+      "広川町",
+      "fukuoka-support-0917"
+    ],
+    [
+      "福岡県",
+      "志免町",
+      "fukuoka-support-0917"
+    ],
+    [
+      "福岡県",
+      "新宮町",
+      "fukuoka-wave-0828"
+    ],
+    [
+      "福岡県",
+      "春日市",
+      "fukuoka-support"
+    ],
+    [
+      "福岡県",
+      "朝倉市",
+      "fukuoka-support"
+    ],
+    [
+      "福岡県",
+      "東峰村",
+      "fukuoka-support"
+    ],
+    [
+      "福岡県",
+      "柳川市",
+      "fukuoka-support"
+    ],
+    [
+      "福岡県",
+      "桂川町",
+      "fukuoka-support"
+    ],
+    [
+      "福岡県",
+      "水巻町",
+      "fukuoka-support"
+    ],
+    [
+      "福岡県",
+      "添田町",
+      "fukuoka-support"
+    ],
+    [
+      "福岡県",
+      "田川市",
+      "fukuoka-support"
+    ],
+    [
+      "福岡県",
+      "直方市",
+      "fukuoka-support"
+    ],
+    [
+      "福岡県",
+      "福岡市",
+      "repository-municipal-audit-0826"
+    ],
+    [
+      "福岡県",
+      "福智町",
+      "check-20261204-760dda18d56c7"
+    ],
+    [
+      "福岡県",
+      "福津市",
+      "fukuoka-support"
+    ],
+    [
+      "福岡県",
+      "筑前町",
+      "fukuoka-support"
+    ],
+    [
+      "福岡県",
+      "筑後市",
+      "fukuoka-support"
+    ],
+    [
+      "福岡県",
+      "筑紫野市",
+      "check-20261204-e8ba9ddf49fd0"
+    ],
+    [
+      "福岡県",
+      "篠栗町",
+      "fukuoka-support-0917"
+    ],
+    [
+      "福岡県",
+      "糸島市",
+      "fukuoka-support"
+    ],
+    [
+      "福岡県",
       "糸田町",
       "proxy-mashiki-registry"
+    ],
+    [
+      "福岡県",
+      "芦屋町",
+      "fukuoka-support-0917"
+    ],
+    [
+      "福岡県",
+      "苅田町",
+      "fukuoka-support-0917"
+    ],
+    [
+      "福岡県",
+      "行橋市",
+      "fukuoka-support-0917"
+    ],
+    [
+      "福岡県",
+      "豊前市",
+      "fukuoka-support"
+    ],
+    [
+      "福岡県",
+      "遠賀町",
+      "fukuoka-support"
+    ],
+    [
+      "福岡県",
+      "那珂川市",
+      "check-20261204-3ce4f5587dba0"
+    ],
+    [
+      "福岡県",
+      "鞍手町",
+      "fukuoka-support"
+    ],
+    [
+      "福岡県",
+      "飯塚市",
+      "fukuoka-support"
     ],
     [
       "福岡県",
@@ -392,9 +1437,149 @@
       "proxy-mashiki-seiyo-registry"
     ],
     [
+      "秋田県",
+      "大館市",
+      "check-20261204-db9c6fdb410aa"
+    ],
+    [
+      "秋田県",
+      "由利本荘市",
+      "check-20261204-d890b301fa064"
+    ],
+    [
+      "秋田県",
+      "秋田市",
+      "check-20261204-db9c6fdb410aa"
+    ],
+    [
+      "群馬県",
+      "みどり市",
+      "check-20261204-45f8b0157ea39"
+    ],
+    [
+      "群馬県",
+      "下仁田町",
+      "gunma-wave4-0818"
+    ],
+    [
+      "群馬県",
+      "中之条町",
+      "check-20261204-45f8b0157ea39"
+    ],
+    [
+      "群馬県",
+      "伊勢崎市",
+      "gunma-wave4-0818"
+    ],
+    [
+      "群馬県",
+      "前橋市",
+      "check-20261204-45f8b0157ea39"
+    ],
+    [
+      "群馬県",
+      "千代田町",
+      "check-20261204-45f8b0157ea39"
+    ],
+    [
+      "群馬県",
+      "大泉町",
+      "check-20261204-45f8b0157ea39"
+    ],
+    [
+      "群馬県",
+      "嬬恋村",
+      "check-20261204-45f8b0157ea39"
+    ],
+    [
+      "群馬県",
+      "安中市",
+      "gunma-wave4-0818"
+    ],
+    [
+      "群馬県",
+      "富岡市",
+      "check-20261204-45f8b0157ea39"
+    ],
+    [
+      "群馬県",
+      "明和町",
+      "check-20261204-45f8b0157ea39"
+    ],
+    [
+      "群馬県",
+      "東吾妻町",
+      "check-20261204-45f8b0157ea39"
+    ],
+    [
+      "群馬県",
+      "板倉町",
+      "check-20261204-45f8b0157ea39"
+    ],
+    [
+      "群馬県",
+      "桐生市",
+      "gunma-wave4-0818"
+    ],
+    [
+      "群馬県",
+      "沼田市",
+      "check-20261204-45f8b0157ea39"
+    ],
+    [
+      "群馬県",
+      "渋川市",
+      "check-20261204-45f8b0157ea39"
+    ],
+    [
+      "群馬県",
+      "玉村町",
+      "check-20261204-45f8b0157ea39"
+    ],
+    [
+      "群馬県",
+      "草津町",
+      "gunma-wave4-0818"
+    ],
+    [
+      "群馬県",
+      "藤岡市",
+      "check-20261204-45f8b0157ea39"
+    ],
+    [
+      "群馬県",
+      "邑楽町",
+      "check-20261204-45f8b0157ea39"
+    ],
+    [
+      "群馬県",
+      "長野原町",
+      "gunma-wave4-0818"
+    ],
+    [
+      "群馬県",
+      "館林市",
+      "check-20261204-45f8b0157ea39"
+    ],
+    [
+      "群馬県",
+      "高山村",
+      "gunma-wave4-0818"
+    ],
+    [
+      "群馬県",
+      "高崎市",
+      "check-20261204-45f8b0157ea39"
+    ],
+    [
       "茨城県",
       "利根町",
       "proxy-misato-registry"
+    ],
+    [
+      "茨城県",
+      "取手市",
+      "check-20261204-2fc4a51c1eca0"
     ],
     [
       "茨城県",
@@ -423,6 +1608,11 @@
     ],
     [
       "長崎県",
+      "五島市",
+      "nagasaki-wave-0831"
+    ],
+    [
+      "長崎県",
       "佐世保市",
       "proxy-yatsushiro-registry"
     ],
@@ -433,8 +1623,53 @@
     ],
     [
       "長崎県",
+      "大村市",
+      "nagasaki-wave7-0824"
+    ],
+    [
+      "長崎県",
+      "小値賀町",
+      "nagasaki-wave-0831"
+    ],
+    [
+      "長崎県",
+      "島原市",
+      "nagasaki-wave-0831"
+    ],
+    [
+      "長崎県",
+      "平戸市",
+      "nagasaki-wave-0831"
+    ],
+    [
+      "長崎県",
+      "新上五島町",
+      "nagasaki-wave7-0824"
+    ],
+    [
+      "長崎県",
       "松浦市",
       "proxy-kamiamakusa-registry"
+    ],
+    [
+      "長崎県",
+      "西海市",
+      "nagasaki-wave7-0824"
+    ],
+    [
+      "長崎県",
+      "諫早市",
+      "nagasaki-wave7-0824"
+    ],
+    [
+      "長崎県",
+      "長崎市",
+      "nagasaki-wave7-0824"
+    ],
+    [
+      "長崎県",
+      "雲仙市",
+      "nagasaki-wave-0831"
     ],
     [
       "長野県",
@@ -467,6 +1702,16 @@
       "proxy-kashima-registry"
     ],
     [
+      "静岡県",
+      "浜松市",
+      "repository-municipal-audit-0826"
+    ],
+    [
+      "静岡県",
+      "静岡市",
+      "repository-municipal-audit-0826"
+    ],
+    [
       "香川県",
       "坂出市",
       "proxy-uki-registry"
@@ -490,103 +1735,6 @@
       "鹿児島県",
       "阿久根市",
       "proxy-kamiamakusa-registry"
-    ],
-    [
-      "群馬県",
-      "桐生市",
-      "gunma-wave4-0818"
-    ],
-    [
-      "群馬県",
-      "伊勢崎市",
-      "gunma-wave4-0818"
-    ],
-    [
-      "群馬県",
-      "安中市",
-      "gunma-wave4-0818"
-    ],
-    [
-      "群馬県",
-      "下仁田町",
-      "gunma-wave4-0818"
-    ],
-    [
-      "群馬県",
-      "長野原町",
-      "gunma-wave4-0818"
-    ],
-    [
-      "群馬県",
-      "草津町",
-      "gunma-wave4-0818"
-    ],
-    [
-      "群馬県",
-      "高山村",
-      "gunma-wave4-0818"
-    ],
-    [
-      "長崎県",
-      "島原市",
-      "nagasaki-wave-0831"
-    ],
-    [
-      "長崎県",
-      "平戸市",
-      "nagasaki-wave-0831"
-    ],
-    [
-      "長崎県",
-      "五島市",
-      "nagasaki-wave-0831"
-    ],
-    [
-      "長崎県",
-      "雲仙市",
-      "nagasaki-wave-0831"
-    ],
-    [
-      "長崎県",
-      "小値賀町",
-      "nagasaki-wave-0831"
-    ],
-    [
-      "和歌山県",
-      "新宮市",
-      "wakayama-shingu-0828"
-    ],
-    [
-      "佐賀県",
-      "武雄市",
-      "takeo-volunteer-0831"
-    ],
-    [
-      "徳島県",
-      "阿南市",
-      "tokushima-housing-wave3-0903"
-    ],
-    [
-      "徳島県",
-      "佐那河内村",
-      "tokushima-liaison-wave10-0901"
-    ],
-    [
-      "徳島県",
-      "石井町",
-      "tokushima-housing-wave3-0903"
-    ],
-    [
-      "大分県",
-      "竹田市",
-      "taketa-cert-wave-0903"
-    ],
-    [
-      "福岡県",
-      "広川町",
-      "fukuoka-support-0917"
     ]
-  ],
-  "checked_at": "2026-09-24T18:27:00+09:00",
-  "rechecked_at": "2026-09-24T18:27:00+09:00"
+  ]
 }

@@ -290,10 +290,11 @@ test("national record omission is blocked", () => {
   try {
     const auditPath = resolve(root, "national-support-audit.json");
     const audit = JSON.parse(readFileSync(auditPath, "utf8"));
-    audit.records = audit.records.filter((item) => item.record_id !== "national-water");
+    const removed = audit.records.find((item) => item.record_id === "national-water");
+    audit.records = audit.records.filter((item) => item !== removed);
     audit.inventory.audit_record_count = audit.records.length;
     audit.summary.records_total = audit.records.length;
-    audit.summary.CURRENT -= 1;
+    audit.summary[removed.state] -= 1;
     writeFileSync(auditPath, `${JSON.stringify(audit, null, 2)}\n`);
     const result = runNode(root, "scripts/validate-update-release.mjs");
     expectFailure("national omission", result, /未裁定|監査対象|national-water|全件再監査/u);
@@ -305,7 +306,8 @@ test("UNKNOWN national old snapshot as current is blocked", () => {
   try {
     const auditPath = resolve(root, "national-support-audit.json");
     const audit = JSON.parse(readFileSync(auditPath, "utf8"));
-    const target = audit.records.find((item) => item.record_id === "national-finance");
+    const target = audit.records.find((item) => item.state === "UNKNOWN" && typeof item.previous_snapshot?.value === "string" && !item.previous_snapshot.value.includes("UNKNOWN"));
+    if (!target) throw new Error("self-test requires an UNKNOWN record with a historical value");
     target.display.scale = target.previous_snapshot.value;
     writeFileSync(auditPath, `${JSON.stringify(audit, null, 2)}\n`);
     const result = runNode(root, "scripts/validate-update-release.mjs");
