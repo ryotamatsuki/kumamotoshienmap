@@ -1,0 +1,3222 @@
+{
+  "status": "PROVIDER_REVIEW_CANDIDATE",
+  "checked_at": "2026-12-04T13:04:09+09:00",
+  "state_counts": {
+    "UNKNOWN": 73,
+    "HISTORICAL": 10,
+    "PLANNED": 8,
+    "CURRENT": 3
+  },
+  "prior_provider_searches": 63,
+  "additional_official_register": "https://www.siteitosi.jp/conference/actionplan/r08_09_01_01.html",
+  "rows": [
+    {
+      "record_id": "pair-kumamoto",
+      "destination": "熊本市",
+      "provider": "埼玉県",
+      "checked_at": "2026-12-04T13:04:09+09:00",
+      "state": "UNKNOWN",
+      "note": "12月4日時点の同一業務の実働・終了を直接確認できる情報を採用できなかった。",
+      "search_query": "\"埼玉県\" \"熊本地震\" 令和8年 職員派遣 対口支援 \"熊本市\" 10月 11月 12月 公式",
+      "search_result_count": 5,
+      "source_references": [
+        {
+          "url": "https://www.pref.saitama.lg.jp/a0402/news/page/news2026091801.html",
+          "source_id": "saitama-0918-plan",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "retrieved_search_candidates": [
+        {
+          "url": "https://www.pref.saitama.lg.jp/a0402/119/2026073101.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.pref.saitama.lg.jp/a0402/news/page/news2026091801.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.city.asaka.lg.jp/soshiki/55/kisya-260813.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.pref.saitama.lg.jp/a0402/news/page/news2026090701.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "new_direct_evidence": null
+    },
+    {
+      "record_id": "pair-kumamoto",
+      "destination": "熊本市",
+      "provider": "千葉県",
+      "checked_at": "2026-12-04T13:04:09+09:00",
+      "state": "HISTORICAL",
+      "note": "当該の過去活動の終了・支援先切替の従前裁定を保持。新規支援は別に判定。",
+      "search_query": "\"千葉県\" \"熊本地震\" 令和8年 職員派遣 対口支援 \"熊本市\" 10月 11月 12月 公式",
+      "search_result_count": 5,
+      "source_references": [
+        {
+          "url": "https://www.pref.chiba.lg.jp/bousai/kouikiouen/r8kumamoto-taiou.html",
+          "source_id": "chiba-0819",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "retrieved_search_candidates": [
+        {
+          "url": "https://www.pref.chiba.lg.jp/bousai/kouikiouen/r8kumamoto-taiou.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.pref.chiba.lg.jp/bousai/kouikiouen/r8kumamoto-haken.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.pref.chiba.lg.jp/bousaik/press/2026/r8kumamoto-haken2.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.city.kashiwa.lg.jp/koho/pressrelease/r8houdou/8gatsu/r8081001.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "new_direct_evidence": null
+    },
+    {
+      "record_id": "pair-kumamoto",
+      "destination": "熊本市",
+      "provider": "東京都",
+      "checked_at": "2026-12-04T13:04:09+09:00",
+      "state": "UNKNOWN",
+      "note": "12月4日時点の同一業務の実働・終了を直接確認できる情報を採用できなかった。",
+      "search_query": "\"東京都\" \"熊本地震\" 令和8年 職員派遣 対口支援 \"熊本市\" 10月 11月 12月 公式",
+      "search_result_count": 5,
+      "source_references": [
+        {
+          "url": "https://www.metro.tokyo.lg.jp/ja/information/press/2026/09/2026092416",
+          "source_id": "tokyo-0924-plan",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "retrieved_search_candidates": [
+        {
+          "url": "https://www.metro.tokyo.lg.jp/information/press/2026/07/2026073108",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.metro.tokyo.lg.jp/ja/information/press/2026/09/2026092416",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.my.metro.tokyo.lg.jp/w/003-20260924-268011930",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.metro.tokyo.lg.jp/ja/information/press/2026/09/2026090309",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "new_direct_evidence": null
+    },
+    {
+      "record_id": "pair-kumamoto",
+      "destination": "熊本市",
+      "provider": "神奈川県",
+      "checked_at": "2026-12-04T13:04:09+09:00",
+      "state": "UNKNOWN",
+      "note": "12月4日時点の同一業務の実働・終了を直接確認できる情報を採用できなかった。",
+      "search_query": "\"神奈川県\" \"熊本地震\" 令和8年 職員派遣 対口支援 \"熊本市\" 10月 11月 12月 公式",
+      "search_result_count": 5,
+      "source_references": [
+        {
+          "url": "https://www.pref.kanagawa.jp/docs/bu4/prs/r7010643.html",
+          "source_id": "kanagawa-0821-current",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "retrieved_search_candidates": [],
+      "new_direct_evidence": null
+    },
+    {
+      "record_id": "pair-kumamoto",
+      "destination": "熊本市",
+      "provider": "川崎市",
+      "checked_at": "2026-12-04T13:04:09+09:00",
+      "state": "HISTORICAL",
+      "note": "当該の過去活動の終了・支援先切替の従前裁定を保持。新規支援は別に判定。指定都市市長会が7月31日～11月29日の対口支援実績に掲載。",
+      "search_query": "\"川崎市\" \"熊本地震\" 令和8年 職員派遣 対口支援 \"宇城市\" 10月 11月 12月 公式",
+      "search_result_count": 5,
+      "source_references": [
+        {
+          "url": "https://www.city.kawasaki.jp/templates/prs/601/0000189384.html",
+          "source_id": "kawasaki-0812",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.siteitosi.jp/conference/actionplan/r08_09_01_01.html",
+          "source_id": "designated-nov29",
+          "fetch_status": 200
+        }
+      ],
+      "retrieved_search_candidates": [],
+      "new_direct_evidence": null
+    },
+    {
+      "record_id": "pair-kumamoto",
+      "destination": "熊本市",
+      "provider": "大阪市",
+      "checked_at": "2026-12-04T13:04:09+09:00",
+      "state": "HISTORICAL",
+      "note": "当該の過去活動の終了・支援先切替の従前裁定を保持。新規支援は別に判定。指定都市市長会が7月31日～11月29日の対口支援実績に掲載。",
+      "search_query": "\"大阪市\" \"熊本地震\" 令和8年 職員派遣 対口支援 \"八代市\" 10月 11月 12月 公式",
+      "search_result_count": 5,
+      "source_references": [
+        {
+          "url": "https://www.city.osaka.lg.jp/kikikanrishitsu/page/0000684623.html",
+          "source_id": "osaka-0814",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.siteitosi.jp/conference/actionplan/r08_09_01_01.html",
+          "source_id": "designated-nov29",
+          "fetch_status": 200
+        }
+      ],
+      "retrieved_search_candidates": [
+        {
+          "url": "https://www.city.osaka.lg.jp/hodoshiryo/toshiseibi/0000686801.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.city.osaka.lg.jp/kikikanrishitsu/page/0000684945.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.city.osaka.lg.jp/kikikanrishitsu/page/0000684623.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.city.sakai.lg.jp/kurashi/bosai/kanren/tatoshi/r8kumamoto/sakaishien.files/2_siryou.pdf",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "new_direct_evidence": null
+    },
+    {
+      "record_id": "pair-kumamoto",
+      "destination": "熊本市",
+      "provider": "山梨県",
+      "checked_at": "2026-12-04T13:04:09+09:00",
+      "state": "UNKNOWN",
+      "note": "12月4日時点の同一業務の実働・終了を直接確認できる情報を採用できなかった。",
+      "search_query": "\"山梨県\" \"熊本地震\" 令和8年 職員派遣 対口支援 \"熊本市\" 10月 11月 12月 公式",
+      "search_result_count": 5,
+      "source_references": [
+        {
+          "url": "https://www.pref.kumamoto.jp/uploaded/attachment/316600.pdf",
+          "source_id": "kumamoto-roster-0811",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "retrieved_search_candidates": [
+        {
+          "url": "https://www.city.kofu.lg.jp/k005/p006474.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.city.sakai.lg.jp/kurashi/bosai/kanren/tatoshi/r8kumamoto/sakaishien.files/2_siryou.pdf",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "new_direct_evidence": null
+    },
+    {
+      "record_id": "pair-kumamoto",
+      "destination": "熊本市",
+      "provider": "群馬県",
+      "checked_at": "2026-12-04T13:04:09+09:00",
+      "state": "HISTORICAL",
+      "note": "熊本市への住家被害認定調査・罹災証明書発行業務の応援派遣を10月1日で終了すると県が公表。",
+      "search_query": "\"群馬県\" \"熊本地震\" 令和8年 職員派遣 対口支援 \"熊本市\" 10月 11月 12月 公式",
+      "search_result_count": 5,
+      "source_references": [
+        {
+          "url": "https://www.pref.gunma.jp/site/houdou/774267.html",
+          "source_id": "gunma-0907-plan",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.pref.gunma.jp/site/houdou/776891.html",
+          "fetch_status": 200
+        }
+      ],
+      "retrieved_search_candidates": [],
+      "new_direct_evidence": "https://www.pref.gunma.jp/site/houdou/776891.html"
+    },
+    {
+      "record_id": "pair-kumamoto",
+      "destination": "熊本市",
+      "provider": "札幌市",
+      "checked_at": "2026-12-04T13:04:09+09:00",
+      "state": "UNKNOWN",
+      "note": "指定都市市長会が7月31日～11月29日の対口支援実績に掲載。12月4日時点の同一業務の実働・終了を直接確認できる情報を採用できなかった。",
+      "search_query": "\"札幌市\" \"熊本地震\" 令和8年 職員派遣 対口支援 \"熊本市\" 10月 11月 12月 公式",
+      "search_result_count": 5,
+      "source_references": [
+        {
+          "url": "https://www.city.sapporo.jp/kinkyu/202607_kumamotojishin.html",
+          "source_id": "sapporo-current",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.siteitosi.jp/conference/actionplan/r08_09_01_01.html",
+          "source_id": "designated-nov29",
+          "fetch_status": 200
+        }
+      ],
+      "retrieved_search_candidates": [
+        {
+          "url": "https://www.pref.hokkaido.lg.jp/sm/ktk/175789.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "new_direct_evidence": null
+    },
+    {
+      "record_id": "pair-kumamoto",
+      "destination": "熊本市",
+      "provider": "さいたま市",
+      "checked_at": "2026-12-04T13:04:09+09:00",
+      "state": "UNKNOWN",
+      "note": "指定都市市長会が7月31日～11月29日の対口支援実績に掲載。12月4日時点の同一業務の実働・終了を直接確認できる情報を採用できなかった。",
+      "search_query": "\"さいたま市\" \"熊本地震\" 令和8年 職員派遣 対口支援 \"熊本市\" 10月 11月 12月 公式",
+      "search_result_count": 5,
+      "source_references": [
+        {
+          "url": "https://www.pref.kumamoto.jp/uploaded/attachment/316600.pdf",
+          "source_id": "kumamoto-roster-0811",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.siteitosi.jp/conference/actionplan/r08_09_01_01.html",
+          "source_id": "designated-nov29",
+          "fetch_status": 200
+        }
+      ],
+      "retrieved_search_candidates": [
+        {
+          "url": "https://www.pref.saitama.lg.jp/a0402/119/2026073101.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.city.saitama.lg.jp/006/014/008/003/015/index.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.city.saitama.lg.jp/soshiki/0010300/0010435/0010439/deptsending.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "new_direct_evidence": null
+    },
+    {
+      "record_id": "pair-kumamoto",
+      "destination": "熊本市",
+      "provider": "千葉市",
+      "checked_at": "2026-12-04T13:04:09+09:00",
+      "state": "HISTORICAL",
+      "note": "当該の過去活動の終了・支援先切替の従前裁定を保持。新規支援は別に判定。指定都市市長会が7月31日～11月29日の対口支援実績に掲載。",
+      "search_query": "\"千葉市\" \"熊本地震\" 令和8年 職員派遣 対口支援 \"熊本市\" 10月 11月 12月 公式",
+      "search_result_count": 5,
+      "source_references": [
+        {
+          "url": "https://www.city.chiba.jp/sogoseisaku/kikikanri/kikikanri/01r8kumamotozisin2.html",
+          "source_id": "chiba-city-support-0819",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.siteitosi.jp/conference/actionplan/r08_09_01_01.html",
+          "source_id": "designated-nov29",
+          "fetch_status": 200
+        }
+      ],
+      "retrieved_search_candidates": [
+        {
+          "url": "https://www.city.sakai.lg.jp/kurashi/bosai/kanren/tatoshi/r8kumamoto/sakaishien.files/2_siryou.pdf",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "new_direct_evidence": null
+    },
+    {
+      "record_id": "pair-kumamoto",
+      "destination": "熊本市",
+      "provider": "横浜市",
+      "checked_at": "2026-12-04T13:04:09+09:00",
+      "state": "UNKNOWN",
+      "note": "指定都市市長会が7月31日～11月29日の対口支援実績に掲載。12月4日時点の同一業務の実働・終了を直接確認できる情報を採用できなかった。",
+      "search_query": "\"横浜市\" \"熊本地震\" 令和8年 職員派遣 対口支援 \"熊本市\" 10月 11月 12月 公式",
+      "search_result_count": 5,
+      "source_references": [
+        {
+          "url": "https://www.pref.kumamoto.jp/uploaded/attachment/316600.pdf",
+          "source_id": "kumamoto-roster-0811",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.siteitosi.jp/conference/actionplan/r08_09_01_01.html",
+          "source_id": "designated-nov29",
+          "fetch_status": 200
+        }
+      ],
+      "retrieved_search_candidates": [
+        {
+          "url": "https://www.city.yokohama.lg.jp/bousai-kyukyu-bohan/bousai-saigai/iza/hisaisha/shien/r8-kumamoto/shien.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.city.yokohama.lg.jp/city-info/koho-kocho/press/bousai/2026/",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "new_direct_evidence": null
+    },
+    {
+      "record_id": "pair-kumamoto",
+      "destination": "熊本市",
+      "provider": "相模原市",
+      "checked_at": "2026-12-04T13:04:09+09:00",
+      "state": "UNKNOWN",
+      "note": "指定都市市長会が7月31日～11月29日の対口支援実績に掲載。12月4日時点の同一業務の実働・終了を直接確認できる情報を採用できなかった。",
+      "search_query": "\"相模原市\" \"熊本地震\" 令和8年 職員派遣 対口支援 \"熊本市\" 10月 11月 12月 公式",
+      "search_result_count": 5,
+      "source_references": [
+        {
+          "url": "https://www.pref.kumamoto.jp/uploaded/attachment/316600.pdf",
+          "source_id": "kumamoto-roster-0811",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.siteitosi.jp/conference/actionplan/r08_09_01_01.html",
+          "source_id": "designated-nov29",
+          "fetch_status": 200
+        }
+      ],
+      "retrieved_search_candidates": [],
+      "new_direct_evidence": null
+    },
+    {
+      "record_id": "pair-kumamoto",
+      "destination": "熊本市",
+      "provider": "新潟市",
+      "checked_at": "2026-12-04T13:04:09+09:00",
+      "state": "UNKNOWN",
+      "note": "指定都市市長会が7月31日～11月29日の対口支援実績に掲載。12月4日時点の同一業務の実働・終了を直接確認できる情報を採用できなかった。",
+      "search_query": "\"新潟市\" \"熊本地震\" 令和8年 職員派遣 対口支援 \"熊本市\" 10月 11月 12月 公式",
+      "search_result_count": 5,
+      "source_references": [
+        {
+          "url": "https://www.pref.kumamoto.jp/uploaded/attachment/316600.pdf",
+          "source_id": "kumamoto-roster-0811",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.siteitosi.jp/conference/actionplan/r08_09_01_01.html",
+          "source_id": "designated-nov29",
+          "fetch_status": 200
+        }
+      ],
+      "retrieved_search_candidates": [
+        {
+          "url": "https://www.city.niigata.lg.jp/kurashi/bosai/hisai_info/r8kumamotoshien/kumamotohaken202608.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.city.niigata.lg.jp/shisei/koho/koho_kaiken/2026/260810.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.city.niigata.lg.jp/shisei/seisaku/seisaku/kyoujinka/r73kokudokyouzin.files/R7.3kyouzinnkakeikaku.pdf",
+          "fetch_status": null,
+          "fetch_error": "Command '['pdftotext', '-layout', '/tmp/kuma4/8d5f22ddd62f4907f5bb.bin', '/tmp/kuma4/8d5f22ddd62f4907f5bb.txt']' returned non-zero exit status 99."
+        },
+        {
+          "url": "https://www.city.sakai.lg.jp/kurashi/bosai/kanren/tatoshi/r8kumamoto/sakaishien.files/2_siryou.pdf",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "new_direct_evidence": null
+    },
+    {
+      "record_id": "pair-kumamoto",
+      "destination": "熊本市",
+      "provider": "静岡市",
+      "checked_at": "2026-12-04T13:04:09+09:00",
+      "state": "UNKNOWN",
+      "note": "指定都市市長会が7月31日～11月29日の対口支援実績に掲載。12月4日時点の同一業務の実働・終了を直接確認できる情報を採用できなかった。",
+      "search_query": "\"静岡市\" \"熊本地震\" 令和8年 職員派遣 対口支援 \"熊本市\" 10月 11月 12月 公式",
+      "search_result_count": 5,
+      "source_references": [
+        {
+          "url": "https://www.pref.kumamoto.jp/uploaded/attachment/316600.pdf",
+          "source_id": "kumamoto-roster-0811",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.siteitosi.jp/conference/actionplan/r08_09_01_01.html",
+          "source_id": "designated-nov29",
+          "fetch_status": 200
+        }
+      ],
+      "retrieved_search_candidates": [
+        {
+          "url": "https://www.city.shizuoka.lg.jp/s4268/s013073.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.city.sakai.lg.jp/kurashi/bosai/kanren/tatoshi/r8kumamoto/sakaishien.files/2_siryou.pdf",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "new_direct_evidence": null
+    },
+    {
+      "record_id": "pair-kumamoto",
+      "destination": "熊本市",
+      "provider": "神戸市",
+      "checked_at": "2026-12-04T13:04:09+09:00",
+      "state": "PLANNED",
+      "note": "市公式が熊本市・宇土市・氷川町への中長期派遣を11月1日～3月31日の期間で発表。市別の12月4日実働は別の根拠を要する。",
+      "search_query": "\"神戸市\" \"熊本地震\" 令和8年 職員派遣 対口支援 \"熊本市\" 10月 11月 12月 公式",
+      "search_result_count": 5,
+      "source_references": [
+        {
+          "url": "https://www.pref.kumamoto.jp/uploaded/attachment/316600.pdf",
+          "source_id": "kumamoto-roster-0811",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.siteitosi.jp/conference/actionplan/r08_09_01_01.html",
+          "source_id": "designated-nov29",
+          "fetch_status": 200
+        },
+        {
+          "url": "https://www.city.kobe.lg.jp/a06667/132123884245.html",
+          "fetch_status": 200
+        }
+      ],
+      "retrieved_search_candidates": [
+        {
+          "url": "https://www.city.kobe.lg.jp/a06667/132123884245.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.city.kobe.lg.jp/a70034/r8kumamotojisinhisaitisien.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.city.kobe.lg.jp/a97852/003177561216.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "new_direct_evidence": "https://www.city.kobe.lg.jp/a06667/132123884245.html"
+    },
+    {
+      "record_id": "pair-kumamoto",
+      "destination": "熊本市",
+      "provider": "京都市",
+      "checked_at": "2026-12-04T13:04:09+09:00",
+      "state": "HISTORICAL",
+      "note": "当該の過去活動の終了・支援先切替の従前裁定を保持。新規支援は別に判定。指定都市市長会が7月31日～11月29日の対口支援実績に掲載。",
+      "search_query": "\"京都市\" \"熊本地震\" 令和8年 職員派遣 対口支援 \"八代市\" 10月 11月 12月 公式",
+      "search_result_count": 5,
+      "source_references": [
+        {
+          "url": "https://www.pref.kumamoto.jp/uploaded/attachment/316600.pdf",
+          "source_id": "kumamoto-roster-0811",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.city.kyoto.lg.jp/gyozai/page/0000357660.html",
+          "source_id": "kyoto-city-0821",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.siteitosi.jp/conference/actionplan/r08_09_01_01.html",
+          "source_id": "designated-nov29",
+          "fetch_status": 200
+        }
+      ],
+      "retrieved_search_candidates": [
+        {
+          "url": "https://www.city.kyoto.lg.jp/gyozai/page/0000358910.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.city.kyoto.lg.jp/gyozai/page/0000357188.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.city.kyoto.lg.jp/gyozai/page/0000357474.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.city.sakai.lg.jp/kurashi/bosai/kanren/tatoshi/r8kumamoto/sakaishien.files/2_siryou.pdf",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "new_direct_evidence": null
+    },
+    {
+      "record_id": "pair-kumamoto",
+      "destination": "熊本市",
+      "provider": "堺市",
+      "checked_at": "2026-12-04T13:04:09+09:00",
+      "state": "UNKNOWN",
+      "note": "指定都市市長会が7月31日～11月29日の対口支援実績に掲載。12月4日時点の同一業務の実働・終了を直接確認できる情報を採用できなかった。",
+      "search_query": "\"堺市\" \"熊本地震\" 令和8年 職員派遣 対口支援 \"熊本市\" 10月 11月 12月 公式",
+      "search_result_count": 5,
+      "source_references": [
+        {
+          "url": "https://www.pref.kumamoto.jp/uploaded/attachment/316600.pdf",
+          "source_id": "kumamoto-roster-0811",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.siteitosi.jp/conference/actionplan/r08_09_01_01.html",
+          "source_id": "designated-nov29",
+          "fetch_status": 200
+        }
+      ],
+      "retrieved_search_candidates": [
+        {
+          "url": "https://water.city.sakai.lg.jp/soshikikarasagasu/keiki/taisaku/sien/4602.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.city.sakai.lg.jp/kurashi/bosai/kanren/tatoshi/r8kumamoto/sakaishien.files/2_siryou.pdf",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://web.pref.hyogo.lg.jp/gikai/iinkai/index/joniniinkai/somu/documents/01-1soushiryo080818.pdf",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "new_direct_evidence": null
+    },
+    {
+      "record_id": "pair-kumamoto",
+      "destination": "熊本市",
+      "provider": "広島市",
+      "checked_at": "2026-12-04T13:04:09+09:00",
+      "state": "UNKNOWN",
+      "note": "指定都市市長会が7月31日～11月29日の対口支援実績に掲載。12月4日時点の同一業務の実働・終了を直接確認できる情報を採用できなかった。",
+      "search_query": "\"広島市\" \"熊本地震\" 令和8年 職員派遣 対口支援 \"氷川町\" 10月 11月 12月 公式",
+      "search_result_count": 5,
+      "source_references": [
+        {
+          "url": "https://www.pref.kumamoto.jp/uploaded/attachment/316600.pdf",
+          "source_id": "kumamoto-roster-0811",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.siteitosi.jp/conference/actionplan/r08_09_01_01.html",
+          "source_id": "designated-nov29",
+          "fetch_status": 200
+        }
+      ],
+      "retrieved_search_candidates": [
+        {
+          "url": "https://www.city.sakai.lg.jp/kurashi/bosai/kanren/tatoshi/r8kumamoto/sakaishien.files/2_siryou.pdf",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.city.hiroshima.lg.jp/saigaiinfo/fukkou/1025544/1025547/1052504.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.city.nagasaki.lg.jp/uploaded/attachment/67560.pdf",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "new_direct_evidence": null
+    },
+    {
+      "record_id": "pair-kumamoto",
+      "destination": "熊本市",
+      "provider": "福岡市",
+      "checked_at": "2026-12-04T13:04:09+09:00",
+      "state": "UNKNOWN",
+      "note": "指定都市市長会が7月31日～11月29日の対口支援実績に掲載。12月4日時点の同一業務の実働・終了を直接確認できる情報を採用できなかった。",
+      "search_query": "\"福岡市\" \"熊本地震\" 令和8年 職員派遣 対口支援 \"宇城市\" 10月 11月 12月 公式",
+      "search_result_count": 5,
+      "source_references": [
+        {
+          "url": "https://www.pref.kumamoto.jp/uploaded/attachment/316600.pdf",
+          "source_id": "kumamoto-roster-0811",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.siteitosi.jp/conference/actionplan/r08_09_01_01.html",
+          "source_id": "designated-nov29",
+          "fetch_status": 200
+        }
+      ],
+      "retrieved_search_candidates": [
+        {
+          "url": "https://www.city.fukuoka.lg.jp/gikaizimukyoku/giji/shisei/documents/03-20260909siminnkyoku-hokoku.pdf",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.city.fukuoka.lg.jp/kankyo/kumamotojishin_haken_2026.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.pref.fukuoka.lg.jp/press-release/r8kumamotojisinhaken-kyoiku.html",
+          "fetch_status": null,
+          "fetch_error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://www.city.sakai.lg.jp/kurashi/bosai/kanren/tatoshi/r8kumamoto/sakaishien.files/2_siryou.pdf",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "new_direct_evidence": null
+    },
+    {
+      "record_id": "pair-kumamoto",
+      "destination": "熊本市",
+      "provider": "仙台市",
+      "checked_at": "2026-12-04T13:04:09+09:00",
+      "state": "UNKNOWN",
+      "note": "指定都市市長会が7月31日～11月29日の対口支援実績に掲載。12月4日時点の同一業務の実働・終了を直接確認できる情報を採用できなかった。",
+      "search_query": null,
+      "search_result_count": null,
+      "source_references": [
+        {
+          "url": "https://www.siteitosi.jp/conference/actionplan/r08_09_01_01.html",
+          "source_id": "designated-nov29",
+          "fetch_status": 200
+        }
+      ],
+      "retrieved_search_candidates": [],
+      "new_direct_evidence": null
+    },
+    {
+      "record_id": "pair-kumamoto",
+      "destination": "熊本市",
+      "provider": "浜松市",
+      "checked_at": "2026-12-04T13:04:09+09:00",
+      "state": "UNKNOWN",
+      "note": "指定都市市長会が7月31日～11月29日の対口支援実績に掲載。12月4日時点の同一業務の実働・終了を直接確認できる情報を採用できなかった。",
+      "search_query": "\"浜松市\" \"熊本地震\" 令和8年 職員派遣 対口支援 \"氷川町\" 10月 11月 12月 公式",
+      "search_result_count": 5,
+      "source_references": [
+        {
+          "url": "https://www.siteitosi.jp/conference/actionplan/r08_09_01_01.html",
+          "source_id": "designated-nov29",
+          "fetch_status": 200
+        }
+      ],
+      "retrieved_search_candidates": [
+        {
+          "url": "https://www.city.sakai.lg.jp/kurashi/bosai/kanren/tatoshi/r8kumamoto/sakaishien.files/2_siryou.pdf",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "new_direct_evidence": null
+    },
+    {
+      "record_id": "pair-kumamoto",
+      "destination": "熊本市",
+      "provider": "名古屋市",
+      "checked_at": "2026-12-04T13:04:09+09:00",
+      "state": "UNKNOWN",
+      "note": "指定都市市長会が7月31日～11月29日の対口支援実績に掲載。12月4日時点の同一業務の実働・終了を直接確認できる情報を採用できなかった。",
+      "search_query": "\"名古屋市\" \"熊本地震\" 令和8年 職員派遣 対口支援 \"八代市\" 10月 11月 12月 公式",
+      "search_result_count": 5,
+      "source_references": [
+        {
+          "url": "https://www.siteitosi.jp/conference/actionplan/r08_09_01_01.html",
+          "source_id": "designated-nov29",
+          "fetch_status": 200
+        }
+      ],
+      "retrieved_search_candidates": [],
+      "new_direct_evidence": null
+    },
+    {
+      "record_id": "pair-kumamoto",
+      "destination": "熊本市",
+      "provider": "岡山市",
+      "checked_at": "2026-12-04T13:04:09+09:00",
+      "state": "UNKNOWN",
+      "note": "指定都市市長会が7月31日～11月29日の対口支援実績に掲載。12月4日時点の同一業務の実働・終了を直接確認できる情報を採用できなかった。",
+      "search_query": null,
+      "search_result_count": null,
+      "source_references": [
+        {
+          "url": "https://www.siteitosi.jp/conference/actionplan/r08_09_01_01.html",
+          "source_id": "designated-nov29",
+          "fetch_status": 200
+        }
+      ],
+      "retrieved_search_candidates": [],
+      "new_direct_evidence": null
+    },
+    {
+      "record_id": "pair-yatsushiro",
+      "destination": "八代市",
+      "provider": "岡山県",
+      "checked_at": "2026-12-04T13:04:09+09:00",
+      "state": "UNKNOWN",
+      "note": "12月4日時点の同一業務の実働・終了を直接確認できる情報を採用できなかった。",
+      "search_query": "\"岡山県\" \"熊本地震\" 令和8年 職員派遣 対口支援 \"八代市\" 10月 11月 12月 公式",
+      "search_result_count": 5,
+      "source_references": [
+        {
+          "url": "https://www.pref.okayama.jp/page/1051632.html",
+          "source_id": "okayama-0820",
+          "fetch_status": null,
+          "fetch_error": "HTTP Error 404: Not Found"
+        }
+      ],
+      "retrieved_search_candidates": [],
+      "new_direct_evidence": null
+    },
+    {
+      "record_id": "pair-yatsushiro",
+      "destination": "八代市",
+      "provider": "山口県",
+      "checked_at": "2026-12-04T13:04:09+09:00",
+      "state": "UNKNOWN",
+      "note": "12月4日時点の同一業務の実働・終了を直接確認できる情報を採用できなかった。",
+      "search_query": "\"山口県\" \"熊本地震\" 令和8年 職員派遣 対口支援 \"八代市\" 10月 11月 12月 公式",
+      "search_result_count": 5,
+      "source_references": [
+        {
+          "url": "https://www.pref.yamaguchi.lg.jp/press/363234.html",
+          "source_id": "yamaguchi-0917-plan",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.pref.yamaguchi.lg.jp/press/363605.html",
+          "source_id": "yamaguchi-0924-plan",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "retrieved_search_candidates": [
+        {
+          "url": "https://www.pref.yamaguchi.lg.jp/press/368489.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.pref.yamaguchi.lg.jp/press/369950.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.pref.yamaguchi.lg.jp/press/365138.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.pref.yamaguchi.lg.jp/press/365971.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "new_direct_evidence": null
+    },
+    {
+      "record_id": "pair-yatsushiro",
+      "destination": "八代市",
+      "provider": "長崎県",
+      "checked_at": "2026-12-04T13:04:09+09:00",
+      "state": "UNKNOWN",
+      "note": "12月4日時点の同一業務の実働・終了を直接確認できる情報を採用できなかった。",
+      "search_query": "\"長崎県\" \"熊本地震\" 令和8年 職員派遣 対口支援 \"八代市\" 10月 11月 12月 公式",
+      "search_result_count": 5,
+      "source_references": [
+        {
+          "url": "https://www.pref.nagasaki.jp/press-contents/52872.html",
+          "source_id": "nagasaki-0918-plan",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "retrieved_search_candidates": [
+        {
+          "url": "https://www.pref.nagasaki.lg.jp/press-contents/53692.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "new_direct_evidence": null
+    },
+    {
+      "record_id": "pair-yatsushiro",
+      "destination": "八代市",
+      "provider": "福井県",
+      "checked_at": "2026-12-04T13:04:09+09:00",
+      "state": "UNKNOWN",
+      "note": "12月4日時点の同一業務の実働・終了を直接確認できる情報を採用できなかった。",
+      "search_query": "\"福井県\" \"熊本地震\" 令和8年 職員派遣 対口支援 \"八代市\" 10月 11月 12月 公式",
+      "search_result_count": 5,
+      "source_references": [
+        {
+          "url": "https://www.pref.kumamoto.jp/uploaded/attachment/316600.pdf",
+          "source_id": "kumamoto-roster-0811",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "retrieved_search_candidates": [
+        {
+          "url": "https://www.pref.fukui.lg.jp/doc/kikitaisaku/fukui-shienkatsudou-r8kumamoto.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.pref.fukui.lg.jp/doc/kikitaisaku/fukui-shienkatsudou-r8kumamoto_d/fil/260907.pdf",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "new_direct_evidence": null
+    },
+    {
+      "record_id": "pair-yatsushiro",
+      "destination": "八代市",
+      "provider": "大阪府",
+      "checked_at": "2026-12-04T13:04:09+09:00",
+      "state": "PLANNED",
+      "note": "府公式発表で八代市に中長期で技術職3名を派遣決定。公表資料の期間は予定、12月4日の現地実働人数は未確定。",
+      "search_query": "\"大阪府\" \"熊本地震\" 令和8年 職員派遣 対口支援 \"八代市\" 10月 11月 12月 公式",
+      "search_result_count": 5,
+      "source_references": [
+        {
+          "url": "https://www.pref.kumamoto.jp/uploaded/attachment/316600.pdf",
+          "source_id": "kumamoto-roster-0811",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.pref.osaka.lg.jp/hodo/fumin/o020080/prs_51035.html",
+          "fetch_status": 200
+        }
+      ],
+      "retrieved_search_candidates": [
+        {
+          "url": "https://www.pref.osaka.lg.jp/hodo/fumin/o020080/prs_51035.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.pref.osaka.lg.jp/hodo/fumin/o020080/prs_51028.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.city.higashiosaka.lg.jp/0000044976.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.city.fujiidera.lg.jp/soshiki/kikikanri/kikikanri/saigai_taiou/21337.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "new_direct_evidence": "https://www.pref.osaka.lg.jp/hodo/fumin/o020080/prs_51035.html"
+    },
+    {
+      "record_id": "pair-yatsushiro",
+      "destination": "八代市",
+      "provider": "大分県",
+      "checked_at": "2026-12-04T13:04:09+09:00",
+      "state": "UNKNOWN",
+      "note": "12月4日時点の同一業務の実働・終了を直接確認できる情報を採用できなかった。",
+      "search_query": "\"大分県\" \"熊本地震\" 令和8年 職員派遣 対口支援 \"八代市\" 10月 11月 12月 公式",
+      "search_result_count": 5,
+      "source_references": [
+        {
+          "url": "https://www.pref.kumamoto.jp/uploaded/attachment/316600.pdf",
+          "source_id": "kumamoto-roster-0811",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "retrieved_search_candidates": [],
+      "new_direct_evidence": null
+    },
+    {
+      "record_id": "pair-yatsushiro",
+      "destination": "八代市",
+      "provider": "鹿児島県",
+      "checked_at": "2026-12-04T13:04:09+09:00",
+      "state": "UNKNOWN",
+      "note": "12月4日時点の同一業務の実働・終了を直接確認できる情報を採用できなかった。",
+      "search_query": "\"鹿児島県\" \"熊本地震\" 令和8年 職員派遣 対口支援 \"八代市\" 10月 11月 12月 公式",
+      "search_result_count": 5,
+      "source_references": [
+        {
+          "url": "https://www.pref.kumamoto.jp/uploaded/attachment/316600.pdf",
+          "source_id": "kumamoto-roster-0811",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "retrieved_search_candidates": [
+        {
+          "url": "https://www.city.sakai.lg.jp/kurashi/bosai/kanren/tatoshi/r8kumamoto/sakaishien.files/2_siryou.pdf",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.city.yatsushiro.lg.jp/kiji00327235/3_27235_161237_up_ae3ul6g4.pdf",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.mlit.go.jp/common/002019085.pdf",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "new_direct_evidence": null
+    },
+    {
+      "record_id": "pair-yatsushiro",
+      "destination": "八代市",
+      "provider": "沖縄県",
+      "checked_at": "2026-12-04T13:04:09+09:00",
+      "state": "UNKNOWN",
+      "note": "12月4日時点の同一業務の実働・終了を直接確認できる情報を採用できなかった。",
+      "search_query": "\"沖縄県\" \"熊本地震\" 令和8年 職員派遣 対口支援 \"八代市\" 10月 11月 12月 公式",
+      "search_result_count": 5,
+      "source_references": [
+        {
+          "url": "https://www.pref.kumamoto.jp/uploaded/attachment/316600.pdf",
+          "source_id": "kumamoto-roster-0811",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "retrieved_search_candidates": [
+        {
+          "url": "https://www.city.sakai.lg.jp/kurashi/bosai/kanren/tatoshi/r8kumamoto/sakaishien.files/2_siryou.pdf",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.city.tomigusuku.lg.jp/soshiki/15/1002/gyomuannai/6/6_6/10341.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.city.tomigusuku.lg.jp/gyoseijoho/shichonoheya/shichonoheya_3/10070.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "new_direct_evidence": null
+    },
+    {
+      "record_id": "pair-yatsushiro",
+      "destination": "八代市",
+      "provider": "北九州市",
+      "checked_at": "2026-12-04T13:04:09+09:00",
+      "state": "UNKNOWN",
+      "note": "指定都市市長会が7月31日～11月29日の対口支援実績に掲載。12月4日時点の同一業務の実働・終了を直接確認できる情報を採用できなかった。",
+      "search_query": "\"北九州市\" \"熊本地震\" 令和8年 職員派遣 対口支援 \"八代市\" 10月 11月 12月 公式",
+      "search_result_count": 5,
+      "source_references": [
+        {
+          "url": "https://ssl.city.kitakyushu.lg.jp/contents/90000638_00003.html",
+          "source_id": "kitakyushu-0824-current",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.siteitosi.jp/conference/actionplan/r08_09_01_01.html",
+          "source_id": "designated-nov29",
+          "fetch_status": 200
+        }
+      ],
+      "retrieved_search_candidates": [
+        {
+          "url": "https://www.city.kitakyushu.lg.jp/contents/90000638_00003.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.pref.fukuoka.lg.jp/press-release/r8kumamotojisinhaken16.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.pref.fukuoka.lg.jp/press-release/r8kumamotojisinhaken-kyoiku.html",
+          "fetch_status": null,
+          "fetch_error": "HTTP Error 404: Not Found"
+        }
+      ],
+      "new_direct_evidence": null
+    },
+    {
+      "record_id": "pair-yatsushiro",
+      "destination": "八代市",
+      "provider": "大阪市",
+      "checked_at": "2026-12-04T13:04:09+09:00",
+      "state": "CURRENT",
+      "note": "市の対応状況で八代市の要請を受けた公共施設復旧支援への派遣を掲載（11月1日～2027年3月31日、1名）。短期の避難所運営支援とは別。",
+      "search_query": "\"大阪市\" \"熊本地震\" 令和8年 職員派遣 対口支援 \"八代市\" 10月 11月 12月 公式",
+      "search_result_count": 5,
+      "source_references": [
+        {
+          "url": "https://www.city.osaka.lg.jp/kikikanrishitsu/page/0000684623.html",
+          "source_id": "osaka-status-0814",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.siteitosi.jp/conference/actionplan/r08_09_01_01.html",
+          "source_id": "designated-nov29",
+          "fetch_status": 200
+        },
+        {
+          "url": "https://www.city.osaka.lg.jp/kikikanrishitsu/page/0000684623.html",
+          "fetch_status": 200
+        }
+      ],
+      "retrieved_search_candidates": [
+        {
+          "url": "https://www.city.osaka.lg.jp/hodoshiryo/toshiseibi/0000686801.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.city.osaka.lg.jp/kikikanrishitsu/page/0000684945.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.city.osaka.lg.jp/kikikanrishitsu/page/0000684623.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.city.sakai.lg.jp/kurashi/bosai/kanren/tatoshi/r8kumamoto/sakaishien.files/2_siryou.pdf",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "new_direct_evidence": "https://www.city.osaka.lg.jp/kikikanrishitsu/page/0000684623.html"
+    },
+    {
+      "record_id": "pair-yatsushiro",
+      "destination": "八代市",
+      "provider": "名古屋市",
+      "checked_at": "2026-12-04T13:04:09+09:00",
+      "state": "UNKNOWN",
+      "note": "指定都市市長会が7月31日～11月29日の対口支援実績に掲載。12月4日時点の同一業務の実働・終了を直接確認できる情報を採用できなかった。",
+      "search_query": "\"名古屋市\" \"熊本地震\" 令和8年 職員派遣 対口支援 \"八代市\" 10月 11月 12月 公式",
+      "search_result_count": 5,
+      "source_references": [
+        {
+          "url": "https://www.city.nagoya.jp/houdou/3003942/3003947/3005441.html",
+          "source_id": "nagoya-0813-plan",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.siteitosi.jp/conference/actionplan/r08_09_01_01.html",
+          "source_id": "designated-nov29",
+          "fetch_status": 200
+        }
+      ],
+      "retrieved_search_candidates": [],
+      "new_direct_evidence": null
+    },
+    {
+      "record_id": "pair-yatsushiro",
+      "destination": "八代市",
+      "provider": "京都府",
+      "checked_at": "2026-12-04T13:04:09+09:00",
+      "state": "UNKNOWN",
+      "note": "12月4日時点の同一業務の実働・終了を直接確認できる情報を採用できなかった。",
+      "search_query": "\"京都府\" \"熊本地震\" 令和8年 職員派遣 対口支援 \"八代市\" 10月 11月 12月 公式",
+      "search_result_count": 5,
+      "source_references": [
+        {
+          "url": "https://www.pref.kyoto.jp/press/",
+          "source_id": "kyoto-press-0820",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "retrieved_search_candidates": [
+        {
+          "url": "https://www.city.sakai.lg.jp/kurashi/bosai/kanren/tatoshi/r8kumamoto/sakaishien.files/2_siryou.pdf",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.city.kyoto.lg.jp/gyozai/page/0000357188.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.city.kyoto.lg.jp/gyozai/page/0000357474.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.city.yatsushiro.lg.jp/kiji00327235/3_27235_161237_up_ae3ul6g4.pdf",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "new_direct_evidence": null
+    },
+    {
+      "record_id": "pair-yatsushiro",
+      "destination": "八代市",
+      "provider": "京都市",
+      "checked_at": "2026-12-04T13:04:09+09:00",
+      "state": "UNKNOWN",
+      "note": "指定都市市長会が7月31日～11月29日の対口支援実績に掲載。12月4日時点の同一業務の実働・終了を直接確認できる情報を採用できなかった。",
+      "search_query": "\"京都市\" \"熊本地震\" 令和8年 職員派遣 対口支援 \"八代市\" 10月 11月 12月 公式",
+      "search_result_count": 5,
+      "source_references": [
+        {
+          "url": "https://www.city.kyoto.lg.jp/gyozai/page/0000357660.html",
+          "source_id": "kyoto-city-0821",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.siteitosi.jp/conference/actionplan/r08_09_01_01.html",
+          "source_id": "designated-nov29",
+          "fetch_status": 200
+        }
+      ],
+      "retrieved_search_candidates": [
+        {
+          "url": "https://www.city.kyoto.lg.jp/gyozai/page/0000358910.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.city.kyoto.lg.jp/gyozai/page/0000357188.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.city.kyoto.lg.jp/gyozai/page/0000357474.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.city.sakai.lg.jp/kurashi/bosai/kanren/tatoshi/r8kumamoto/sakaishien.files/2_siryou.pdf",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "new_direct_evidence": null
+    },
+    {
+      "record_id": "pair-yatsushiro",
+      "destination": "八代市",
+      "provider": "東京都",
+      "checked_at": "2026-12-04T13:04:09+09:00",
+      "state": "PLANNED",
+      "note": "都公式の第42報で中長期派遣の計画を確認。派遣計画に基づく現時点の実働は直接確認できない。",
+      "search_query": "\"東京都\" \"熊本地震\" 令和8年 職員派遣 対口支援 \"熊本市\" 10月 11月 12月 公式",
+      "search_result_count": 5,
+      "source_references": [
+        {
+          "url": "https://www.my.metro.tokyo.lg.jp/w/003-20261029-275162201",
+          "fetch_status": 200
+        }
+      ],
+      "retrieved_search_candidates": [
+        {
+          "url": "https://www.metro.tokyo.lg.jp/information/press/2026/07/2026073108",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.metro.tokyo.lg.jp/ja/information/press/2026/09/2026092416",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.my.metro.tokyo.lg.jp/w/003-20260924-268011930",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.metro.tokyo.lg.jp/ja/information/press/2026/09/2026090309",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "new_direct_evidence": "https://www.my.metro.tokyo.lg.jp/w/003-20261029-275162201"
+    },
+    {
+      "record_id": "pair-yatsushiro",
+      "destination": "八代市",
+      "provider": "さいたま市",
+      "checked_at": "2026-12-04T13:04:09+09:00",
+      "state": "UNKNOWN",
+      "note": "指定都市市長会が7月31日～11月29日の対口支援実績に掲載。12月4日時点の同一業務の実働・終了を直接確認できる情報を採用できなかった。",
+      "search_query": "\"さいたま市\" \"熊本地震\" 令和8年 職員派遣 対口支援 \"熊本市\" 10月 11月 12月 公式",
+      "search_result_count": 5,
+      "source_references": [
+        {
+          "url": "https://www.siteitosi.jp/conference/actionplan/r08_09_01_01.html",
+          "source_id": "designated-nov29",
+          "fetch_status": 200
+        }
+      ],
+      "retrieved_search_candidates": [
+        {
+          "url": "https://www.pref.saitama.lg.jp/a0402/119/2026073101.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.city.saitama.lg.jp/006/014/008/003/015/index.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.city.saitama.lg.jp/soshiki/0010300/0010435/0010439/deptsending.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "new_direct_evidence": null
+    },
+    {
+      "record_id": "pair-yatsushiro",
+      "destination": "八代市",
+      "provider": "静岡市",
+      "checked_at": "2026-12-04T13:04:09+09:00",
+      "state": "UNKNOWN",
+      "note": "指定都市市長会が7月31日～11月29日の対口支援実績に掲載。12月4日時点の同一業務の実働・終了を直接確認できる情報を採用できなかった。",
+      "search_query": "\"静岡市\" \"熊本地震\" 令和8年 職員派遣 対口支援 \"熊本市\" 10月 11月 12月 公式",
+      "search_result_count": 5,
+      "source_references": [
+        {
+          "url": "https://www.siteitosi.jp/conference/actionplan/r08_09_01_01.html",
+          "source_id": "designated-nov29",
+          "fetch_status": 200
+        }
+      ],
+      "retrieved_search_candidates": [
+        {
+          "url": "https://www.city.shizuoka.lg.jp/s4268/s013073.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.city.sakai.lg.jp/kurashi/bosai/kanren/tatoshi/r8kumamoto/sakaishien.files/2_siryou.pdf",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "new_direct_evidence": null
+    },
+    {
+      "record_id": "pair-uto",
+      "destination": "宇土市",
+      "provider": "滋賀県",
+      "checked_at": "2026-12-04T13:04:09+09:00",
+      "state": "HISTORICAL",
+      "note": "宇土市への応急対策職員派遣を10月末で終了すると公表。宇土市の派遣実績の期間は7月31日～10月30日。",
+      "search_query": "\"滋賀県\" \"熊本地震\" 令和8年 職員派遣 対口支援 \"宇土市\" 10月 11月 12月 公式",
+      "search_result_count": 5,
+      "source_references": [
+        {
+          "url": "https://www.pref.shiga.lg.jp/kensei/koho/e-shinbun/oshirase/352146.html",
+          "source_id": "shiga-0821",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.pref.shiga.lg.jp/as00/press-release/34143.html",
+          "fetch_status": 200
+        }
+      ],
+      "retrieved_search_candidates": [
+        {
+          "url": "https://www.pref.shiga.lg.jp/as00/press-release/34143.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.pref.shiga.lg.jp/as00/press-release/34980.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.pref.shiga.lg.jp/as00/35092.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.pref.shiga.lg.jp/as00/press-release/33784.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "new_direct_evidence": "https://www.pref.shiga.lg.jp/as00/press-release/34143.html"
+    },
+    {
+      "record_id": "pair-uto",
+      "destination": "宇土市",
+      "provider": "京都府",
+      "checked_at": "2026-12-04T13:04:09+09:00",
+      "state": "UNKNOWN",
+      "note": "12月4日時点の同一業務の実働・終了を直接確認できる情報を採用できなかった。",
+      "search_query": "\"京都府\" \"熊本地震\" 令和8年 職員派遣 対口支援 \"八代市\" 10月 11月 12月 公式",
+      "search_result_count": 5,
+      "source_references": [
+        {
+          "url": "https://www.pref.kyoto.jp/press/",
+          "source_id": "kyoto-press-0820",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "retrieved_search_candidates": [
+        {
+          "url": "https://www.city.sakai.lg.jp/kurashi/bosai/kanren/tatoshi/r8kumamoto/sakaishien.files/2_siryou.pdf",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.city.kyoto.lg.jp/gyozai/page/0000357188.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.city.kyoto.lg.jp/gyozai/page/0000357474.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.city.yatsushiro.lg.jp/kiji00327235/3_27235_161237_up_ae3ul6g4.pdf",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "new_direct_evidence": null
+    },
+    {
+      "record_id": "pair-uto",
+      "destination": "宇土市",
+      "provider": "徳島県",
+      "checked_at": "2026-12-04T13:04:09+09:00",
+      "state": "UNKNOWN",
+      "note": "12月4日時点の同一業務の実働・終了を直接確認できる情報を採用できなかった。",
+      "search_query": "\"徳島県\" \"熊本地震\" 令和8年 職員派遣 対口支援 \"宇土市\" 10月 11月 12月 公式",
+      "search_result_count": 5,
+      "source_references": [
+        {
+          "url": "https://www.pref.tokushima.lg.jp/anshin/kinkyu/saigai-info/7316530/",
+          "source_id": "tokushima-0921-current",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "retrieved_search_candidates": [
+        {
+          "url": "https://www.pref.tokushima.lg.jp/anshin/kinkyu/saigai-info/7317025/",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.pref.tokushima.lg.jp/anshin/kinkyu/saigai-info/7316836/",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.pref.tokushima.lg.jp/anshin/kinkyu/saigai-info/7317153/",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.pref.tokushima.lg.jp/file/attachment/1091682.pdf",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "new_direct_evidence": null
+    },
+    {
+      "record_id": "pair-uto",
+      "destination": "宇土市",
+      "provider": "福岡県",
+      "checked_at": "2026-12-04T13:04:09+09:00",
+      "state": "UNKNOWN",
+      "note": "12月4日時点の同一業務の実働・終了を直接確認できる情報を採用できなかった。",
+      "search_query": "\"福岡県\" \"熊本地震\" 令和8年 職員派遣 対口支援 \"宇土市\" 10月 11月 12月 公式",
+      "search_result_count": 5,
+      "source_references": [
+        {
+          "url": "https://www.pref.fukuoka.lg.jp/press-release/r8kumamotojisinhaken9.html",
+          "source_id": "fukuoka-support-0917",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "retrieved_search_candidates": [
+        {
+          "url": "https://www.pref.fukuoka.lg.jp/press-release/r8kumamotojisinhaken10.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "new_direct_evidence": null
+    },
+    {
+      "record_id": "pair-uto",
+      "destination": "宇土市",
+      "provider": "香川県",
+      "checked_at": "2026-12-04T13:04:09+09:00",
+      "state": "UNKNOWN",
+      "note": "12月4日時点の同一業務の実働・終了を直接確認できる情報を採用できなかった。",
+      "search_query": "\"香川県\" \"熊本地震\" 令和8年 職員派遣 対口支援 \"宇土市\" 10月 11月 12月 公式",
+      "search_result_count": 5,
+      "source_references": [
+        {
+          "url": "https://www.pref.kumamoto.jp/uploaded/attachment/316600.pdf",
+          "source_id": "kumamoto-roster-0811",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "retrieved_search_candidates": [],
+      "new_direct_evidence": null
+    },
+    {
+      "record_id": "pair-uto",
+      "destination": "宇土市",
+      "provider": "神戸市",
+      "checked_at": "2026-12-04T13:04:09+09:00",
+      "state": "PLANNED",
+      "note": "市公式が熊本市・宇土市・氷川町への中長期派遣を11月1日～3月31日の期間で発表。市別の12月4日実働は別の根拠を要する。",
+      "search_query": "\"神戸市\" \"熊本地震\" 令和8年 職員派遣 対口支援 \"熊本市\" 10月 11月 12月 公式",
+      "search_result_count": 5,
+      "source_references": [
+        {
+          "url": "https://www.city.kobe.lg.jp/a06667/132123884245.html",
+          "fetch_status": 200
+        }
+      ],
+      "retrieved_search_candidates": [
+        {
+          "url": "https://www.city.kobe.lg.jp/a06667/132123884245.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.city.kobe.lg.jp/a70034/r8kumamotojisinhisaitisien.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.city.kobe.lg.jp/a97852/003177561216.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "new_direct_evidence": "https://www.city.kobe.lg.jp/a06667/132123884245.html"
+    },
+    {
+      "record_id": "pair-uto",
+      "destination": "宇土市",
+      "provider": "東京都",
+      "checked_at": "2026-12-04T13:04:09+09:00",
+      "state": "PLANNED",
+      "note": "都公式の第42報で中長期派遣の計画を確認。派遣計画に基づく現時点の実働は直接確認できない。",
+      "search_query": "\"東京都\" \"熊本地震\" 令和8年 職員派遣 対口支援 \"熊本市\" 10月 11月 12月 公式",
+      "search_result_count": 5,
+      "source_references": [
+        {
+          "url": "https://www.my.metro.tokyo.lg.jp/w/003-20261029-275162201",
+          "fetch_status": 200
+        }
+      ],
+      "retrieved_search_candidates": [
+        {
+          "url": "https://www.metro.tokyo.lg.jp/information/press/2026/07/2026073108",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.metro.tokyo.lg.jp/ja/information/press/2026/09/2026092416",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.my.metro.tokyo.lg.jp/w/003-20260924-268011930",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.metro.tokyo.lg.jp/ja/information/press/2026/09/2026090309",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "new_direct_evidence": "https://www.my.metro.tokyo.lg.jp/w/003-20261029-275162201"
+    },
+    {
+      "record_id": "pair-uki",
+      "destination": "宇城市",
+      "provider": "富山県",
+      "checked_at": "2026-12-04T13:04:09+09:00",
+      "state": "UNKNOWN",
+      "note": "12月4日時点の同一業務の実働・終了を直接確認できる情報を採用できなかった。",
+      "search_query": "\"富山県\" \"熊本地震\" 令和8年 職員派遣 対口支援 \"宇城市\" 10月 11月 12月 公式",
+      "search_result_count": 5,
+      "source_references": [
+        {
+          "url": "https://www.pref.toyama.jp/1902/bousaianzen/bousai/jishin/kumamotozishin.html",
+          "source_id": "toyama-0821",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "retrieved_search_candidates": [
+        {
+          "url": "https://www.city.toyama.lg.jp/shisei/mayor/1010725/1018748/1019479.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.city.sakai.lg.jp/kurashi/bosai/kanren/tatoshi/r8kumamoto/sakaishien.files/2_siryou.pdf",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "new_direct_evidence": null
+    },
+    {
+      "record_id": "pair-uki",
+      "destination": "宇城市",
+      "provider": "長崎県",
+      "checked_at": "2026-12-04T13:04:09+09:00",
+      "state": "UNKNOWN",
+      "note": "12月4日時点の同一業務の実働・終了を直接確認できる情報を採用できなかった。",
+      "search_query": "\"長崎県\" \"熊本地震\" 令和8年 職員派遣 対口支援 \"八代市\" 10月 11月 12月 公式",
+      "search_result_count": 5,
+      "source_references": [
+        {
+          "url": "https://www.pref.nagasaki.jp/press-contents/51537.html",
+          "source_id": "nagasaki-0817",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.pref.nagasaki.lg.jp/press-contents/51710.html",
+          "source_id": "nagasaki-0825-departure-plan",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "retrieved_search_candidates": [
+        {
+          "url": "https://www.pref.nagasaki.lg.jp/press-contents/53692.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "new_direct_evidence": null
+    },
+    {
+      "record_id": "pair-uki",
+      "destination": "宇城市",
+      "provider": "石川県",
+      "checked_at": "2026-12-04T13:04:09+09:00",
+      "state": "UNKNOWN",
+      "note": "12月4日時点の同一業務の実働・終了を直接確認できる情報を採用できなかった。",
+      "search_query": "\"石川県\" \"熊本地震\" 令和8年 職員派遣 対口支援 \"宇城市\" 10月 11月 12月 公式",
+      "search_result_count": 5,
+      "source_references": [
+        {
+          "url": "https://www.pref.kumamoto.jp/uploaded/attachment/316600.pdf",
+          "source_id": "kumamoto-roster-0811",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "retrieved_search_candidates": [
+        {
+          "url": "https://www.pref.ishikawa.lg.jp/chiji/kisya/r8_10_28/1.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.city.sakai.lg.jp/kurashi/bosai/kanren/tatoshi/r8kumamoto/sakaishien.files/2_siryou.pdf",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.city.nanao.lg.jp/koho/shise/koho/machinokao/r8/08/080807.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.pref.mie.lg.jp/common/content/001286977.pdf",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "new_direct_evidence": null
+    },
+    {
+      "record_id": "pair-uki",
+      "destination": "宇城市",
+      "provider": "長野県",
+      "checked_at": "2026-12-04T13:04:09+09:00",
+      "state": "UNKNOWN",
+      "note": "12月4日時点の同一業務の実働・終了を直接確認できる情報を採用できなかった。",
+      "search_query": "\"長野県\" \"熊本地震\" 令和8年 職員派遣 対口支援 \"宇城市\" 10月 11月 12月 公式",
+      "search_result_count": 5,
+      "source_references": [
+        {
+          "url": "https://www.pref.kumamoto.jp/uploaded/attachment/316600.pdf",
+          "source_id": "kumamoto-roster-0811",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "retrieved_search_candidates": [
+        {
+          "url": "https://www.pref.nagano.lg.jp/hisho/kensei/gaiyo/chiji/20260924_yoshi.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.city.sakai.lg.jp/kurashi/bosai/kanren/tatoshi/r8kumamoto/sakaishien.files/2_siryou.pdf",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "new_direct_evidence": null
+    },
+    {
+      "record_id": "pair-uki",
+      "destination": "宇城市",
+      "provider": "岐阜県",
+      "checked_at": "2026-12-04T13:04:09+09:00",
+      "state": "UNKNOWN",
+      "note": "12月4日時点の同一業務の実働・終了を直接確認できる情報を採用できなかった。",
+      "search_query": "\"岐阜県\" \"熊本地震\" 令和8年 職員派遣 対口支援 \"宇城市\" 10月 11月 12月 公式",
+      "search_result_count": 5,
+      "source_references": [
+        {
+          "url": "https://www.pref.kumamoto.jp/uploaded/attachment/316600.pdf",
+          "source_id": "kumamoto-roster-0811",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "retrieved_search_candidates": [
+        {
+          "url": "https://www.pref.gifu.lg.jp/site/pressrelease/523415.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.pref.gifu.lg.jp/uploaded/attachment/518663.pdf",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.pref.gifu.lg.jp/page/511545.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.pref.gifu.lg.jp/site/pressrelease/511270.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "new_direct_evidence": null
+    },
+    {
+      "record_id": "pair-uki",
+      "destination": "宇城市",
+      "provider": "静岡県",
+      "checked_at": "2026-12-04T13:04:09+09:00",
+      "state": "UNKNOWN",
+      "note": "12月4日時点の同一業務の実働・終了を直接確認できる情報を採用できなかった。",
+      "search_query": "\"静岡県\" \"熊本地震\" 令和8年 職員派遣 対口支援 \"宇城市\" 10月 11月 12月 公式",
+      "search_result_count": 5,
+      "source_references": [
+        {
+          "url": "https://www.pref.kumamoto.jp/uploaded/attachment/316600.pdf",
+          "source_id": "kumamoto-roster-0811",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "retrieved_search_candidates": [
+        {
+          "url": "https://www.city.sakai.lg.jp/kurashi/bosai/kanren/tatoshi/r8kumamoto/sakaishien.files/2_siryou.pdf",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "new_direct_evidence": null
+    },
+    {
+      "record_id": "pair-uki",
+      "destination": "宇城市",
+      "provider": "愛知県",
+      "checked_at": "2026-12-04T13:04:09+09:00",
+      "state": "UNKNOWN",
+      "note": "12月4日時点の同一業務の実働・終了を直接確認できる情報を採用できなかった。",
+      "search_query": "\"愛知県\" \"熊本地震\" 令和8年 職員派遣 対口支援 \"宇城市\" 10月 11月 12月 公式",
+      "search_result_count": 5,
+      "source_references": [
+        {
+          "url": "https://www.pref.kumamoto.jp/uploaded/attachment/316600.pdf",
+          "source_id": "kumamoto-roster-0811",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "retrieved_search_candidates": [],
+      "new_direct_evidence": null
+    },
+    {
+      "record_id": "pair-uki",
+      "destination": "宇城市",
+      "provider": "三重県",
+      "checked_at": "2026-12-04T13:04:09+09:00",
+      "state": "UNKNOWN",
+      "note": "12月4日時点の同一業務の実働・終了を直接確認できる情報を採用できなかった。",
+      "search_query": "\"三重県\" \"熊本地震\" 令和8年 職員派遣 対口支援 \"宇城市\" 10月 11月 12月 公式",
+      "search_result_count": 5,
+      "source_references": [
+        {
+          "url": "https://www.pref.kumamoto.jp/uploaded/attachment/316600.pdf",
+          "source_id": "kumamoto-roster-0811",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "retrieved_search_candidates": [
+        {
+          "url": "https://www.pref.mie.lg.jp/TOPICS/m0346000039.htm",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.pref.mie.lg.jp/common/02/ci400000283_all.htm",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.pref.mie.lg.jp/common/02/ci400000283.htm",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.pref.mie.lg.jp/common/02/ci5000163430003_all.htm",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "new_direct_evidence": null
+    },
+    {
+      "record_id": "pair-uki",
+      "destination": "宇城市",
+      "provider": "兵庫県",
+      "checked_at": "2026-12-04T13:04:09+09:00",
+      "state": "CURRENT",
+      "note": "12月1日更新の県公式派遣状況で、宇城市に11月1日から総合土木職・農業土木職各1名の中長期派遣を掲載。旧対口派遣とは別。",
+      "search_query": "\"兵庫県\" \"熊本地震\" 令和8年 職員派遣 対口支援 \"宇城市\" 10月 11月 12月 公式",
+      "search_result_count": 5,
+      "source_references": [
+        {
+          "url": "https://web.pref.hyogo.lg.jp/kk37/r8kumamoto_senkentai.html",
+          "source_id": "hyogo-0918-plan",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://web.pref.hyogo.lg.jp/kk37/r8kumamoto_senkentai.html",
+          "fetch_status": 200
+        }
+      ],
+      "retrieved_search_candidates": [
+        {
+          "url": "https://web.pref.hyogo.lg.jp/kk37/r8kumamoto_senkentai.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://web.pref.hyogo.lg.jp/gikai/iinkai/index/joniniinkai/somu/documents/01-1soushiryo080818.pdf",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.city.sakai.lg.jp/kurashi/bosai/kanren/tatoshi/r8kumamoto/sakaishien.files/2_siryou.pdf",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "new_direct_evidence": "https://web.pref.hyogo.lg.jp/kk37/r8kumamoto_senkentai.html"
+    },
+    {
+      "record_id": "pair-uki",
+      "destination": "宇城市",
+      "provider": "奈良県",
+      "checked_at": "2026-12-04T13:04:09+09:00",
+      "state": "UNKNOWN",
+      "note": "12月4日時点の同一業務の実働・終了を直接確認できる情報を採用できなかった。",
+      "search_query": "\"奈良県\" \"熊本地震\" 令和8年 職員派遣 対口支援 \"宇城市\" 10月 11月 12月 公式",
+      "search_result_count": 5,
+      "source_references": [
+        {
+          "url": "https://www.pref.kumamoto.jp/uploaded/attachment/316600.pdf",
+          "source_id": "kumamoto-roster-0811",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "retrieved_search_candidates": [
+        {
+          "url": "https://www.city.uda.lg.jp/soshiki/7/25027.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.city.ikoma.lg.jp/0000042104.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "new_direct_evidence": null
+    },
+    {
+      "record_id": "pair-uki",
+      "destination": "宇城市",
+      "provider": "和歌山県",
+      "checked_at": "2026-12-04T13:04:09+09:00",
+      "state": "UNKNOWN",
+      "note": "12月4日時点の同一業務の実働・終了を直接確認できる情報を採用できなかった。",
+      "search_query": "\"和歌山県\" \"熊本地震\" 令和8年 職員派遣 対口支援 \"宇城市\" 10月 11月 12月 公式",
+      "search_result_count": 5,
+      "source_references": [
+        {
+          "url": "https://www.pref.wakayama.lg.jp/prefg/011900/d00222719.html",
+          "source_id": "wakayama-uki-current",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "retrieved_search_candidates": [
+        {
+          "url": "https://www.pref.wakayama.lg.jp/prefg/011900/d00222719.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.city.shingu.lg.jp/info/3055",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.city.sakai.lg.jp/kurashi/bosai/kanren/tatoshi/r8kumamoto/sakaishien.files/2_siryou.pdf",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "new_direct_evidence": null
+    },
+    {
+      "record_id": "pair-uki",
+      "destination": "宇城市",
+      "provider": "宮崎県",
+      "checked_at": "2026-12-04T13:04:09+09:00",
+      "state": "UNKNOWN",
+      "note": "12月4日時点の同一業務の実働・終了を直接確認できる情報を採用できなかった。",
+      "search_query": "\"宮崎県\" \"熊本地震\" 令和8年 職員派遣 対口支援 \"宇城市\" 10月 11月 12月 公式",
+      "search_result_count": 5,
+      "source_references": [
+        {
+          "url": "https://www.pref.kumamoto.jp/uploaded/attachment/316600.pdf",
+          "source_id": "kumamoto-roster-0811",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "retrieved_search_candidates": [
+        {
+          "url": "https://www.pref.miyazaki.lg.jp/kense/koho/chijishitsu/hatsugen/r8/20260904111023.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.city.kobayashi.lg.jp/soshikikarasagasu/sogoseisakubukikakuseisakuka/koho_kocho/3/saigaijouhou/11437.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.pref.miyazaki.lg.jp/kohosenryaku/kense/koho/20260910100317.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.city.sakai.lg.jp/kurashi/bosai/kanren/tatoshi/r8kumamoto/sakaishien.files/2_siryou.pdf",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "new_direct_evidence": null
+    },
+    {
+      "record_id": "pair-uki",
+      "destination": "宇城市",
+      "provider": "福岡市",
+      "checked_at": "2026-12-04T13:04:09+09:00",
+      "state": "UNKNOWN",
+      "note": "指定都市市長会が7月31日～11月29日の対口支援実績に掲載。12月4日時点の同一業務の実働・終了を直接確認できる情報を採用できなかった。",
+      "search_query": "\"福岡市\" \"熊本地震\" 令和8年 職員派遣 対口支援 \"宇城市\" 10月 11月 12月 公式",
+      "search_result_count": 5,
+      "source_references": [
+        {
+          "url": "https://www.pref.kumamoto.jp/uploaded/attachment/316600.pdf",
+          "source_id": "kumamoto-roster-0811",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.siteitosi.jp/conference/actionplan/r08_09_01_01.html",
+          "source_id": "designated-nov29",
+          "fetch_status": 200
+        }
+      ],
+      "retrieved_search_candidates": [
+        {
+          "url": "https://www.city.fukuoka.lg.jp/gikaizimukyoku/giji/shisei/documents/03-20260909siminnkyoku-hokoku.pdf",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.city.fukuoka.lg.jp/kankyo/kumamotojishin_haken_2026.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.pref.fukuoka.lg.jp/press-release/r8kumamotojisinhaken-kyoiku.html",
+          "fetch_status": null,
+          "fetch_error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://www.city.sakai.lg.jp/kurashi/bosai/kanren/tatoshi/r8kumamoto/sakaishien.files/2_siryou.pdf",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "new_direct_evidence": null
+    },
+    {
+      "record_id": "pair-uki",
+      "destination": "宇城市",
+      "provider": "滋賀県",
+      "checked_at": "2026-12-04T13:04:09+09:00",
+      "state": "HISTORICAL",
+      "note": "宇城市・宇土市への応急対策職員派遣を10月末で終了すると公表。宇城市の派遣実績の期間は10月7日～28日。",
+      "search_query": "\"滋賀県\" \"熊本地震\" 令和8年 職員派遣 対口支援 \"宇土市\" 10月 11月 12月 公式",
+      "search_result_count": 5,
+      "source_references": [
+        {
+          "url": "https://www.pref.shiga.lg.jp/kensei/koho/e-shinbun/oshirase/352239.html",
+          "source_id": "shiga-0901-plan",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.pref.shiga.lg.jp/as00/press-release/34143.html",
+          "fetch_status": 200
+        }
+      ],
+      "retrieved_search_candidates": [
+        {
+          "url": "https://www.pref.shiga.lg.jp/as00/press-release/34143.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.pref.shiga.lg.jp/as00/press-release/34980.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.pref.shiga.lg.jp/as00/35092.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.pref.shiga.lg.jp/as00/press-release/33784.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "new_direct_evidence": "https://www.pref.shiga.lg.jp/as00/press-release/34143.html"
+    },
+    {
+      "record_id": "pair-uki",
+      "destination": "宇城市",
+      "provider": "川崎市",
+      "checked_at": "2026-12-04T13:04:09+09:00",
+      "state": "UNKNOWN",
+      "note": "指定都市市長会が7月31日～11月29日の対口支援実績に掲載。12月4日時点の同一業務の実働・終了を直接確認できる情報を採用できなかった。",
+      "search_query": "\"川崎市\" \"熊本地震\" 令和8年 職員派遣 対口支援 \"宇城市\" 10月 11月 12月 公式",
+      "search_result_count": 5,
+      "source_references": [
+        {
+          "url": "https://www.city.kawasaki.jp/templates/prs/601/0000189631.html",
+          "source_id": "kawasaki-0824",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.siteitosi.jp/conference/actionplan/r08_09_01_01.html",
+          "source_id": "designated-nov29",
+          "fetch_status": 200
+        }
+      ],
+      "retrieved_search_candidates": [],
+      "new_direct_evidence": null
+    },
+    {
+      "record_id": "pair-uki",
+      "destination": "宇城市",
+      "provider": "福岡県",
+      "checked_at": "2026-12-04T13:04:09+09:00",
+      "state": "HISTORICAL",
+      "note": "当該の過去活動の終了・支援先切替の従前裁定を保持。新規支援は別に判定。",
+      "search_query": "\"福岡県\" \"熊本地震\" 令和8年 職員派遣 対口支援 \"宇土市\" 10月 11月 12月 公式",
+      "search_result_count": 5,
+      "source_references": [
+        {
+          "url": "https://www.pref.fukuoka.lg.jp/press-release/r8kumamotojisinhaken5.html",
+          "source_id": "fukuoka-0821",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "retrieved_search_candidates": [
+        {
+          "url": "https://www.pref.fukuoka.lg.jp/press-release/r8kumamotojisinhaken10.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "new_direct_evidence": null
+    },
+    {
+      "record_id": "pair-uki",
+      "destination": "宇城市",
+      "provider": "大阪府",
+      "checked_at": "2026-12-04T13:04:09+09:00",
+      "state": "PLANNED",
+      "note": "府公式発表で宇城市に建築職3名の中長期派遣を決定。公表資料の期間は予定、12月4日の現地実働人数は未確定。",
+      "search_query": "\"大阪府\" \"熊本地震\" 令和8年 職員派遣 対口支援 \"八代市\" 10月 11月 12月 公式",
+      "search_result_count": 5,
+      "source_references": [
+        {
+          "url": "https://www.pref.osaka.lg.jp/hodo/fumin/o020080/prs_51035.html",
+          "fetch_status": 200
+        }
+      ],
+      "retrieved_search_candidates": [
+        {
+          "url": "https://www.pref.osaka.lg.jp/hodo/fumin/o020080/prs_51035.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.pref.osaka.lg.jp/hodo/fumin/o020080/prs_51028.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.city.higashiosaka.lg.jp/0000044976.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.city.fujiidera.lg.jp/soshiki/kikikanri/kikikanri/saigai_taiou/21337.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "new_direct_evidence": "https://www.pref.osaka.lg.jp/hodo/fumin/o020080/prs_51035.html"
+    },
+    {
+      "record_id": "pair-uki",
+      "destination": "宇城市",
+      "provider": "北九州市",
+      "checked_at": "2026-12-04T13:04:09+09:00",
+      "state": "UNKNOWN",
+      "note": "宇城市の公費解体事務支援を10月1日から行い延べ5人と市公式に記載。12月4日当日の実働を示す資料は確認できない。",
+      "search_query": "\"北九州市\" \"熊本地震\" 令和8年 職員派遣 対口支援 \"八代市\" 10月 11月 12月 公式",
+      "search_result_count": 5,
+      "source_references": [
+        {
+          "url": "https://www.city.kitakyushu.lg.jp/contents/90000638_00003.html",
+          "fetch_status": 200
+        }
+      ],
+      "retrieved_search_candidates": [
+        {
+          "url": "https://www.city.kitakyushu.lg.jp/contents/90000638_00003.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.pref.fukuoka.lg.jp/press-release/r8kumamotojisinhaken16.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.pref.fukuoka.lg.jp/press-release/r8kumamotojisinhaken-kyoiku.html",
+          "fetch_status": null,
+          "fetch_error": "HTTP Error 404: Not Found"
+        }
+      ],
+      "new_direct_evidence": "https://www.city.kitakyushu.lg.jp/contents/90000638_00003.html"
+    },
+    {
+      "record_id": "pair-uki",
+      "destination": "宇城市",
+      "provider": "東京都",
+      "checked_at": "2026-12-04T13:04:09+09:00",
+      "state": "PLANNED",
+      "note": "都公式の第42報で中長期派遣の計画を確認。派遣計画に基づく現時点の実働は直接確認できない。",
+      "search_query": "\"東京都\" \"熊本地震\" 令和8年 職員派遣 対口支援 \"熊本市\" 10月 11月 12月 公式",
+      "search_result_count": 5,
+      "source_references": [
+        {
+          "url": "https://www.my.metro.tokyo.lg.jp/w/003-20261029-275162201",
+          "fetch_status": 200
+        }
+      ],
+      "retrieved_search_candidates": [
+        {
+          "url": "https://www.metro.tokyo.lg.jp/information/press/2026/07/2026073108",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.metro.tokyo.lg.jp/ja/information/press/2026/09/2026092416",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.my.metro.tokyo.lg.jp/w/003-20260924-268011930",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.metro.tokyo.lg.jp/ja/information/press/2026/09/2026090309",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "new_direct_evidence": "https://www.my.metro.tokyo.lg.jp/w/003-20261029-275162201"
+    },
+    {
+      "record_id": "pair-uki",
+      "destination": "宇城市",
+      "provider": "仙台市",
+      "checked_at": "2026-12-04T13:04:09+09:00",
+      "state": "UNKNOWN",
+      "note": "指定都市市長会が7月31日～11月29日の対口支援実績に掲載。12月4日時点の同一業務の実働・終了を直接確認できる情報を採用できなかった。",
+      "search_query": null,
+      "search_result_count": null,
+      "source_references": [
+        {
+          "url": "https://www.siteitosi.jp/conference/actionplan/r08_09_01_01.html",
+          "source_id": "designated-nov29",
+          "fetch_status": 200
+        }
+      ],
+      "retrieved_search_candidates": [],
+      "new_direct_evidence": null
+    },
+    {
+      "record_id": "pair-uki",
+      "destination": "宇城市",
+      "provider": "新潟市",
+      "checked_at": "2026-12-04T13:04:09+09:00",
+      "state": "UNKNOWN",
+      "note": "指定都市市長会が7月31日～11月29日の対口支援実績に掲載。12月4日時点の同一業務の実働・終了を直接確認できる情報を採用できなかった。",
+      "search_query": "\"新潟市\" \"熊本地震\" 令和8年 職員派遣 対口支援 \"熊本市\" 10月 11月 12月 公式",
+      "search_result_count": 5,
+      "source_references": [
+        {
+          "url": "https://www.siteitosi.jp/conference/actionplan/r08_09_01_01.html",
+          "source_id": "designated-nov29",
+          "fetch_status": 200
+        }
+      ],
+      "retrieved_search_candidates": [
+        {
+          "url": "https://www.city.niigata.lg.jp/kurashi/bosai/hisai_info/r8kumamotoshien/kumamotohaken202608.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.city.niigata.lg.jp/shisei/koho/koho_kaiken/2026/260810.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.city.niigata.lg.jp/shisei/seisaku/seisaku/kyoujinka/r73kokudokyouzin.files/R7.3kyouzinnkakeikaku.pdf",
+          "fetch_status": null,
+          "fetch_error": "Command '['pdftotext', '-layout', '/tmp/kuma4/8d5f22ddd62f4907f5bb.bin', '/tmp/kuma4/8d5f22ddd62f4907f5bb.txt']' returned non-zero exit status 99."
+        },
+        {
+          "url": "https://www.city.sakai.lg.jp/kurashi/bosai/kanren/tatoshi/r8kumamoto/sakaishien.files/2_siryou.pdf",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "new_direct_evidence": null
+    },
+    {
+      "record_id": "pair-uki",
+      "destination": "宇城市",
+      "provider": "静岡市",
+      "checked_at": "2026-12-04T13:04:09+09:00",
+      "state": "UNKNOWN",
+      "note": "指定都市市長会が7月31日～11月29日の対口支援実績に掲載。12月4日時点の同一業務の実働・終了を直接確認できる情報を採用できなかった。",
+      "search_query": "\"静岡市\" \"熊本地震\" 令和8年 職員派遣 対口支援 \"熊本市\" 10月 11月 12月 公式",
+      "search_result_count": 5,
+      "source_references": [
+        {
+          "url": "https://www.siteitosi.jp/conference/actionplan/r08_09_01_01.html",
+          "source_id": "designated-nov29",
+          "fetch_status": 200
+        }
+      ],
+      "retrieved_search_candidates": [
+        {
+          "url": "https://www.city.shizuoka.lg.jp/s4268/s013073.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.city.sakai.lg.jp/kurashi/bosai/kanren/tatoshi/r8kumamoto/sakaishien.files/2_siryou.pdf",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "new_direct_evidence": null
+    },
+    {
+      "record_id": "pair-uki",
+      "destination": "宇城市",
+      "provider": "堺市",
+      "checked_at": "2026-12-04T13:04:09+09:00",
+      "state": "UNKNOWN",
+      "note": "指定都市市長会が7月31日～11月29日の対口支援実績に掲載。12月4日時点の同一業務の実働・終了を直接確認できる情報を採用できなかった。",
+      "search_query": "\"堺市\" \"熊本地震\" 令和8年 職員派遣 対口支援 \"熊本市\" 10月 11月 12月 公式",
+      "search_result_count": 5,
+      "source_references": [
+        {
+          "url": "https://www.siteitosi.jp/conference/actionplan/r08_09_01_01.html",
+          "source_id": "designated-nov29",
+          "fetch_status": 200
+        }
+      ],
+      "retrieved_search_candidates": [
+        {
+          "url": "https://water.city.sakai.lg.jp/soshikikarasagasu/keiki/taisaku/sien/4602.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.city.sakai.lg.jp/kurashi/bosai/kanren/tatoshi/r8kumamoto/sakaishien.files/2_siryou.pdf",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://web.pref.hyogo.lg.jp/gikai/iinkai/index/joniniinkai/somu/documents/01-1soushiryo080818.pdf",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "new_direct_evidence": null
+    },
+    {
+      "record_id": "pair-uki",
+      "destination": "宇城市",
+      "provider": "神戸市",
+      "checked_at": "2026-12-04T13:04:09+09:00",
+      "state": "UNKNOWN",
+      "note": "指定都市市長会が7月31日～11月29日の対口支援実績に掲載。12月4日時点の同一業務の実働・終了を直接確認できる情報を採用できなかった。",
+      "search_query": "\"神戸市\" \"熊本地震\" 令和8年 職員派遣 対口支援 \"熊本市\" 10月 11月 12月 公式",
+      "search_result_count": 5,
+      "source_references": [
+        {
+          "url": "https://www.siteitosi.jp/conference/actionplan/r08_09_01_01.html",
+          "source_id": "designated-nov29",
+          "fetch_status": 200
+        }
+      ],
+      "retrieved_search_candidates": [
+        {
+          "url": "https://www.city.kobe.lg.jp/a06667/132123884245.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.city.kobe.lg.jp/a70034/r8kumamotojisinhisaitisien.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.city.kobe.lg.jp/a97852/003177561216.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "new_direct_evidence": null
+    },
+    {
+      "record_id": "pair-misato",
+      "destination": "美里町",
+      "provider": "長崎県",
+      "checked_at": "2026-12-04T13:04:09+09:00",
+      "state": "UNKNOWN",
+      "note": "12月4日時点の同一業務の実働・終了を直接確認できる情報を採用できなかった。",
+      "search_query": "\"長崎県\" \"熊本地震\" 令和8年 職員派遣 対口支援 \"八代市\" 10月 11月 12月 公式",
+      "search_result_count": 5,
+      "source_references": [
+        {
+          "url": "https://www.pref.nagasaki.jp/press-contents/52872.html",
+          "source_id": "nagasaki-0918-plan",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "retrieved_search_candidates": [
+        {
+          "url": "https://www.pref.nagasaki.lg.jp/press-contents/53692.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "new_direct_evidence": null
+    },
+    {
+      "record_id": "pair-hikawa",
+      "destination": "氷川町",
+      "provider": "愛媛県",
+      "checked_at": "2026-12-04T13:04:09+09:00",
+      "state": "UNKNOWN",
+      "note": "12月4日時点の同一業務の実働・終了を直接確認できる情報を採用できなかった。",
+      "search_query": "\"愛媛県\" \"熊本地震\" 令和8年 職員派遣 対口支援 \"氷川町\" 10月 11月 12月 公式",
+      "search_result_count": 5,
+      "source_references": [
+        {
+          "url": "https://www.pref.ehime.jp/page/154856.html",
+          "source_id": "ehime-support-0924",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "retrieved_search_candidates": [
+        {
+          "url": "https://www.city.saijo.ehime.jp/soshiki/kikikanri/kumamotohaken5.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.city.saijo.ehime.jp/uploaded/attachment/88466.pdf",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "new_direct_evidence": null
+    },
+    {
+      "record_id": "pair-hikawa",
+      "destination": "氷川町",
+      "provider": "佐賀県",
+      "checked_at": "2026-12-04T13:04:09+09:00",
+      "state": "UNKNOWN",
+      "note": "12月4日時点の同一業務の実働・終了を直接確認できる情報を採用できなかった。",
+      "search_query": "\"佐賀県\" \"熊本地震\" 令和8年 職員派遣 対口支援 \"氷川町\" 10月 11月 12月 公式",
+      "search_result_count": 5,
+      "source_references": [
+        {
+          "url": "https://www.pref.saga.lg.jp/kiji003120626/index.html",
+          "source_id": "saga-hikawa-current",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "retrieved_search_candidates": [
+        {
+          "url": "https://www.pref.saga.lg.jp/kiji003120573/index.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.pref.saga.lg.jp/kiji003120626/index.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.pref.saga.lg.jp/kiji003120475/index.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.pref.saga.lg.jp/kiji003120569/index.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "new_direct_evidence": null
+    },
+    {
+      "record_id": "pair-hikawa",
+      "destination": "氷川町",
+      "provider": "鳥取県",
+      "checked_at": "2026-12-04T13:04:09+09:00",
+      "state": "UNKNOWN",
+      "note": "12月4日時点の同一業務の実働・終了を直接確認できる情報を採用できなかった。",
+      "search_query": "\"鳥取県\" \"熊本地震\" 令和8年 職員派遣 対口支援 \"氷川町\" 10月 11月 12月 公式",
+      "search_result_count": 5,
+      "source_references": [
+        {
+          "url": "https://www.pref.kumamoto.jp/uploaded/attachment/316600.pdf",
+          "source_id": "kumamoto-roster-0811",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "retrieved_search_candidates": [
+        {
+          "url": "https://www.pref.tottori.lg.jp/secure/1439406/paper05_styleB.pdf",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://sc-www.pref.tottori.lg.jp/329941.htm",
+          "fetch_status": null,
+          "fetch_error": "HTTP Error 503: Service Unavailable"
+        },
+        {
+          "url": "https://www.pref.tottori.lg.jp/81406.htm",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.city.sakai.lg.jp/kurashi/bosai/kanren/tatoshi/r8kumamoto/sakaishien.files/2_siryou.pdf",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "new_direct_evidence": null
+    },
+    {
+      "record_id": "pair-hikawa",
+      "destination": "氷川町",
+      "provider": "島根県",
+      "checked_at": "2026-12-04T13:04:09+09:00",
+      "state": "UNKNOWN",
+      "note": "12月4日時点の同一業務の実働・終了を直接確認できる情報を採用できなかった。",
+      "search_query": "\"島根県\" \"熊本地震\" 令和8年 職員派遣 対口支援 \"氷川町\" 10月 11月 12月 公式",
+      "search_result_count": 5,
+      "source_references": [
+        {
+          "url": "https://www.pref.kumamoto.jp/uploaded/attachment/316600.pdf",
+          "source_id": "kumamoto-roster-0811",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "retrieved_search_candidates": [
+        {
+          "url": "https://www.pref.shimane.lg.jp/press_release/2026/b9lx6nuefskl.data/c5ff8e240fa2413c.pdf",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.pref.shimane.lg.jp/press_release/2026/e7ecv1d8lw9y.data/db64b6c3ab55f84d.pdf",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.pref.shimane.lg.jp/press_release/2026/z5pga6mdlvd2.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.pref.shimane.lg.jp/press_release/2026/bocbsll8kxob.data/760e384002d16405.pdf",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "new_direct_evidence": null
+    },
+    {
+      "record_id": "pair-hikawa",
+      "destination": "氷川町",
+      "provider": "広島県",
+      "checked_at": "2026-12-04T13:04:09+09:00",
+      "state": "UNKNOWN",
+      "note": "12月4日時点の同一業務の実働・終了を直接確認できる情報を採用できなかった。",
+      "search_query": "\"広島県\" \"熊本地震\" 令和8年 職員派遣 対口支援 \"氷川町\" 10月 11月 12月 公式",
+      "search_result_count": 5,
+      "source_references": [
+        {
+          "url": "https://www.pref.kumamoto.jp/uploaded/attachment/316600.pdf",
+          "source_id": "kumamoto-roster-0811",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "retrieved_search_candidates": [
+        {
+          "url": "https://www.city.kure.lg.jp/soshiki/82/kumamotoshien.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.city.sakai.lg.jp/kurashi/bosai/kanren/tatoshi/r8kumamoto/sakaishien.files/2_siryou.pdf",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.pref.saga.lg.jp/gikai/kiji00358369/3_58369_403316_up_gwtbsg1j.pdf",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.mhlw.go.jp/content/001752328.pdf",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "new_direct_evidence": null
+    },
+    {
+      "record_id": "pair-hikawa",
+      "destination": "氷川町",
+      "provider": "高知県",
+      "checked_at": "2026-12-04T13:04:09+09:00",
+      "state": "UNKNOWN",
+      "note": "12月4日時点の同一業務の実働・終了を直接確認できる情報を採用できなかった。",
+      "search_query": "\"高知県\" \"熊本地震\" 令和8年 職員派遣 対口支援 \"氷川町\" 10月 11月 12月 公式",
+      "search_result_count": 5,
+      "source_references": [
+        {
+          "url": "https://www.pref.kumamoto.jp/uploaded/attachment/316600.pdf",
+          "source_id": "kumamoto-roster-0811",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "retrieved_search_candidates": [
+        {
+          "url": "https://www.pref.kochi.lg.jp/press1/2026073100025/",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.pref.kochi.lg.jp/doc/2026073000028/file_contents/file_202692382741_1.pdf",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.pref.kochi.lg.jp/doc/2026073000028/file_contents/file_20268171163929_1.pdf",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "new_direct_evidence": null
+    },
+    {
+      "record_id": "pair-hikawa",
+      "destination": "氷川町",
+      "provider": "浜松市",
+      "checked_at": "2026-12-04T13:04:09+09:00",
+      "state": "UNKNOWN",
+      "note": "指定都市市長会が7月31日～11月29日の対口支援実績に掲載。12月4日時点の同一業務の実働・終了を直接確認できる情報を採用できなかった。",
+      "search_query": "\"浜松市\" \"熊本地震\" 令和8年 職員派遣 対口支援 \"氷川町\" 10月 11月 12月 公式",
+      "search_result_count": 5,
+      "source_references": [
+        {
+          "url": "https://www.pref.kumamoto.jp/uploaded/attachment/316600.pdf",
+          "source_id": "kumamoto-roster-0811",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.siteitosi.jp/conference/actionplan/r08_09_01_01.html",
+          "source_id": "designated-nov29",
+          "fetch_status": 200
+        }
+      ],
+      "retrieved_search_candidates": [
+        {
+          "url": "https://www.city.sakai.lg.jp/kurashi/bosai/kanren/tatoshi/r8kumamoto/sakaishien.files/2_siryou.pdf",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "new_direct_evidence": null
+    },
+    {
+      "record_id": "pair-hikawa",
+      "destination": "氷川町",
+      "provider": "広島市",
+      "checked_at": "2026-12-04T13:04:09+09:00",
+      "state": "UNKNOWN",
+      "note": "指定都市市長会が7月31日～11月29日の対口支援実績に掲載。12月4日時点の同一業務の実働・終了を直接確認できる情報を採用できなかった。",
+      "search_query": "\"広島市\" \"熊本地震\" 令和8年 職員派遣 対口支援 \"氷川町\" 10月 11月 12月 公式",
+      "search_result_count": 5,
+      "source_references": [
+        {
+          "url": "https://www.city.hiroshima.lg.jp/shisei/kouhou/1004010/1045546/1050818/1052407.html",
+          "source_id": "hiroshima-city-0813",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.siteitosi.jp/conference/actionplan/r08_09_01_01.html",
+          "source_id": "designated-nov29",
+          "fetch_status": 200
+        }
+      ],
+      "retrieved_search_candidates": [
+        {
+          "url": "https://www.city.sakai.lg.jp/kurashi/bosai/kanren/tatoshi/r8kumamoto/sakaishien.files/2_siryou.pdf",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.city.hiroshima.lg.jp/saigaiinfo/fukkou/1025544/1025547/1052504.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.city.nagasaki.lg.jp/uploaded/attachment/67560.pdf",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "new_direct_evidence": null
+    },
+    {
+      "record_id": "pair-hikawa",
+      "destination": "氷川町",
+      "provider": "大阪市",
+      "checked_at": "2026-12-04T13:04:09+09:00",
+      "state": "UNKNOWN",
+      "note": "12月4日時点の同一業務の実働・終了を直接確認できる情報を採用できなかった。",
+      "search_query": "\"大阪市\" \"熊本地震\" 令和8年 職員派遣 対口支援 \"八代市\" 10月 11月 12月 公式",
+      "search_result_count": 5,
+      "source_references": [
+        {
+          "url": "https://www.city.osaka.lg.jp/kikikanrishitsu/page/0000684623.html",
+          "source_id": "osaka-status-0814",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "retrieved_search_candidates": [
+        {
+          "url": "https://www.city.osaka.lg.jp/hodoshiryo/toshiseibi/0000686801.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.city.osaka.lg.jp/kikikanrishitsu/page/0000684945.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.city.osaka.lg.jp/kikikanrishitsu/page/0000684623.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.city.sakai.lg.jp/kurashi/bosai/kanren/tatoshi/r8kumamoto/sakaishien.files/2_siryou.pdf",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "new_direct_evidence": null
+    },
+    {
+      "record_id": "pair-hikawa",
+      "destination": "氷川町",
+      "provider": "神戸市",
+      "checked_at": "2026-12-04T13:04:09+09:00",
+      "state": "PLANNED",
+      "note": "市公式が熊本市・宇土市・氷川町への中長期派遣を11月1日～3月31日の期間で発表。市別の12月4日実働は別の根拠を要する。",
+      "search_query": "\"神戸市\" \"熊本地震\" 令和8年 職員派遣 対口支援 \"熊本市\" 10月 11月 12月 公式",
+      "search_result_count": 5,
+      "source_references": [
+        {
+          "url": "https://www.city.kobe.lg.jp/a06667/132123884245.html",
+          "fetch_status": 200
+        }
+      ],
+      "retrieved_search_candidates": [
+        {
+          "url": "https://www.city.kobe.lg.jp/a06667/132123884245.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.city.kobe.lg.jp/a70034/r8kumamotojisinhisaitisien.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.city.kobe.lg.jp/a97852/003177561216.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "new_direct_evidence": "https://www.city.kobe.lg.jp/a06667/132123884245.html"
+    },
+    {
+      "record_id": "pair-hikawa",
+      "destination": "氷川町",
+      "provider": "岡山市",
+      "checked_at": "2026-12-04T13:04:09+09:00",
+      "state": "UNKNOWN",
+      "note": "指定都市市長会が7月31日～11月29日の対口支援実績に掲載。12月4日時点の同一業務の実働・終了を直接確認できる情報を採用できなかった。",
+      "search_query": null,
+      "search_result_count": null,
+      "source_references": [
+        {
+          "url": "https://www.siteitosi.jp/conference/actionplan/r08_09_01_01.html",
+          "source_id": "designated-nov29",
+          "fetch_status": 200
+        }
+      ],
+      "retrieved_search_candidates": [],
+      "new_direct_evidence": null
+    },
+    {
+      "record_id": "pair-mifune",
+      "destination": "御船町",
+      "provider": "宮城県",
+      "checked_at": "2026-12-04T13:04:09+09:00",
+      "state": "UNKNOWN",
+      "note": "12月4日時点の同一業務の実働・終了を直接確認できる情報を採用できなかった。",
+      "search_query": "\"宮城県\" \"熊本地震\" 令和8年 職員派遣 対口支援 \"御船町\" 10月 11月 12月 公式",
+      "search_result_count": 5,
+      "source_references": [
+        {
+          "url": "https://www.pref.miyagi.jp/soshiki/kikisom/kumamoto-tokusethu.html",
+          "source_id": "miyagi-0918-current",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "retrieved_search_candidates": [],
+      "new_direct_evidence": null
+    },
+    {
+      "record_id": "pair-kashima",
+      "destination": "嘉島町",
+      "provider": "北海道",
+      "checked_at": "2026-12-04T13:04:09+09:00",
+      "state": "UNKNOWN",
+      "note": "12月4日時点の同一業務の実働・終了を直接確認できる情報を採用できなかった。",
+      "search_query": "\"北海道\" \"熊本地震\" 令和8年 職員派遣 対口支援 \"嘉島町\" 10月 11月 12月 公式",
+      "search_result_count": 5,
+      "source_references": [
+        {
+          "url": "https://www.pref.hokkaido.lg.jp/sm/ktk/175789.html",
+          "source_id": "hokkaido-0820",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "retrieved_search_candidates": [
+        {
+          "url": "https://www.pref.hokkaido.lg.jp/sm/ktk/175789.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.city.yurihonjo.lg.jp/_res/projects/default_project/_page_/001/013/849/r8yurihonjyo2ri_1gou_8gatu10nit.pdf",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.city.sakai.lg.jp/kurashi/bosai/kanren/tatoshi/r8kumamoto/sakaishien.files/2_siryou.pdf",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "new_direct_evidence": null
+    },
+    {
+      "record_id": "pair-kashima",
+      "destination": "嘉島町",
+      "provider": "青森県",
+      "checked_at": "2026-12-04T13:04:09+09:00",
+      "state": "UNKNOWN",
+      "note": "12月4日時点の同一業務の実働・終了を直接確認できる情報を採用できなかった。",
+      "search_query": "\"青森県\" \"熊本地震\" 令和8年 職員派遣 対口支援 \"嘉島町\" 10月 11月 12月 公式",
+      "search_result_count": 5,
+      "source_references": [
+        {
+          "url": "https://www.pref.aomori.lg.jp/release/2026/81234.html",
+          "source_id": "aomori-0821-plan",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "retrieved_search_candidates": [
+        {
+          "url": "https://www.city.sakai.lg.jp/kurashi/bosai/kanren/tatoshi/r8kumamoto/sakaishien.files/2_siryou.pdf",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.city.odate.lg.jp/city/abouts/abouts3/gyoseihoukoku/p13908",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "new_direct_evidence": null
+    },
+    {
+      "record_id": "pair-kashima",
+      "destination": "嘉島町",
+      "provider": "岩手県",
+      "checked_at": "2026-12-04T13:04:09+09:00",
+      "state": "UNKNOWN",
+      "note": "12月4日時点の同一業務の実働・終了を直接確認できる情報を採用できなかった。",
+      "search_query": "\"岩手県\" \"熊本地震\" 令和8年 職員派遣 対口支援 \"嘉島町\" 10月 11月 12月 公式",
+      "search_result_count": 5,
+      "source_references": [
+        {
+          "url": "https://www.pref.kumamoto.jp/uploaded/attachment/316600.pdf",
+          "source_id": "kumamoto-roster-0811",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "retrieved_search_candidates": [
+        {
+          "url": "https://www.city.sakai.lg.jp/kurashi/bosai/kanren/tatoshi/r8kumamoto/sakaishien.files/2_siryou.pdf",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "new_direct_evidence": null
+    },
+    {
+      "record_id": "pair-kashima",
+      "destination": "嘉島町",
+      "provider": "秋田県",
+      "checked_at": "2026-12-04T13:04:09+09:00",
+      "state": "HISTORICAL",
+      "note": "9月19日に嘉島町への応援職員派遣を終了し、9月29日に関係職員の帰任報告会を実施。",
+      "search_query": "\"秋田県\" \"熊本地震\" 令和8年 職員派遣 対口支援 \"嘉島町\" 10月 11月 12月 公式",
+      "search_result_count": 5,
+      "source_references": [
+        {
+          "url": "https://www.pref.kumamoto.jp/uploaded/attachment/316600.pdf",
+          "source_id": "kumamoto-roster-0811",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.pref.akita.lg.jp/pages/archive/99784",
+          "fetch_status": 200
+        }
+      ],
+      "retrieved_search_candidates": [
+        {
+          "url": "https://www.pref.akita.lg.jp/pages/archive/98658",
+          "fetch_status": null,
+          "fetch_error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://www.pref.akita.lg.jp/pages/archive/99784",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.city.odate.lg.jp/uploads/public/pages_0000013959_00/20261005.pdf",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.city.yurihonjo.lg.jp/_res/projects/default_project/_page_/001/013/849/r8yurihonjyo2ri_1gou_8gatu10nit.pdf",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "new_direct_evidence": "https://www.pref.akita.lg.jp/pages/archive/99784"
+    },
+    {
+      "record_id": "pharmacy",
+      "destination": "宇城市・八代市・氷川町",
+      "provider": "熊本県薬剤師会",
+      "checked_at": "2026-12-04T13:04:09+09:00",
+      "state": "UNKNOWN",
+      "note": "12月4日時点の同一業務の実働・終了を直接確認できる情報を採用できなかった。",
+      "search_query": "\"熊本県薬剤師会\" \"熊本地震\" 令和8年 職員派遣 対口支援 \"宇城市\" 10月 11月 12月 公式",
+      "search_result_count": 5,
+      "source_references": [
+        {
+          "url": "https://www.pref.kumamoto.jp/uploaded/attachment/316443.pdf",
+          "source_id": "kumamoto-pharmacy-0808",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "retrieved_search_candidates": [],
+      "new_direct_evidence": null
+    },
+    {
+      "record_id": "pharmacy",
+      "destination": "宇城市・八代市・氷川町",
+      "provider": "福岡県薬剤師会",
+      "checked_at": "2026-12-04T13:04:09+09:00",
+      "state": "UNKNOWN",
+      "note": "12月4日時点の同一業務の実働・終了を直接確認できる情報を採用できなかった。",
+      "search_query": "\"福岡県薬剤師会\" \"熊本地震\" 令和8年 職員派遣 対口支援 \"宇城市\" 10月 11月 12月 公式",
+      "search_result_count": 5,
+      "source_references": [
+        {
+          "url": "https://www.pref.kumamoto.jp/uploaded/attachment/316443.pdf",
+          "source_id": "kumamoto-pharmacy-0808",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "retrieved_search_candidates": [],
+      "new_direct_evidence": null
+    },
+    {
+      "record_id": "pharmacy",
+      "destination": "宇城市・八代市・氷川町",
+      "provider": "宮崎県薬剤師会",
+      "checked_at": "2026-12-04T13:04:09+09:00",
+      "state": "UNKNOWN",
+      "note": "12月4日時点の同一業務の実働・終了を直接確認できる情報を採用できなかった。",
+      "search_query": "\"宮崎県薬剤師会\" \"熊本地震\" 令和8年 職員派遣 対口支援 \"宇城市\" 10月 11月 12月 公式",
+      "search_result_count": 5,
+      "source_references": [
+        {
+          "url": "https://www.pref.kumamoto.jp/uploaded/attachment/316443.pdf",
+          "source_id": "kumamoto-pharmacy-0808",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "retrieved_search_candidates": [],
+      "new_direct_evidence": null
+    },
+    {
+      "record_id": "kumamoto-internal",
+      "destination": "熊本県内",
+      "provider": "熊本県",
+      "checked_at": "2026-12-04T13:04:09+09:00",
+      "state": "UNKNOWN",
+      "note": "12月4日時点の同一業務の実働・終了を直接確認できる情報を採用できなかった。",
+      "search_query": "\"熊本県\" \"熊本地震\" 令和8年 職員派遣 対口支援 \"熊本県内\" 10月 11月 12月 公式",
+      "search_result_count": 5,
+      "source_references": [
+        {
+          "url": "https://www.pref.kumamoto.jp/uploaded/attachment/317153.pdf",
+          "source_id": "kumamoto-aggregate-0819",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "retrieved_search_candidates": [
+        {
+          "url": "https://www.pref.fukuoka.lg.jp/press-release/r8kumamotojisinhaken.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://kyushuchijikai.jp/kiji003105/",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "new_direct_evidence": null
+    },
+    {
+      "record_id": "kumamoto-internal",
+      "destination": "熊本県内",
+      "provider": "熊本県内市町村",
+      "checked_at": "2026-12-04T13:04:09+09:00",
+      "state": "UNKNOWN",
+      "note": "12月4日時点の同一業務の実働・終了を直接確認できる情報を採用できなかった。",
+      "search_query": "\"熊本県内市町村\" \"熊本地震\" 令和8年 職員派遣 対口支援 \"熊本県内\" 10月 11月 12月 公式",
+      "search_result_count": 5,
+      "source_references": [
+        {
+          "url": "https://www.pref.kumamoto.jp/uploaded/attachment/317153.pdf",
+          "source_id": "kumamoto-aggregate-0819",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "retrieved_search_candidates": [
+        {
+          "url": "https://kyushuchijikai.jp/kiji003105/",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.bousai.go.jp/updates/r8kumamoto_jishin/tsuuchi.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.pref.miyazaki.lg.jp/shichoson/kense/shichoson/20261124102922.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.bousai.go.jp/kaigirep/tiho_juen/dai3kai/pdf/shiryo04.pdf",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "new_direct_evidence": null
+    },
+    {
+      "record_id": "kumamoto-internal",
+      "destination": "熊本県内",
+      "provider": "兵庫県",
+      "checked_at": "2026-12-04T13:04:09+09:00",
+      "state": "CURRENT",
+      "note": "11月30日に建築職2名の出発式、12月1日～15日の県庁派遣を12月1日に公表。県庁への中長期派遣は農学職1名で別枠。",
+      "search_query": "\"兵庫県\" \"熊本地震\" 令和8年 職員派遣 対口支援 \"宇城市\" 10月 11月 12月 公式",
+      "search_result_count": 5,
+      "source_references": [
+        {
+          "url": "https://web.pref.hyogo.lg.jp/kk37/r8kumamoto_senkentai.html",
+          "fetch_status": 200
+        }
+      ],
+      "retrieved_search_candidates": [
+        {
+          "url": "https://web.pref.hyogo.lg.jp/kk37/r8kumamoto_senkentai.html",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://web.pref.hyogo.lg.jp/gikai/iinkai/index/joniniinkai/somu/documents/01-1soushiryo080818.pdf",
+          "fetch_status": 200,
+          "fetch_error": null
+        },
+        {
+          "url": "https://www.city.sakai.lg.jp/kurashi/bosai/kanren/tatoshi/r8kumamoto/sakaishien.files/2_siryou.pdf",
+          "fetch_status": 200,
+          "fetch_error": null
+        }
+      ],
+      "new_direct_evidence": "https://web.pref.hyogo.lg.jp/kk37/r8kumamoto_senkentai.html"
+    }
+  ],
+  "remaining": "市町村別の分野監査・全国主体の参照閉包と照合後に本体へ採用。"
+}

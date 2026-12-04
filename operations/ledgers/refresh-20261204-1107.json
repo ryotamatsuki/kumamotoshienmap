@@ -5,17 +5,21 @@
   "gate_phase": "pre_merge",
   "update_id": "refresh-20261204-1107",
   "release_id": "20261204-1107",
-  "reference_at": "2026-12-04T11:32:10+09:00",
+  "reference_at": "2026-12-04T13:04:58+09:00",
   "page_checked_at": null,
   "base_main_sha": "4745a5342b2d2c08f37e84f8a86878809293cb67",
   "expected_changed_files": [
     "current-shelters.json",
     "ehime_kumamoto_support_geocoded_shelters_20260802.html",
+    "municipal-support-audit.json",
+    "national-support-audit.json",
     "operations/audits/ehime-source-recheck-20261204-1107.json",
     "operations/audits/needs-kpi-source-recheck-20261204-1107.json",
     "operations/audits/volunteer-source-recheck-20261204-1107.json",
     "operations/drafts/current-shelters-candidate-20261204.json",
     "operations/drafts/kumamoto-municipal-damage-report-74.json",
+    "operations/drafts/municipal-provider-review-20261204.json",
+    "operations/drafts/national-support-record-review-20261204.json",
     "operations/drafts/recipient-source-discovery-20261204.json",
     "operations/drafts/sender-discovery-20261204-partial.json",
     "operations/drafts/timepoint-20261204-preliminary.json",
@@ -24,7 +28,9 @@
     "scripts/sync-current-overview-summary.mjs",
     "scripts/sync-current-release.mjs",
     "scripts/sync-executive-summary.mjs",
+    "scripts/sync-national-support-audit.mjs",
     "scripts/sync-needs-kpis.mjs",
+    "scripts/test-release-gate.mjs",
     "scripts/validate-current-state-audit.mjs",
     "scripts/validate-currentness-surfaces.mjs",
     "scripts/validate-volunteer-data.mjs",
@@ -76,8 +82,8 @@
       "unresolved": 0,
       "conflicts": 0
     },
-    "municipal_support": "pending",
-    "national_support": "pending",
+    "municipal_support": "provider_records_reviewed_recipient_closure_pending",
+    "national_support": "program_records_reviewed_network_closure_pending",
     "production_verification": {
       "pages_deploy": "pending",
       "desktop_smoke": "pending",
@@ -96,10 +102,9 @@
     "reported_shelters": 17
   },
   "blocking_unresolved": [
-    "熊本県内45市町村の支援・受援状況の分野別裁定が未完了。公式入口・個別検索は45/45を確認。",
-    "愛媛20市町・全国47都道府県の初期探索を実施。発見した全支援主体の一次情報による最終裁定とSource Mention Closureが未完了。",
-    "municipal/national旧名簿の全主体・各指標の再裁定とInstitution Coverage全パスが未完了。",
-    "全体ビルドは監査基準時点の不一致を検出して停止。Release Gate・final-head CIの合格が未完了。"
+    "熊本県内45市町村の分野別受援監査と各市町村社協の裁定の完結が必要。",
+    "愛媛20市町・全国47都道府県で確認した支援主体の最終裁定、追加の一次資料確認、参照漏れの確認が必要。",
+    "国・関係機関の18レコードと旧自治体名簿の個別確認を実施。機関台帳と一次資料の支援主体の最終突合が必要。"
   ],
   "accepted_unresolved": []
 }
