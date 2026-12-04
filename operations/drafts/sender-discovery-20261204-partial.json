@@ -176,7 +176,44 @@
       "福島県",
       "茨城県",
       "栃木県",
-      "群馬県"
+      "群馬県",
+      "埼玉県",
+      "千葉県",
+      "東京都",
+      "神奈川県",
+      "新潟県",
+      "富山県",
+      "石川県",
+      "福井県",
+      "山梨県",
+      "長野県",
+      "岐阜県",
+      "静岡県",
+      "愛知県",
+      "三重県",
+      "滋賀県",
+      "京都府",
+      "大阪府",
+      "兵庫県",
+      "奈良県",
+      "和歌山県",
+      "鳥取県",
+      "島根県",
+      "岡山県",
+      "広島県",
+      "山口県",
+      "徳島県",
+      "香川県",
+      "愛媛県",
+      "高知県",
+      "福岡県",
+      "佐賀県",
+      "長崎県",
+      "熊本県",
+      "大分県",
+      "宮崎県",
+      "鹿児島県",
+      "沖縄県"
     ],
     "sources": [
       {
@@ -337,6 +374,255 @@
         "read": "本文確認"
       }
     ],
-    "remaining": "残り37都府県、横断資料別紙、発見済み送出主体全件、全支援分野の詳細確認が未完了。"
+    "remaining": "47都道府県の初期個別検索を実施済み。横断資料別紙、発見済み送出主体全件、全支援分野の詳細確認が未完了。",
+    "additional_search_results": [
+      {
+        "prefecture": "埼玉県",
+        "candidate_urls": [
+          "https://www.pref.saitama.lg.jp/a0402/news/page/news2026091801.html"
+        ],
+        "evidence_level": "候補発見のみ・本文及び実働状態未裁定"
+      },
+      {
+        "prefecture": "千葉県",
+        "candidate_urls": [
+          "https://www.pref.chiba.lg.jp/bousai/kouikiouen/r8kumamoto-taiou.html"
+        ],
+        "evidence_level": "候補発見のみ・本文及び実働状態未裁定"
+      },
+      {
+        "prefecture": "東京都",
+        "candidate_urls": [
+          "https://www.bousai.metro.tokyo.lg.jp/taisaku/saigai/1031539/index.html",
+          "https://www.my.metro.tokyo.lg.jp/w/003-20261029-275162201"
+        ],
+        "evidence_level": "候補発見のみ・本文及び実働状態未裁定"
+      },
+      {
+        "prefecture": "神奈川県",
+        "candidate_urls": [
+          "https://www.pref.kanagawa.jp/docs/j8g/bousai/kumamoto_shien.html"
+        ],
+        "evidence_level": "候補発見のみ・本文及び実働状態未裁定"
+      },
+      {
+        "prefecture": "新潟県",
+        "candidate_urls": [],
+        "evidence_level": "初期検索済み・個別根拠候補未取得"
+      },
+      {
+        "prefecture": "富山県",
+        "candidate_urls": [
+          "https://www.pref.toyama.jp/1902/bousaianzen/bousai/jishin/kumamotozishin.html"
+        ],
+        "evidence_level": "候補発見のみ・本文及び実働状態未裁定"
+      },
+      {
+        "prefecture": "石川県",
+        "candidate_urls": [],
+        "evidence_level": "初期検索済み・個別根拠候補未取得"
+      },
+      {
+        "prefecture": "福井県",
+        "candidate_urls": [
+          "https://www.pref.fukui.lg.jp/doc/kikitaisaku/fukui-shienkatsudou-r8kumamoto.html"
+        ],
+        "evidence_level": "候補発見のみ・本文及び実働状態未裁定"
+      },
+      {
+        "prefecture": "山梨県",
+        "candidate_urls": [
+          "https://www.pref.yamanashi.jp/kinkyu/r8kumamoto.html"
+        ],
+        "evidence_level": "候補発見のみ・本文及び実働状態未裁定"
+      },
+      {
+        "prefecture": "長野県",
+        "candidate_urls": [
+          "https://www.pref.nagano.lg.jp/bosai/kurashi/shobo/bosai/bosai/jishin/documents/2610081000.pdf"
+        ],
+        "evidence_level": "候補発見のみ・本文及び実働状態未裁定"
+      },
+      {
+        "prefecture": "岐阜県",
+        "candidate_urls": [
+          "https://www.pref.gifu.lg.jp/page/511545.html",
+          "https://www.pref.gifu.lg.jp/site/pressrelease/523415.html"
+        ],
+        "evidence_level": "候補発見のみ・本文及び実働状態未裁定"
+      },
+      {
+        "prefecture": "静岡県",
+        "candidate_urls": [
+          "https://www.pref.shizuoka.jp/_res/projects/default_project/_page_/001/085/085/1023boukei.pdf"
+        ],
+        "evidence_level": "候補発見のみ・本文及び実働状態未裁定"
+      },
+      {
+        "prefecture": "愛知県",
+        "candidate_urls": [
+          "https://www.pref.aichi.jp/press-release/20261101haken.html",
+          "https://www.pref.aichi.jp/press-release/20261007ukishihaken.html"
+        ],
+        "evidence_level": "候補発見のみ・本文及び実働状態未裁定"
+      },
+      {
+        "prefecture": "三重県",
+        "candidate_urls": [
+          "https://www.pref.mie.lg.jp/TOPICS/m0346000039.htm"
+        ],
+        "evidence_level": "候補発見のみ・本文及び実働状態未裁定"
+      },
+      {
+        "prefecture": "滋賀県",
+        "candidate_urls": [
+          "https://www.pref.shiga.lg.jp/as00/35092.html",
+          "https://www.pref.shiga.lg.jp/as00/press-release/34143.html"
+        ],
+        "evidence_level": "候補発見のみ・本文及び実働状態未裁定"
+      },
+      {
+        "prefecture": "京都府",
+        "candidate_urls": [],
+        "evidence_level": "初期検索済み・個別根拠候補未取得"
+      },
+      {
+        "prefecture": "大阪府",
+        "candidate_urls": [
+          "https://www.pref.osaka.lg.jp/o020080/08kumamoto.html"
+        ],
+        "evidence_level": "候補発見のみ・本文及び実働状態未裁定"
+      },
+      {
+        "prefecture": "兵庫県",
+        "candidate_urls": [
+          "https://web.pref.hyogo.lg.jp/shien/20260728r8kumamotojisin.html"
+        ],
+        "evidence_level": "候補発見のみ・本文及び実働状態未裁定"
+      },
+      {
+        "prefecture": "奈良県",
+        "candidate_urls": [],
+        "evidence_level": "初期検索済み・個別根拠候補未取得"
+      },
+      {
+        "prefecture": "和歌山県",
+        "candidate_urls": [
+          "https://www.pref.wakayama.lg.jp/prefg/011900/d00222719.html"
+        ],
+        "evidence_level": "候補発見のみ・本文及び実働状態未裁定"
+      },
+      {
+        "prefecture": "鳥取県",
+        "candidate_urls": [],
+        "evidence_level": "初期検索済み・個別根拠候補未取得"
+      },
+      {
+        "prefecture": "島根県",
+        "candidate_urls": [
+          "https://www1.pref.shimane.lg.jp/press_release/2026/vmz0gw0bdq2k.html"
+        ],
+        "evidence_level": "候補発見のみ・本文及び実働状態未裁定"
+      },
+      {
+        "prefecture": "岡山県",
+        "candidate_urls": [
+          "https://www.pref.okayama.lg.jp/page/1049958.html",
+          "https://www.pref.okayama.jp/page/1064294.html"
+        ],
+        "evidence_level": "候補発見のみ・本文及び実働状態未裁定"
+      },
+      {
+        "prefecture": "広島県",
+        "candidate_urls": [],
+        "evidence_level": "初期検索済み・個別根拠候補未取得"
+      },
+      {
+        "prefecture": "山口県",
+        "candidate_urls": [
+          "https://www.pref.yamaguchi.lg.jp/press/359187.html"
+        ],
+        "evidence_level": "候補発見のみ・本文及び実働状態未裁定"
+      },
+      {
+        "prefecture": "徳島県",
+        "candidate_urls": [],
+        "evidence_level": "初期検索済み・個別根拠候補未取得"
+      },
+      {
+        "prefecture": "香川県",
+        "candidate_urls": [
+          "https://www.city.kanonji.kagawa.jp/site/pressrelease/71497.html"
+        ],
+        "evidence_level": "候補発見のみ・本文及び実働状態未裁定"
+      },
+      {
+        "prefecture": "愛媛県",
+        "candidate_urls": [
+          "https://www.pref.ehime.jp/page/154856.html"
+        ],
+        "evidence_level": "候補発見のみ・本文及び実働状態未裁定"
+      },
+      {
+        "prefecture": "高知県",
+        "candidate_urls": [
+          "https://www.pref.kochi.lg.jp/doc/2026073000028/",
+          "https://www.city.tosashimizu.kochi.jp/kurashi/section/soumu/24087.html"
+        ],
+        "evidence_level": "候補発見のみ・本文及び実働状態未裁定"
+      },
+      {
+        "prefecture": "福岡県",
+        "candidate_urls": [
+          "https://www.pref.fukuoka.lg.jp/press-release/r8kumamotojisinhaken16.html",
+          "https://www.pref.fukuoka.lg.jp/press-release/r8kumamotojisinhaken14.html"
+        ],
+        "evidence_level": "候補発見のみ・本文及び実働状態未裁定"
+      },
+      {
+        "prefecture": "佐賀県",
+        "candidate_urls": [
+          "https://www.pref.saga.lg.jp/kiji003120573/index.html"
+        ],
+        "evidence_level": "候補発見のみ・本文及び実働状態未裁定"
+      },
+      {
+        "prefecture": "長崎県",
+        "candidate_urls": [
+          "https://www.pref.nagasaki.jp/bunrui/anzen-anshin/bosai-kokuminhogo/saigai-zenpan/kumamotoJishin/"
+        ],
+        "evidence_level": "候補発見のみ・本文及び実働状態未裁定"
+      },
+      {
+        "prefecture": "熊本県",
+        "candidate_urls": [],
+        "evidence_level": "初期検索済み・個別根拠候補未取得"
+      },
+      {
+        "prefecture": "大分県",
+        "candidate_urls": [
+          "https://www.city-nakatsu.jp/doc/2026073000059/"
+        ],
+        "evidence_level": "候補発見のみ・本文及び実働状態未裁定"
+      },
+      {
+        "prefecture": "宮崎県",
+        "candidate_urls": [],
+        "evidence_level": "初期検索済み・個別根拠候補未取得"
+      },
+      {
+        "prefecture": "鹿児島県",
+        "candidate_urls": [],
+        "evidence_level": "初期検索済み・個別根拠候補未取得"
+      },
+      {
+        "prefecture": "沖縄県",
+        "candidate_urls": [],
+        "evidence_level": "初期検索済み・個別根拠候補未取得"
+      }
+    ],
+    "cross_region_candidates": [
+      "https://kyushuchijikai.jp/kiji003105/"
+    ]
   }
 }
