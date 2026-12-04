@@ -1,0 +1,342 @@
+{
+  "schema_version": 1,
+  "status": "PARTIAL_NOT_FOR_RELEASE",
+  "checked_date": "2026-12-04",
+  "policy": "本記録は個別検索と新規根拠候補の記録。全分野の裁定済みを意味しない。CURRENTは確認した特定の支援facetに限り、個別自治体全体の完全裁定ではない。",
+  "ehime_searches": [
+    {
+      "entity": "松山市",
+      "query": "松山市 令和8年熊本地震 支援 職員派遣 義援金",
+      "url": "https://www.city.matsuyama.ehime.jp/bosyu/kumamotojishinn.html",
+      "note": "義援金受付を2027-03-31まで延長（10/7公表）",
+      "facet_state_candidate": "CURRENT",
+      "evidence_level": "本文確認"
+    },
+    {
+      "entity": "今治市",
+      "query": "今治市 令和8年熊本地震 支援 職員派遣 義援金",
+      "url": "https://www.city.imabari.ehime.jp/fukusis/gienkin/R8-kumamoto.html",
+      "note": "市の募金箱設置は2027-03-30まで、日赤受付とは区別",
+      "facet_state_candidate": "CURRENT",
+      "evidence_level": "本文確認"
+    },
+    {
+      "entity": "宇和島市",
+      "query": "宇和島市 令和8年熊本地震 支援 職員派遣 義援金",
+      "url": "https://www.city.uwajima.ehime.jp/life/12/96/426/",
+      "note": "10/15更新の義援金ページを発見。受付期間・派遣の現況は未確認",
+      "facet_state_candidate": "UNKNOWN",
+      "evidence_level": "候補のみ"
+    },
+    {
+      "entity": "八幡浜市",
+      "query": "八幡浜市 令和8年熊本地震 支援 職員派遣 義援金",
+      "url": "https://www.city.yawatahama.ehime.jp/gikai/2026112700025/",
+      "note": "9月定例会の会議録。DMAT実働・氷川町への派遣実績候補。現在の活動を意味しない",
+      "facet_state_candidate": "UNKNOWN",
+      "evidence_level": "候補のみ"
+    },
+    {
+      "entity": "新居浜市",
+      "query": "新居浜市 令和8年熊本地震 支援 職員派遣 義援金",
+      "url": "https://www.city.niihama.lg.jp/soshiki/kikikanri/notogiennkinn.html",
+      "note": "本庁募金箱設置を12/25まで実施と記載",
+      "facet_state_candidate": "CURRENT",
+      "evidence_level": "本文確認"
+    },
+    {
+      "entity": "西条市",
+      "query": "西条市 令和8年熊本地震 支援 職員派遣 義援金",
+      "url": "https://www.city.saijo.ehime.jp/soshiki/kikikanri/kumamotohaken7.html",
+      "note": "11/30付、住家被害認定調査のための対口支援派遣発表。実働は未確認",
+      "facet_state_candidate": "PLANNED",
+      "evidence_level": "本文確認"
+    },
+    {
+      "entity": "大洲市",
+      "query": "大洲市 令和8年熊本地震 支援 職員派遣 義援金",
+      "url": "https://www.city.ozu.ehime.jp/soshiki/kikakujoho/74527.html",
+      "note": "9/30更新の支援ページ候補。時点別の受付・派遣状況は未確認",
+      "facet_state_candidate": "UNKNOWN",
+      "evidence_level": "候補のみ"
+    },
+    {
+      "entity": "伊予市",
+      "query": "伊予市 令和8年熊本地震 支援 職員派遣 義援金",
+      "url": "https://www.city.iyo.lg.jp/soumukikaku/enjo/2026kumamoto.html",
+      "note": "職員派遣の実績あり。募金箱は旧日程10/30まで。現在の派遣・延長は未確認",
+      "facet_state_candidate": "UNKNOWN",
+      "evidence_level": "本文確認"
+    },
+    {
+      "entity": "四国中央市",
+      "query": "四国中央市 令和8年熊本地震 支援 職員派遣 義援金",
+      "url": "https://www.city.shikokuchuo.ehime.jp/life/sub/2/index-2.html",
+      "note": "10/5義援金受付延長ページを発見。本文未確認",
+      "facet_state_candidate": "UNKNOWN",
+      "evidence_level": "候補のみ"
+    },
+    {
+      "entity": "西予市",
+      "query": "西予市 令和8年熊本地震 支援 職員派遣 義援金",
+      "url": "https://www.city.seiyo.ehime.jp/shisei/kumamotozisinnsien/18755.html",
+      "note": "義援金・職員派遣ページ候補。現況未確認",
+      "facet_state_candidate": "UNKNOWN",
+      "evidence_level": "候補のみ"
+    },
+    {
+      "entity": "東温市",
+      "query": "東温市 令和8年熊本地震 支援 職員派遣 義援金",
+      "url": "https://www.city.toon.ehime.jp/soshiki/8/14509.html",
+      "note": "市公式の義援金受付ページ。検索結果では2027/3/24まで、本文該当箇所は再確認必要",
+      "facet_state_candidate": "UNKNOWN",
+      "evidence_level": "一部本文確認"
+    },
+    {
+      "entity": "上島町",
+      "query": "上島町 令和8年熊本地震 支援 職員派遣 義援金",
+      "url": null,
+      "note": "個別検索では直接一次情報を今回取得できず。愛媛県資料に全20市町の代理寄附実施中と記載あり。",
+      "facet_state_candidate": "UNKNOWN",
+      "evidence_level": "検索済み・個別証拠不足"
+    },
+    {
+      "entity": "久万高原町",
+      "query": "久万高原町 令和8年熊本地震 支援 職員派遣 義援金",
+      "url": "https://www.kumakogen.jp/soshiki/3/26836.html",
+      "note": "日赤義援金案内候補。町独自受付・派遣は未確認",
+      "facet_state_candidate": "UNKNOWN",
+      "evidence_level": "候補のみ"
+    },
+    {
+      "entity": "松前町",
+      "query": "松前町 令和8年熊本地震 支援 職員派遣 義援金",
+      "url": "https://www.town.masaki.ehime.jp/soshiki/2/36255.html",
+      "note": "町公式義援金受付候補。現況未確認",
+      "facet_state_candidate": "UNKNOWN",
+      "evidence_level": "候補のみ"
+    },
+    {
+      "entity": "砥部町",
+      "query": "砥部町 令和8年熊本地震 支援 職員派遣 義援金",
+      "url": "https://www.town.tobe.ehime.jp/kurashi_tetsuzuki/sumai_machizukuri/6/5724.html",
+      "note": "7/31付募金箱は10/23まで設置予定。予定経過のみで終了確定しない",
+      "facet_state_candidate": "UNKNOWN",
+      "evidence_level": "本文確認"
+    },
+    {
+      "entity": "内子町",
+      "query": "内子町 令和8年熊本地震 支援 職員派遣 義援金",
+      "url": "https://cms2021.town.uchiko.ehime.jp/soshiki/53/furusatoouenkifukin2.html",
+      "note": "代理寄附ページ候補。直接取得失敗",
+      "facet_state_candidate": "UNKNOWN",
+      "evidence_level": "取得不可"
+    },
+    {
+      "entity": "伊方町",
+      "query": "伊方町 令和8年熊本地震 支援 職員派遣 義援金",
+      "url": "https://www.town.ikata.ehime.jp/soshiki/1/27491.html",
+      "note": "町義援金箱設置候補。現況未確認",
+      "facet_state_candidate": "UNKNOWN",
+      "evidence_level": "候補のみ"
+    },
+    {
+      "entity": "松野町",
+      "query": "松野町 令和8年熊本地震 支援 職員派遣 義援金",
+      "url": "https://www.town.matsuno.ehime.jp/uploaded/attachment/7483.pdf",
+      "note": "11月末の広報PDFに氷川町対口派遣の記述候補。ページ目視未完了",
+      "facet_state_candidate": "UNKNOWN",
+      "evidence_level": "候補のみ"
+    },
+    {
+      "entity": "鬼北町",
+      "query": "鬼北町 令和8年熊本地震 支援 職員派遣 義援金",
+      "url": "https://www.town.kihoku.ehime.jp/soshiki/bousai/35733.html",
+      "note": "氷川町へ8月・9月の派遣各2名の記載。12月現況未確認",
+      "facet_state_candidate": "UNKNOWN",
+      "evidence_level": "本文確認"
+    },
+    {
+      "entity": "愛南町",
+      "query": "愛南町 令和8年熊本地震 支援 職員派遣 義援金",
+      "url": "https://www.town.ainan.ehime.jp/kurashi/tetsuduki/anshin/bosai/",
+      "note": "義援金募金箱設置の案内候補。現況未確認",
+      "facet_state_candidate": "UNKNOWN",
+      "evidence_level": "候補のみ"
+    }
+  ],
+  "nationwide_initial_discovery": {
+    "prefectures_searched": [
+      "北海道",
+      "青森県",
+      "岩手県",
+      "宮城県",
+      "秋田県",
+      "山形県",
+      "福島県",
+      "茨城県",
+      "栃木県",
+      "群馬県"
+    ],
+    "sources": [
+      {
+        "prefecture": "北海道",
+        "url": "https://www.pref.hokkaido.lg.jp/ns/nss/275549.html",
+        "state": "CURRENT",
+        "scope": "農業土木職1名、熊本市西南部農業振興センターで設計・施工管理業務に従事中。11/1～翌3/31、交代派遣。",
+        "read": "本文確認"
+      },
+      {
+        "prefecture": "宮城県",
+        "url": "https://www.pref.miyagi.jp/soshiki/kikisom/kumamoto-tokusethu.html",
+        "state": "HISTORICAL",
+        "scope": "11/9現在の短期派遣81名、市町村24名。御船町の住家被害認定調査は10/16まで。",
+        "entities": [
+          "富谷市",
+          "東松島市",
+          "気仙沼市",
+          "美里町",
+          "大郷町",
+          "名取市",
+          "白石市",
+          "南三陸町",
+          "松島町",
+          "多賀城市",
+          "仙台市"
+        ],
+        "read": "本文確認",
+        "medium_long_term": {
+          "as_of": "2026-11-09",
+          "prefecture_staff": 3,
+          "municipal_staff": 3,
+          "municipalities": [
+            [
+              "仙台市",
+              "熊本市",
+              "建築職",
+              1
+            ],
+            [
+              "多賀城市",
+              "御船町",
+              "土木職",
+              1
+            ],
+            [
+              "女川町",
+              "美里町",
+              "事務職",
+              1
+            ]
+          ],
+          "note": "11/9現在の派遣状況。女川町はR7豪雨から引き続き対応。12/4同一定義実働の再確認が必要。"
+        }
+      },
+      {
+        "prefecture": "群馬県",
+        "url": "https://www.pref.gunma.jp/site/houdou/776891.html",
+        "state": "PLANNED_END_NEEDS_CONFIRMATION",
+        "scope": "9/28付、熊本市の住家被害認定調査・罹災証明書発行支援を10/1で終了すると公表。市町村実43人、延329人、県実20人、延147人。",
+        "entities": [
+          "前橋市",
+          "高崎市",
+          "館林市",
+          "藤岡市",
+          "板倉町",
+          "渋川市",
+          "みどり市",
+          "東吾妻町",
+          "玉村町",
+          "邑楽町",
+          "沼田市",
+          "富岡市",
+          "中之条町",
+          "千代田町",
+          "大泉町",
+          "桐生市",
+          "伊勢崎市",
+          "安中市",
+          "下仁田町",
+          "長野原町",
+          "草津町",
+          "高山村",
+          "明和町",
+          "嬬恋村"
+        ],
+        "read": "本文確認"
+      },
+      {
+        "prefecture": "秋田県",
+        "url": "https://www.pref.akita.lg.jp/pages/archive/99784",
+        "state": "HISTORICAL",
+        "scope": "嘉島町対口支援9/19終了、9/29帰任報告会。",
+        "entities": [
+          "秋田市",
+          "大館市",
+          "由利本荘市"
+        ],
+        "read": "本文確認"
+      },
+      {
+        "prefecture": "山形県",
+        "url": "https://www.pref.yamagata.jp/020072/bosai/press081030.html",
+        "state": "PLANNED",
+        "scope": "11/1～3/31の中長期派遣の発表候補、実働確認未完了",
+        "read": "候補のみ"
+      },
+      {
+        "prefecture": "栃木県",
+        "url": "https://www.pref.tochigi.lg.jp/b02/houdou/r8kumamotohaken.html",
+        "state": "PLANNED",
+        "scope": "11/1からの中長期派遣発表候補、実働確認未完了",
+        "read": "候補のみ"
+      },
+      {
+        "prefecture": "茨城県",
+        "url": "https://www.city.toride.ibaraki.jp/anzen-anshin/bosai/hisaishien/volunteer/r8kumamotojisin.html",
+        "state": "UNKNOWN",
+        "scope": "取手市職員派遣候補",
+        "entities": [
+          "取手市"
+        ],
+        "read": "候補のみ"
+      },
+      {
+        "prefecture": "全国",
+        "url": "https://www.nga.gr.jp/committee_pt/honbu/kinkyu_kouiki_saigaitaisaku/r08/post_1170.html",
+        "state": "PLANNED",
+        "scope": "全国知事会、中長期復旧復興派遣第2弾、11/1以降～3/31。別紙精査未完了。",
+        "read": "本文確認・別紙未確認"
+      },
+      {
+        "prefecture": "全国",
+        "url": "https://www.siteitosi.jp/conference/actionplan/r08_09_01_01.html",
+        "state": "UNKNOWN",
+        "scope": "指定都市市長会対口支援実績。個々の12/4現在の実働は確定しない。",
+        "entities": [
+          "札幌市",
+          "仙台市",
+          "さいたま市",
+          "千葉市",
+          "川崎市",
+          "横浜市",
+          "相模原市",
+          "新潟市",
+          "静岡市",
+          "浜松市",
+          "名古屋市",
+          "京都市",
+          "大阪市",
+          "堺市",
+          "神戸市",
+          "岡山市",
+          "広島市",
+          "福岡市",
+          "北九州市"
+        ],
+        "read": "本文確認"
+      }
+    ],
+    "remaining": "残り37都府県、横断資料別紙、発見済み送出主体全件、全支援分野の詳細確認が未完了。"
+  }
+}
