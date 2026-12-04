@@ -367,7 +367,7 @@
   "blocking_unresolved": [
     "熊本県内45市町村の支援・受援状況個別監査未完了（第74報の市町別被害表確認のみ）",
     "愛媛20市町の個別検索は実施済み。全支援分野・直接一次情報の精査と最終裁定は未完了",
-    "全国47都道府県sender discoveryのうち10道県の初期検索実施。残り37都府県・横断資料全件精読・全sender裁定未完了",
+    "全国47都道府県の初期個別検索を実施済み。横断資料全件精読・全支援分野・全sender裁定未完了",
     "Institution CoverageおよびSource Mention Closure全パス未完了",
     "municipal/national旧名簿の全主体・各指標再裁定未完了",
     "ボランティア各主体の全数調査・募集フォーム容量未確認",
@@ -376,5 +376,10 @@
     "Pages deployとDesktop/Mobile smoke未実施"
   ],
   "release_policy": "canonical audit/ledgerではない。reference_atを更新せず、mainへのmerge・公開は全Gate合格まで禁止。",
-  "additional_audit_path": "operations/drafts/sender-discovery-20261204-partial.json"
+  "additional_audit_path": "operations/drafts/sender-discovery-20261204-partial.json",
+  "initial_discovery": {
+    "ehime_municipalities_searched": 20,
+    "prefectures_searched": 47,
+    "complete": false
+  }
 }
