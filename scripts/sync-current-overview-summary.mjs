@@ -55,8 +55,13 @@ function escapeHtml(value) {
 let html = sourceHtml;
 const shelterCardPattern = /(<button class="overview-kpi" data-overview-impact="shelters" type="button">[\s\S]*?<div class="overview-kpi-value">)\d+(<span class="overview-kpi-unit">か所<\/span><\/div><div class="overview-kpi-note">)[^<]*(<\/div><\/button>)/u;
 if (!shelterCardPattern.test(html)) throw new Error("overview shelter KPI card not found");
-const shelterAsOf = displayJst(shelters?.meta?.source_last_modified || shelters?.meta?.fetched_at);
-html = html.replace(shelterCardPattern, `$1${reportedShelterCount}$2熊本県公表 ${displayReference(needsAudit.prefectural_snapshot.as_of)}・地図JSON最終取得${shelterAsOf}は${currentCount}施設$3`);
+const sourceUpdatedAt = shelters.meta.source_last_modified;
+const fetchedAt = displayJst(shelters.meta.fetched_at);
+const updatedLabel = sourceUpdatedAt ? `（公式データ更新${displayJst(sourceUpdatedAt)}）` : "";
+const reportLabel = needsAudit.prefectural_snapshot.damage_report
+  ? `熊本県第${needsAudit.prefectural_snapshot.damage_report}報`
+  : "熊本県公表";
+html = html.replace(shelterCardPattern, `$1${reportedShelterCount}$2${reportLabel} ${displayReference(needsAudit.prefectural_snapshot.as_of)}・地図JSON最終取得${fetchedAt}は${currentCount}施設${updatedLabel}$3`);
 
 // Report 52 is the 2026-09-03 14:00 prefectural snapshot. Keep the static note aligned with its canonical timestamp.
 html = html.replaceAll("9月2日14時・熊本県第52報", "9月3日14時・熊本県第52報");

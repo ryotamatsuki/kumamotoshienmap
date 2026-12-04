@@ -19,7 +19,7 @@
       "url": "https://www.pref.kumamoto.jp/uploaded/life/285806_922804_misc.pdf",
       "index_url": "https://www.pref.kumamoto.jp/soshiki/222/276831.html",
       "source_as_of": "2026-12-02T14:00:00+09:00",
-      "note": "全4ページを表示確認。p1日本語フォント欠落、p3表の合計・列を目視確認、p4罹災証明表を目視確認。人的被害435はp3の死亡・重症・中等症・軽症・分類未確定の合計。"
+      "note": "PDF全4ページを表示して確認。人的被害435人。死亡43人の内訳は災害起因死36人、災害関連死6人、災害と関連する可能性がある死亡1人。最後の1人は市町村別の42人とは別行で県計に含む。"
     },
     "recovery": {
       "publisher": "熊本県",
@@ -88,7 +88,9 @@
       "official_coordinates": 17,
       "unresolved": 0,
       "conflicts": 0,
-      "note": "GitHub Actionsの公開公式JSON直接取得と既存candidate validatorが成功。県報17か所と別時点・別定義のまま保持。canonical current-shelters.jsonへの採用・全派生表示同期は未実施。"
+      "note": "公式JSONを直接再取得し、GitHub Actions保存済みの17行と完全一致。作業ブランチのcurrent-shelters.jsonへ反映。第74報とは別時点・別定義。",
+      "independent_revalidation_at": "2026-12-04T11:30:27+09:00",
+      "independent_observation_matches_candidate": true
     }
   },
   "candidate": {
@@ -371,9 +373,8 @@
     "Institution CoverageおよびSource Mention Closure全パス未完了",
     "municipal/national旧名簿の全主体・各指標再裁定未完了",
     "ボランティア各主体の全数調査・募集フォーム容量未確認",
-    "Needs・Overview・幹部サマリー・Map・Timeline・PAGE_RECHECK_META等の生成同期未実施",
-    "全validator、Release Gate、自壊テスト、final-head CI未実施",
-    "Pages deployとDesktop/Mobile smoke未実施"
+    "Pages deployとDesktop/Mobile smoke未実施",
+    "全体ビルドは市町村・国の監査時点が旧時点のため停止。全体 validator、Release Gate 最終合格、final-head CI 未完了。"
   ],
   "release_policy": "canonical audit/ledgerではない。reference_atを更新せず、mainへのmerge・公開は全Gate合格まで禁止。",
   "additional_audit_path": "operations/drafts/sender-discovery-20261204-partial.json",
@@ -381,5 +382,16 @@
     "ehime_municipalities_searched": 20,
     "prefectures_searched": 47,
     "complete": false
-  }
+  },
+  "verified_damage_municipalities": "operations/drafts/kumamoto-municipal-damage-report-74.json",
+  "staged_needs_audit": "operations/audits/needs-kpi-source-recheck-20261204-1107.json",
+  "verified_surfaces": [
+    "Overview",
+    "Needs",
+    "Timeline",
+    "Map",
+    "幹部サマリーの県計・避難所",
+    "PAGE_RECHECK_METAの県計・避難所",
+    "source/public HTML"
+  ]
 }

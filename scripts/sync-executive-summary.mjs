@@ -76,7 +76,13 @@ if (!ehimeTotal || !ehimeCounterpart || !ehimeHealth || !ehimeDwat || !toiletTru
 
 const pageCheckedAt = national.reference_at;
 const majorAsOf = damage.as_of;
-const shelterAsOf = shelters.meta?.source_last_modified || shelters.meta?.fetched_at;
+const shelterUpdatedAt = shelters.meta?.source_last_modified;
+const shelterFetchedAt = shelters.meta?.fetched_at;
+const shelterAsOf = shelterUpdatedAt || shelterFetchedAt;
+const damageLabel = damage.damage_report ? `熊本県第${damage.damage_report}報` : "熊本県復旧・復興本部資料";
+const shelterTiming = shelterUpdatedAt
+  ? `公式データ更新${jst(shelterUpdatedAt)}、取得${jst(shelterFetchedAt)}`
+  : `取得${jst(shelterFetchedAt)}`;
 const currentCount = Number(shelters.meta?.current_count);
 const nationalCount = national.inventory?.audit_record_count ?? national.records?.length ?? 0;
 const nationalCurrent = national.summary?.CURRENT ?? 0;
@@ -87,7 +93,7 @@ const nationalUnknown = national.summary?.UNKNOWN ?? 0;
 const rows = [
   {
     section: "被害・支援", status: "差分あり",
-    current: `${mdhm(needsAudit.reference_at)}再確認：熊本県の最新公表県計は${mdhm(majorAsOf)}の復旧・復興本部参考資料`,
+    current: `${mdhm(needsAudit.reference_at)}再確認：${damageLabel}（${mdhm(majorAsOf)}）の県計`,
     previous: "9月10日14:00・熊本県第56報",
     difference: `避難者${damage.evacuees.toLocaleString("ja-JP")}人、避難所${damage.shelters}か所、人的被害${damage.human_damage}人、住家被害${damage.housing_damage.toLocaleString("ja-JP")}棟へ更新。`,
     source: prefSource.title || "熊本県 復旧・復興本部資料", url: prefSource.url,
@@ -101,14 +107,14 @@ const rows = [
   },
   {
     section: "避難所", status: "差分あり",
-    current: `熊本県${mdhm(majorAsOf)}資料：${damage.shelters}か所・避難者${damage.evacuees.toLocaleString("ja-JP")}人／地図JSON最終取得${currentCount}施設（${jst(shelterAsOf)}）`,
+    current: `熊本県${mdhm(majorAsOf)}資料：${damage.shelters}か所・避難者${damage.evacuees.toLocaleString("ja-JP")}人／地図JSON最終取得${currentCount}施設（${shelterTiming}）`,
     previous: "熊本県第56報・公式JSON前回取得",
-    difference: "県公表の最新避難所数を現況表示し、9月15日最終取得の地図JSONは参考レイヤとして時点・定義を分離。",
+    difference: "県の被害報と開設避難所の公式JSONは、それぞれの時点と定義で表示。",
     source: "熊本県復旧・復興本部／公式避難所JSON", url: prefSource.url,
   },
   {
     section: "支援ニーズ見通し", status: "差分あり",
-    current: `県全体は${mdhm(majorAsOf)}の熊本県参考資料へ更新。上水道断水は解消確認、災害廃棄物は${mdhm(needsAudit.waste?.source_as_of || needsAudit.sources.find(s=>s.source_id===needsAudit.waste?.source_id)?.source_as_of)}時点の処理継続を表示。`,
+    current: `県全体は${damageLabel}（${mdhm(majorAsOf)}）。上水道断水は解消確認。災害廃棄物は処理に向けた支援の継続を確認。`,
     previous: "8月時点の静的KPI",
     difference: "旧避難者・断水戸数・住家被害・仮置場数を現況表示から撤去し、一次情報リンクを付与。",
     source: "熊本県復旧・復興本部／環境省", url: prefSource.url,
@@ -136,9 +142,9 @@ const rows = [
   },
   {
     section: "地図・境界", status: "再確認",
-    current: `地図JSON最終取得${currentCount}施設・全件座標confirmed（${jst(shelterAsOf)}）。最新県公表は${damage.shelters}か所（${mdhm(majorAsOf)}）`,
+    current: `地図JSON最終取得${currentCount}施設・全件座標確認済み（${shelterTiming}）。最新県公表は${damage.shelters}か所（${mdhm(majorAsOf)}）`,
     previous: "前回JSON",
-    difference: "9月15日最終取得の地図JSONを最新県公表値と混同せず、参考レイヤとして分離。",
+    difference: "地図の開設施設と県資料の集計は、それぞれの時点と定義で表示。",
     source: "熊本県公式避難所JSON", url: shelters.meta?.source_url || "https://portal.bousai.pref.kumamoto.jp/data/shelter/shelter.json",
   },
   {

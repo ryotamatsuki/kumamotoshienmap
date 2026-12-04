@@ -1,0 +1,77 @@
+{
+  "schema_version": 2,
+  "repository": "ryotamatsuki/kumamotoshienmap",
+  "update_type": "timepoint_refresh",
+  "gate_phase": "pre_merge",
+  "update_id": "refresh-20261204-1107",
+  "release_id": "20261204-1107",
+  "reference_at": "2026-12-04T11:32:10+09:00",
+  "page_checked_at": null,
+  "base_main_sha": "4745a5342b2d2c08f37e84f8a86878809293cb67",
+  "expected_changed_files": [
+    "current-shelters.json",
+    "ehime_kumamoto_support_geocoded_shelters_20260802.html",
+    "operations/audits/needs-kpi-source-recheck-20261204-1107.json",
+    "operations/drafts/current-shelters-candidate-20261204.json",
+    "operations/drafts/kumamoto-municipal-damage-report-74.json",
+    "operations/drafts/sender-discovery-20261204-partial.json",
+    "operations/drafts/timepoint-20261204-preliminary.json",
+    "operations/ledgers/refresh-20261204-1107.json",
+    "public/dashboard.html",
+    "scripts/sync-current-overview-summary.mjs",
+    "scripts/sync-executive-summary.mjs",
+    "scripts/sync-needs-kpis.mjs"
+  ],
+  "sources": [
+    {
+      "source_id": "kumamoto-damage-report-74",
+      "publisher": "熊本県",
+      "title": "被害情報 第74報",
+      "url": "https://www.pref.kumamoto.jp/uploaded/life/285806_922804_misc.pdf",
+      "source_as_of": "2026-12-02T14:00:00+09:00",
+      "checked_at": "2026-12-04T11:32:10+09:00",
+      "notes": "PDF全4ページを表示して確認。人的被害435人。死亡43人の内訳は災害起因死36人、災害関連死6人、災害と関連する可能性がある死亡1人。最後の1人は市町村別の42人とは別行で県計に含む。"
+    },
+    {
+      "source_id": "kumamoto-shelter-20261204",
+      "publisher": "熊本県 防災情報ポータル",
+      "url": "https://portal.bousai.pref.kumamoto.jp/data/shelter/shelter.json",
+      "source_updated_at": "2026-12-04T08:40:40+09:00",
+      "fetched_at": "2026-12-04T11:30:27+09:00",
+      "checked_at": "2026-12-04T11:30:27+09:00"
+    }
+  ],
+  "coverage": {
+    "current_shelters": {
+      "current_count": 17,
+      "unresolved": 0,
+      "conflicts": 0
+    },
+    "municipal_support": "pending",
+    "national_support": "pending",
+    "production_verification": {
+      "pages_deploy": "pending",
+      "desktop_smoke": "pending",
+      "mobile_smoke": "pending"
+    }
+  },
+  "snapshots": {
+    "damage_report": 74,
+    "damage_source_as_of": "2026-12-02T14:00:00+09:00",
+    "evacuees": 722,
+    "human_damage": 435,
+    "housing_damage": 100357,
+    "reported_shelters": 17
+  },
+  "blocking_unresolved": [
+    "熊本県内45市町村の支援・受援状況個別監査未完了（第74報の市町別被害表確認のみ）",
+    "愛媛20市町の個別検索は実施済み。全支援分野・直接一次情報の精査と最終裁定は未完了",
+    "全国47都道府県の初期個別検索を実施済み。横断資料全件精読・全支援分野・全sender裁定未完了",
+    "Institution CoverageおよびSource Mention Closure全パス未完了",
+    "municipal/national旧名簿の全主体・各指標再裁定未完了",
+    "ボランティア各主体の全数調査・募集フォーム容量未確認",
+    "Pages deployとDesktop/Mobile smoke未実施",
+    "全体ビルドは市町村・国の監査時点が旧時点のため停止。全体 validator、Release Gate 最終合格、final-head CI 未完了。"
+  ],
+  "accepted_unresolved": []
+}
