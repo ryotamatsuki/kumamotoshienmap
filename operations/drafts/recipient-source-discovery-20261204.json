@@ -1,0 +1,1089 @@
+{
+  "status": "INITIAL_SOURCE_DISCOVERY",
+  "primary_directory": "https://www.pref.kumamoto.jp/soshiki/1/177925.html",
+  "scope": "熊本県内45市町村の公式入口・地震関連候補。候補URL発見は最新実働や支援の裁定を意味しない。",
+  "entries": [
+    {
+      "entity": "熊本市",
+      "official_homepage": "http://www.city.kumamoto.jp/",
+      "checked_at": "2026-12-04T11:37:38+09:00",
+      "query": "熊本市 公式 令和8年熊本地震 受援 生活再建 仮設住宅 支援 災害ボランティア 2026 11月 12月",
+      "scope": "市町村の公式サイトと個別検索の候補抽出",
+      "adjudication": "PENDING",
+      "homepage_http_status": 200,
+      "candidate_pages": [
+        {
+          "title": "【令和8年熊本地震】被災者支援制度 （冊子）をご利用ください",
+          "url": "https://www.city.kumamoto.jp/kiji00372110/index.html",
+          "found_via": "official_homepage"
+        },
+        {
+          "title": "令和8年熊本地震に関する市民アンケート調査結果",
+          "url": "https://www.city.kumamoto.jp/kiji00372846/index.html",
+          "found_via": "official_homepage"
+        },
+        {
+          "title": "【令和8年熊本地震】熊本市から他市町村へ避難されている皆様へ",
+          "url": "https://www.city.kumamoto.jp/kiji00372342/index.html",
+          "found_via": "official_homepage"
+        },
+        {
+          "title": "【令和8年熊本地震】 総合相談窓口について",
+          "url": "https://www.city.kumamoto.jp/kiji00372590/index.html",
+          "found_via": "official_homepage"
+        },
+        {
+          "title": "令和8年熊本地震に係る義援金および寄附金の受付について",
+          "url": "https://www.city.kumamoto.jp/kiji00372166/index.html",
+          "found_via": "official_homepage"
+        },
+        {
+          "title": "令和8年熊本地震に関するお知らせ",
+          "url": "https://www.city.kumamoto.jp/list04670.html",
+          "found_via": "official_homepage"
+        },
+        {
+          "title": "〖令和8年熊本地震〗被災者支援制度 （冊子）をご利用ください / 熊本市公式サイト",
+          "url": "https://www.city.kumamoto.jp/kiji00372110/",
+          "found_via": "individual_search"
+        },
+        {
+          "title": "令和8年(2026年)熊本地震受灾者支援制度／令和8年熊本地震被災者支援制度 / 熊本市公式サイト",
+          "url": "https://www.city.kumamoto.jp/kiji00372515/index.html",
+          "found_via": "individual_search"
+        },
+        {
+          "title": "令和8年熊本地震に係る被災者生活再建支援金について / 防災サイトTOP / 熊本市公式サイト",
+          "url": "https://www.city.kumamoto.jp/bousai/kiji00372460/",
+          "found_via": "individual_search"
+        },
+        {
+          "title": "令和8年(2026年）熊本地震受災民眾支援制度／令和8年熊本地震被災者支援制度 / 熊本市公式サイト",
+          "url": "https://www.city.kumamoto.jp/kiji00372248/",
+          "found_via": "individual_search"
+        }
+      ]
+    },
+    {
+      "entity": "宇土市",
+      "official_homepage": "https://www.city.uto.lg.jp/",
+      "checked_at": "2026-12-04T11:37:38+09:00",
+      "query": "宇土市 公式 令和8年熊本地震 受援 生活再建 仮設住宅 支援 災害ボランティア 2026 11月 12月",
+      "scope": "市町村の公式サイトと個別検索の候補抽出",
+      "adjudication": "PENDING",
+      "homepage_http_status": 200,
+      "candidate_pages": [
+        {
+          "title": "令和８年熊本地震義援金（重傷者）の申請受付について",
+          "url": "https://www.city.uto.lg.jp/article/view/1307/17571.html",
+          "found_via": "official_homepage"
+        },
+        {
+          "title": "令和8年熊本地震 震災復興本部会議",
+          "url": "https://www.city.uto.lg.jp/article/view/1310/17418.html",
+          "found_via": "official_homepage"
+        },
+        {
+          "title": "令和8年熊本地震で被災した家屋等の解体・撤去（公費解体）の申請受付について",
+          "url": "https://www.city.uto.lg.jp/article/view/1307/16892.html",
+          "found_via": "official_homepage"
+        },
+        {
+          "title": "令和８年熊本地震に係る義援金、寄附金、ふるさと納税、企業版ふるさと納税を受け付けます",
+          "url": "https://www.city.uto.lg.jp/article/view/1310/16359.html",
+          "found_via": "official_homepage"
+        },
+        {
+          "title": "り災証明書を申請する",
+          "url": "https://www.city.uto.lg.jp/article/view/1229/1368.html",
+          "found_via": "official_homepage"
+        },
+        {
+          "title": "1 令和８年熊本地震における住家及び非住家の『り災証明書』について 2026年09月01日",
+          "url": "https://www.city.uto.lg.jp/article/view/1014/16416.html",
+          "found_via": "official_homepage"
+        },
+        {
+          "title": "令和８年熊本地震義援金（重傷者）の申請受付について",
+          "url": "https://www.city.uto.lg.jp/article/view/1018/17571.html",
+          "found_via": "official_homepage"
+        },
+        {
+          "title": "令和8年熊本地震で被災された農業者の皆様へ",
+          "url": "https://www.city.uto.lg.jp/article/view/1243/16865.html",
+          "found_via": "official_homepage"
+        }
+      ]
+    },
+    {
+      "entity": "宇城市",
+      "official_homepage": "http://www.city.uki.kumamoto.jp/",
+      "checked_at": "2026-12-04T11:37:38+09:00",
+      "query": "宇城市 公式 令和8年熊本地震 受援 生活再建 仮設住宅 支援 災害ボランティア 2026 11月 12月",
+      "scope": "市町村の公式サイトと個別検索の候補抽出",
+      "adjudication": "PENDING",
+      "homepage_http_status": 200,
+      "candidate_pages": [
+        {
+          "title": "2026年12月4日 令和8年熊本地震 関連情報 （12月4日8時00分更新）",
+          "url": "http://www.city.uki.kumamoto.jp/toppage/kinkyu/2606699",
+          "found_via": "official_homepage"
+        },
+        {
+          "title": "被災者支援総合窓口・サポートダイヤルを設置しています / 宇城市",
+          "url": "https://www.city.uki.kumamoto.jp/toppage/kinkyu/2663968",
+          "found_via": "individual_search"
+        },
+        {
+          "title": "令和8年熊本地震に係る被災者生活再建支援金のご案内 / 宇城市",
+          "url": "https://www.city.uki.kumamoto.jp/toppage/important/2620992",
+          "found_via": "individual_search"
+        },
+        {
+          "title": "被災者支援制度の概要を更新しました / 宇城市",
+          "url": "https://www.city.uki.kumamoto.jp/kurashi/bosaiinfo/earthquake/2624365",
+          "found_via": "individual_search"
+        },
+        {
+          "title": "宇城市地域支え合いセンターにご相談ください（令和8年熊本地震） / 宇城市",
+          "url": "https://www.city.uki.kumamoto.jp/kurashi/bosaiinfo/sonota_bousai/2647425",
+          "found_via": "individual_search"
+        },
+        {
+          "title": "宇城市地域支え合いセンターにご相談ください（令和８年熊本地震） / 宇城市",
+          "url": "https://www.city.uki.kumamoto.jp/toppage/important/2647425",
+          "found_via": "individual_search"
+        },
+        {
+          "title": "令和8年熊本地震に係る建設型応急住宅について / 宇城市",
+          "url": "https://www.city.uki.kumamoto.jp/toppage/important/2628356",
+          "found_via": "individual_search"
+        }
+      ]
+    },
+    {
+      "entity": "美里町",
+      "official_homepage": "http://www.town.kumamoto-misato.lg.jp/",
+      "checked_at": "2026-12-04T11:37:38+09:00",
+      "query": "美里町 公式 令和8年熊本地震 受援 生活再建 仮設住宅 支援 災害ボランティア 2026 11月 12月",
+      "scope": "市町村の公式サイトと個別検索の候補抽出",
+      "adjudication": "PENDING",
+      "homepage_http_status": 200,
+      "candidate_pages": [
+        {
+          "title": "令和8年熊本地震（7月28日発生）に関する情報（12月1日16時更新）",
+          "url": "https://www.town.kumamoto-misato.lg.jp/kurashi_tetsuzuki/gou-saigai_1/index.html",
+          "found_via": "official_homepage"
+        },
+        {
+          "title": "令和8年熊本地震に伴う応急仮設住宅について／熊本県美里町公式ウェブサイト",
+          "url": "https://www.town.kumamoto-misato.lg.jp/soshiki/fukushi/3917.html",
+          "found_via": "individual_search"
+        },
+        {
+          "title": "令和8年熊本地震に係る災害義援金の配分についてのお知らせ／熊本県美里町公式ウェブサイト",
+          "url": "https://www.town.kumamoto-misato.lg.jp/soshiki/fukushi/4039.html",
+          "found_via": "individual_search"
+        },
+        {
+          "title": "令和8年熊本地震に伴う住宅の緊急修理について／熊本県美里町公式ウェブサイト",
+          "url": "https://www.town.kumamoto-misato.lg.jp/soshiki/fukushi/3914.html",
+          "found_via": "individual_search"
+        },
+        {
+          "title": "令和8年熊本地震に伴う災害援護資金の貸付制度について／熊本県美里町公式ウェブサイト",
+          "url": "https://www.town.kumamoto-misato.lg.jp/soshiki/fukushi/3981.html",
+          "found_via": "individual_search"
+        },
+        {
+          "title": "令和8年熊本地震に係る義援金の募集について／熊本県美里町公式ウェブサイト",
+          "url": "https://www.town.kumamoto-misato.lg.jp/soshiki/kaike/1/4/3908.html",
+          "found_via": "individual_search"
+        },
+        {
+          "title": "令和8年度熊本地震に伴う町内体育施設の利用状況について／熊本県美里町公式ウェブサイト",
+          "url": "https://www.town.kumamoto-misato.lg.jp/soshiki/shakaikyoiku/1/7/2/4006.html",
+          "found_via": "individual_search"
+        }
+      ]
+    },
+    {
+      "entity": "荒尾市",
+      "official_homepage": "http://www.city.arao.lg.jp/",
+      "checked_at": "2026-12-04T11:37:38+09:00",
+      "query": "荒尾市 公式 令和8年熊本地震 受援 生活再建 仮設住宅 支援 災害ボランティア 2026 11月 12月",
+      "scope": "市町村の公式サイトと個別検索の候補抽出",
+      "adjudication": "PENDING",
+      "homepage_http_status": 200,
+      "candidate_pages": [
+        {
+          "title": "熊本地震で被災した家屋等の解体・撤去について",
+          "url": "https://www.city.arao.lg.jp/0/13575.html",
+          "found_via": "official_homepage"
+        },
+        {
+          "title": "令和8年熊本地震における被災地支援 - 荒尾市",
+          "url": "https://www.city.arao.lg.jp/0/13326.html",
+          "found_via": "individual_search"
+        }
+      ]
+    },
+    {
+      "entity": "玉名市",
+      "official_homepage": "http://www.city.tamana.lg.jp/",
+      "checked_at": "2026-12-04T11:37:38+09:00",
+      "query": "玉名市 公式 令和8年熊本地震 受援 生活再建 仮設住宅 支援 災害ボランティア 2026 11月 12月",
+      "scope": "市町村の公式サイトと個別検索の候補抽出",
+      "adjudication": "PENDING",
+      "homepage_http_status": 200,
+      "candidate_pages": [
+        {
+          "title": "被災者生活再建支援金について(令和8年熊本地震)｜玉名市",
+          "url": "https://www.city.tamana.lg.jp/q/aview/1/36892.html",
+          "found_via": "individual_search"
+        },
+        {
+          "title": "令和8年熊本地震の被災者への市営住宅の一時提供について｜玉名市",
+          "url": "https://www.city.tamana.lg.jp/q/aview/55/36822.html",
+          "found_via": "individual_search"
+        },
+        {
+          "title": "令和8年熊本地震による災害援護資金の貸付について｜玉名市",
+          "url": "https://www.city.tamana.lg.jp/q/aview/1/37052.html",
+          "found_via": "individual_search"
+        },
+        {
+          "title": "令和8年熊本地震に係る災害義援金箱の設置について｜玉名市",
+          "url": "https://www.city.tamana.lg.jp/q/aview/355/36882.html",
+          "found_via": "individual_search"
+        },
+        {
+          "title": "令和8年熊本地震に伴う行政情報・お知らせ〖9月16日午前10時10分更新〗｜玉名市",
+          "url": "https://www.city.tamana.lg.jp/q/aview/102/36666.html",
+          "found_via": "individual_search"
+        }
+      ]
+    },
+    {
+      "entity": "玉東町",
+      "official_homepage": "http://www.town.gyokuto.kumamoto.jp/",
+      "checked_at": "2026-12-04T11:37:38+09:00",
+      "query": "玉東町 公式 令和8年熊本地震 受援 生活再建 仮設住宅 支援 災害ボランティア 2026 11月 12月",
+      "scope": "市町村の公式サイトと個別検索の候補抽出",
+      "adjudication": "PENDING",
+      "homepage_http_status": 200,
+      "candidate_pages": [
+        {
+          "title": "令和8年熊本地震 被災市町任期付職員合同採用試験のお知らせ",
+          "url": "https://www.town.gyokuto.kumamoto.jp/kiji0031936/index.html",
+          "found_via": "official_homepage"
+        },
+        {
+          "title": "令和8年熊本地震に関する県民アンケートへのご協力について",
+          "url": "https://www.town.gyokuto.kumamoto.jp/kiji0031934/index.html",
+          "found_via": "official_homepage"
+        }
+      ]
+    },
+    {
+      "entity": "南関町",
+      "official_homepage": "http://www.town.nankan.lg.jp/",
+      "checked_at": "2026-12-04T11:37:38+09:00",
+      "query": "南関町 公式 令和8年熊本地震 受援 生活再建 仮設住宅 支援 災害ボランティア 2026 11月 12月",
+      "scope": "市町村の公式サイトと個別検索の候補抽出",
+      "adjudication": "PENDING",
+      "homepage_http_status": 200,
+      "candidate_pages": []
+    },
+    {
+      "entity": "長洲町",
+      "official_homepage": "http://www.town.nagasu.lg.jp/",
+      "checked_at": "2026-12-04T11:37:38+09:00",
+      "query": "長洲町 公式 令和8年熊本地震 受援 生活再建 仮設住宅 支援 災害ボランティア 2026 11月 12月",
+      "scope": "市町村の公式サイトと個別検索の候補抽出",
+      "adjudication": "PENDING",
+      "homepage_http_status": 200,
+      "candidate_pages": []
+    },
+    {
+      "entity": "和水町",
+      "official_homepage": "http://www.town.nagomi.lg.jp/",
+      "checked_at": "2026-12-04T11:37:39+09:00",
+      "query": "和水町 公式 令和8年熊本地震 受援 生活再建 仮設住宅 支援 災害ボランティア 2026 11月 12月",
+      "scope": "市町村の公式サイトと個別検索の候補抽出",
+      "adjudication": "PENDING",
+      "homepage_http_status": 200,
+      "candidate_pages": []
+    },
+    {
+      "entity": "山鹿市",
+      "official_homepage": "https://www.city.yamaga.kumamoto.jp/",
+      "checked_at": "2026-12-04T11:37:39+09:00",
+      "query": "山鹿市 公式 令和8年熊本地震 受援 生活再建 仮設住宅 支援 災害ボランティア 2026 11月 12月",
+      "scope": "市町村の公式サイトと個別検索の候補抽出",
+      "adjudication": "PENDING",
+      "homepage_http_status": 200,
+      "candidate_pages": [
+        {
+          "title": "「令和８年熊本地震」により住宅被害を受けた方へ（住宅の応急修理制度）",
+          "url": "https://www.city.yamaga.kumamoto.jp/kiji0033163/index.html",
+          "found_via": "official_homepage"
+        },
+        {
+          "title": "令和8年熊本地震（7月28日発生）に関する情報",
+          "url": "https://www.city.yamaga.kumamoto.jp/kiji0033159/index.html",
+          "found_via": "official_homepage"
+        },
+        {
+          "title": "「令和８年熊本地震災害義援金」の受付",
+          "url": "https://www.city.yamaga.kumamoto.jp/kiji0033145/index.html",
+          "found_via": "official_homepage"
+        },
+        {
+          "title": "令和８年熊本地震により被災された方への市営住宅の無償提供 及び 住まいの支援制度紹介 について",
+          "url": "https://www.city.yamaga.kumamoto.jp/kiji0031784/index.html",
+          "found_via": "official_homepage"
+        },
+        {
+          "title": "「令和８年熊本地震」により住宅被害を受けた方へ（井戸等の応急修理制度）",
+          "url": "https://www.city.yamaga.kumamoto.jp/kiji0033232/index.html",
+          "found_via": "official_homepage"
+        },
+        {
+          "title": "令和８年熊本地震で被災された方への無料入浴サービスについて",
+          "url": "https://www.city.yamaga.kumamoto.jp/kiji0033198/index.html",
+          "found_via": "official_homepage"
+        },
+        {
+          "title": "令和8年熊本地震（7月28日発生）に関する情報 / 山鹿市",
+          "url": "https://www.city.yamaga.kumamoto.jp/kiji0033159/",
+          "found_via": "individual_search"
+        },
+        {
+          "title": "「令和８年熊本地震」により住宅被害を受けた方への支援金（支援金の受給には申請が必要です） / 防災サイト / 山鹿市",
+          "url": "https://www.city.yamaga.kumamoto.jp/bousai/kiji0033172/index.html",
+          "found_via": "individual_search"
+        },
+        {
+          "title": "令和８年熊本地震における支援の状況について / 防災サイト / 山鹿市",
+          "url": "https://www.city.yamaga.kumamoto.jp/bousai/kiji0033160/index.html",
+          "found_via": "individual_search"
+        },
+        {
+          "title": "令和８年熊本地震により被災された方への市営住宅の無償提供　及び　住まいの支援制度紹介　について / 防災サイト / 山鹿市",
+          "url": "https://www.city.yamaga.kumamoto.jp/bousai/kiji0031784/index.html",
+          "found_via": "individual_search"
+        }
+      ]
+    },
+    {
+      "entity": "菊池市",
+      "official_homepage": "http://www.city.kikuchi.lg.jp/",
+      "checked_at": "2026-12-04T11:37:39+09:00",
+      "query": "菊池市 公式 令和8年熊本地震 受援 生活再建 仮設住宅 支援 災害ボランティア 2026 11月 12月",
+      "scope": "市町村の公式サイトと個別検索の候補抽出",
+      "adjudication": "PENDING",
+      "homepage_http_status": 200,
+      "candidate_pages": [
+        {
+          "title": "災害復旧に関する各種支援制度",
+          "url": "https://www.city.kikuchi.lg.jp/article/list/1044.html",
+          "found_via": "official_homepage"
+        }
+      ]
+    },
+    {
+      "entity": "合志市",
+      "official_homepage": "http://www.city.koshi.lg.jp/",
+      "checked_at": "2026-12-04T11:37:39+09:00",
+      "query": "合志市 公式 令和8年熊本地震 受援 生活再建 仮設住宅 支援 災害ボランティア 2026 11月 12月",
+      "scope": "市町村の公式サイトと個別検索の候補抽出",
+      "adjudication": "PENDING",
+      "homepage_http_status": 200,
+      "candidate_pages": [
+        {
+          "title": "「罹災証明書」「被災証明書」の申請を受け付けています",
+          "url": "https://www.city.koshi.lg.jp/kinkyu.html#kid231",
+          "found_via": "official_homepage"
+        },
+        {
+          "title": "【令和8年熊本地震】令和8年熊本地震義援金の配分について",
+          "url": "https://www.city.koshi.lg.jp/kiji00325854/index.html",
+          "found_via": "official_homepage"
+        },
+        {
+          "title": "〖令和8年熊本地震〗経済的な支援のご案内 / 合志市ホームページ",
+          "url": "https://www.city.koshi.lg.jp/kiji00325760/index.html",
+          "found_via": "individual_search"
+        },
+        {
+          "title": "〖令和8年熊本地震〗被災者生活再建支援金について / 防災サイト / 合志市ホームページ",
+          "url": "https://www.city.koshi.lg.jp/bousai/kiji00325718/index.html",
+          "found_via": "individual_search"
+        },
+        {
+          "title": "〖令和8年熊本地震〗被災した住宅の応急修理について / 防災サイト / 合志市ホームページ",
+          "url": "https://www.city.koshi.lg.jp/bousai/kiji00325685/index.html",
+          "found_via": "individual_search"
+        }
+      ]
+    },
+    {
+      "entity": "大津町",
+      "official_homepage": "http://www.town.ozu.kumamoto.jp/",
+      "checked_at": "2026-12-04T11:37:39+09:00",
+      "query": "大津町 公式 令和8年熊本地震 受援 生活再建 仮設住宅 支援 災害ボランティア 2026 11月 12月",
+      "scope": "市町村の公式サイトと個別検索の候補抽出",
+      "adjudication": "PENDING",
+      "homepage_http_status": 200,
+      "candidate_pages": [
+        {
+          "title": "熊本地震",
+          "url": "https://www.town.ozu.kumamoto.jp/site/bousai/2565.html",
+          "found_via": "official_homepage"
+        },
+        {
+          "title": "令和８年熊本地震に関する県民アンケートについて",
+          "url": "https://www.town.ozu.kumamoto.jp/site/bousai/28302.html",
+          "found_via": "official_homepage"
+        },
+        {
+          "title": "〖令和8年熊本地震〗被災者生活再建支援金について - 大津町ホームページ（福祉課）",
+          "url": "https://www.town.ozu.kumamoto.jp/page/26972.html",
+          "found_via": "individual_search"
+        }
+      ]
+    },
+    {
+      "entity": "菊陽町",
+      "official_homepage": "http://www.town.kikuyo.lg.jp/",
+      "checked_at": "2026-12-04T11:37:43+09:00",
+      "query": "菊陽町 公式 令和8年熊本地震 受援 生活再建 仮設住宅 支援 災害ボランティア 2026 11月 12月",
+      "scope": "市町村の公式サイトと個別検索の候補抽出",
+      "adjudication": "PENDING",
+      "homepage_http_status": 200,
+      "candidate_pages": [
+        {
+          "title": "熊本地震",
+          "url": "https://www.town.kikuyo.lg.jp/list00114.html",
+          "found_via": "official_homepage"
+        },
+        {
+          "title": "令和8年熊本地震に係る罹災証明等受付の終了について",
+          "url": "https://www.town.kikuyo.lg.jp/kiji0035887/index.html",
+          "found_via": "official_homepage"
+        },
+        {
+          "title": "令和8年熊本地震災害義援金の配分について",
+          "url": "https://www.town.kikuyo.lg.jp/kiji0035802/index.html",
+          "found_via": "official_homepage"
+        },
+        {
+          "title": "令和8年熊本地震に係る被災者生活再建支援制度 / 菊陽町",
+          "url": "https://www.town.kikuyo.lg.jp/kiji0035840/index.html",
+          "found_via": "individual_search"
+        },
+        {
+          "title": "令和8年熊本地震関連情報 / 防災・災害情報 / 菊陽町",
+          "url": "https://www.town.kikuyo.lg.jp/bousai/list00733.html",
+          "found_via": "individual_search"
+        },
+        {
+          "title": "令和8年熊本地震で被災した人へ経済的な支援についてのご案内です。 / 防災・災害情報 / 菊陽町",
+          "url": "https://www.town.kikuyo.lg.jp/bousai/kiji0035671/index.html",
+          "found_via": "individual_search"
+        },
+        {
+          "title": "令和8年熊本地震で被災した人へ経済的な支援についてのご案内です。 / 菊陽町",
+          "url": "https://www.town.kikuyo.lg.jp/kiji0035671/index.html",
+          "found_via": "individual_search"
+        },
+        {
+          "title": "令和8年熊本地震に係る被災者生活再建支援制度 / 防災・災害情報 / 菊陽町",
+          "url": "https://www.town.kikuyo.lg.jp/bousai/kiji0035840/index.html",
+          "found_via": "individual_search"
+        }
+      ]
+    },
+    {
+      "entity": "阿蘇市",
+      "official_homepage": "http://www.city.aso.kumamoto.jp/",
+      "checked_at": "2026-12-04T11:37:45+09:00",
+      "query": "阿蘇市 公式 令和8年熊本地震 受援 生活再建 仮設住宅 支援 災害ボランティア 2026 11月 12月",
+      "scope": "市町村の公式サイトと個別検索の候補抽出",
+      "adjudication": "PENDING",
+      "homepage_http_status": 200,
+      "candidate_pages": [
+        {
+          "title": "令和8年熊本地震に係る被災地支援について",
+          "url": "https://www.city.aso.kumamoto.jp/2026/08/10/%e4%bb%a4%e5%92%8c8%e5%b9%b4%e7%86%8a%e6%9c%ac%e5%9c%b0%e9%9c%87%e3%81%ab%e4%bf%82%e3%82%8b%e8%a2%ab%e7%81%bd%e5%9c%b0%e6%94%af%e6%8f%b4%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6/",
+          "found_via": "official_homepage"
+        },
+        {
+          "title": "令和8年熊本地震に係る被災地支援について – 阿蘇市ホームページ",
+          "url": "https://www.city.aso.kumamoto.jp/2026/08/10/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E7%86%8A%E6%9C%AC%E5%9C%B0%E9%9C%87%E3%81%AB%E4%BF%82%E3%82%8B%E8%A2%AB%E7%81%BD%E5%9C%B0%E6%94%AF%E6%8F%B4%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6/",
+          "found_via": "individual_search"
+        }
+      ]
+    },
+    {
+      "entity": "南小国町",
+      "official_homepage": "https://www.town.minamioguni.lg.jp/top.html",
+      "checked_at": "2026-12-04T11:37:45+09:00",
+      "query": "南小国町 公式 令和8年熊本地震 受援 生活再建 仮設住宅 支援 災害ボランティア 2026 11月 12月",
+      "scope": "市町村の公式サイトと個別検索の候補抽出",
+      "adjudication": "PENDING",
+      "homepage_http_status": 200,
+      "candidate_pages": [
+        {
+          "title": "災害復旧",
+          "url": "https://www.town.minamioguni.lg.jp/gyousei/saiga-fukyu/",
+          "found_via": "official_homepage"
+        },
+        {
+          "title": "令和８年熊本地震に伴う雇用調整助成金の特例措置について",
+          "url": "https://www.town.minamioguni.lg.jp/news/2026/2943.html",
+          "found_via": "official_homepage"
+        }
+      ]
+    },
+    {
+      "entity": "小国町",
+      "official_homepage": "http://www.town.kumamoto-oguni.lg.jp/",
+      "checked_at": "2026-12-04T11:37:48+09:00",
+      "query": "小国町 公式 令和8年熊本地震 受援 生活再建 仮設住宅 支援 災害ボランティア 2026 11月 12月",
+      "scope": "市町村の公式サイトと個別検索の候補抽出",
+      "adjudication": "PENDING",
+      "homepage_http_status": 200,
+      "candidate_pages": []
+    },
+    {
+      "entity": "産山村",
+      "official_homepage": "http://www.ubuyama-v.jp/",
+      "checked_at": "2026-12-04T11:37:49+09:00",
+      "query": "産山村 公式 令和8年熊本地震 受援 生活再建 仮設住宅 支援 災害ボランティア 2026 11月 12月",
+      "scope": "市町村の公式サイトと個別検索の候補抽出",
+      "adjudication": "PENDING",
+      "homepage_http_status": 200,
+      "candidate_pages": []
+    },
+    {
+      "entity": "高森町",
+      "official_homepage": "https://www.town.kumamoto-takamori.lg.jp/",
+      "checked_at": "2026-12-04T11:37:49+09:00",
+      "query": "高森町 公式 令和8年熊本地震 受援 生活再建 仮設住宅 支援 災害ボランティア 2026 11月 12月",
+      "scope": "市町村の公式サイトと個別検索の候補抽出",
+      "adjudication": "PENDING",
+      "homepage_http_status": 200,
+      "candidate_pages": []
+    },
+    {
+      "entity": "西原村",
+      "official_homepage": "http://www.vill.nishihara.kumamoto.jp/",
+      "checked_at": "2026-12-04T11:37:49+09:00",
+      "query": "西原村 公式 令和8年熊本地震 受援 生活再建 仮設住宅 支援 災害ボランティア 2026 11月 12月",
+      "scope": "市町村の公式サイトと個別検索の候補抽出",
+      "adjudication": "PENDING",
+      "homepage_http_status": 200,
+      "candidate_pages": []
+    },
+    {
+      "entity": "南阿蘇村",
+      "official_homepage": "http://www.vill.minamiaso.lg.jp/",
+      "checked_at": "2026-12-04T11:37:49+09:00",
+      "query": "南阿蘇村 公式 令和8年熊本地震 受援 生活再建 仮設住宅 支援 災害ボランティア 2026 11月 12月",
+      "scope": "市町村の公式サイトと個別検索の候補抽出",
+      "adjudication": "PENDING",
+      "homepage_http_status": 200,
+      "candidate_pages": []
+    },
+    {
+      "entity": "御船町",
+      "official_homepage": "http://www.town.mifune.kumamoto.jp/default.aspx",
+      "checked_at": "2026-12-04T11:37:49+09:00",
+      "query": "御船町 公式 令和8年熊本地震 受援 生活再建 仮設住宅 支援 災害ボランティア 2026 11月 12月",
+      "scope": "市町村の公式サイトと個別検索の候補抽出",
+      "adjudication": "PENDING",
+      "homepage_http_status": 200,
+      "candidate_pages": [
+        {
+          "title": "【12月25日受付終了】罹災証明書申請（二次調査）について",
+          "url": "https://www.town.mifune.kumamoto.jp/page9544.html?type=top",
+          "found_via": "official_homepage"
+        },
+        {
+          "title": "【令和10年1月27日まで延長】 ＜令和8年熊本地震＞ 災害救助法 「住家の応急修理」制度の御案内",
+          "url": "https://www.town.mifune.kumamoto.jp/page9373.html?type=top",
+          "found_via": "official_homepage"
+        },
+        {
+          "title": "御船町地域支え合いセンターを開設しました / 御船町",
+          "url": "https://www.town.mifune.kumamoto.jp/page9525.html",
+          "found_via": "individual_search"
+        },
+        {
+          "title": "令和8年熊本地震に係る賃貸型応急住宅（みなし仮設住宅）のお知らせ / 御船町",
+          "url": "https://www.town.mifune.kumamoto.jp/page9394.html",
+          "found_via": "individual_search"
+        }
+      ]
+    },
+    {
+      "entity": "嘉島町",
+      "official_homepage": "https://www.town.kumamoto-kashima.lg.jp/",
+      "checked_at": "2026-12-04T11:37:50+09:00",
+      "query": "嘉島町 公式 令和8年熊本地震 受援 生活再建 仮設住宅 支援 災害ボランティア 2026 11月 12月",
+      "scope": "市町村の公式サイトと個別検索の候補抽出",
+      "adjudication": "PENDING",
+      "homepage_http_status": 200,
+      "candidate_pages": [
+        {
+          "title": "令和8年熊本地震に関する情報 - 重要なお知らせ｜嘉島町",
+          "url": "https://www.town.kumamoto-kashima.lg.jp/q/aview/55/6035.html",
+          "found_via": "individual_search"
+        },
+        {
+          "title": "令和8年熊本地震に係る被災者生活再建支援金のご案内 - 総務課｜嘉島町",
+          "url": "https://www.town.kumamoto-kashima.lg.jp/q/aview/123/6151.html",
+          "found_via": "individual_search"
+        },
+        {
+          "title": "「令和8年熊本地震」における災害救助法に基づく住宅の緊急修理・応急修理の支援について - トピックス｜嘉島町",
+          "url": "https://www.town.kumamoto-kashima.lg.jp/q/aview/1/6047.html",
+          "found_via": "individual_search"
+        }
+      ]
+    },
+    {
+      "entity": "益城町",
+      "official_homepage": "http://www.town.mashiki.lg.jp/",
+      "checked_at": "2026-12-04T11:37:50+09:00",
+      "query": "益城町 公式 令和8年熊本地震 受援 生活再建 仮設住宅 支援 災害ボランティア 2026 11月 12月",
+      "scope": "市町村の公式サイトと個別検索の候補抽出",
+      "adjudication": "PENDING",
+      "homepage_http_status": 200,
+      "candidate_pages": [
+        {
+          "title": "熊本地震",
+          "url": "https://www.town.mashiki.lg.jp/list00538.html",
+          "found_via": "official_homepage"
+        },
+        {
+          "title": "令和８年熊本地震",
+          "url": "https://www.town.mashiki.lg.jp/list01385.html",
+          "found_via": "official_homepage"
+        },
+        {
+          "title": "介護保険料の減免【令和8年熊本地震】",
+          "url": "https://www.town.mashiki.lg.jp/kiji0038276/index.html",
+          "found_via": "official_homepage"
+        },
+        {
+          "title": "義援金（受け入れ）の受け付けを終了しました【令和８年熊本地震】",
+          "url": "https://www.town.mashiki.lg.jp/kiji0038293/index.html",
+          "found_via": "official_homepage"
+        },
+        {
+          "title": "「10年－NEW STARTING LINE－」熊本地震10年ショートムービー",
+          "url": "https://www.town.mashiki.lg.jp/kiji0037908/index.html",
+          "found_via": "official_homepage"
+        },
+        {
+          "title": "被災者支援メニュー（冊子）をご利用ください〖令和8年熊本地震〗 / 益城町",
+          "url": "https://www.town.mashiki.lg.jp/kiji0038112/index.html",
+          "found_via": "individual_search"
+        },
+        {
+          "title": "災害ボランティアセンターについて〖令和8年熊本地震〗 / 益城町",
+          "url": "https://www.town.mashiki.lg.jp/kiji0038077/",
+          "found_via": "individual_search"
+        },
+        {
+          "title": "益城町災害援護資金の貸し付け〖令和８年熊本地震〗 / 益城町",
+          "url": "https://www.town.mashiki.lg.jp/kiji0038180/index.html",
+          "found_via": "individual_search"
+        },
+        {
+          "title": "（令和１０年１月２７日まで延長）被災した住宅の「応急修理」の支援について〖令和8年熊本地震〗 / 益城町",
+          "url": "https://www.town.mashiki.lg.jp/kiji0038084/",
+          "found_via": "individual_search"
+        }
+      ]
+    },
+    {
+      "entity": "甲佐町",
+      "official_homepage": "https://www.town.kosa.lg.jp/",
+      "checked_at": "2026-12-04T11:37:51+09:00",
+      "query": "甲佐町 公式 令和8年熊本地震 受援 生活再建 仮設住宅 支援 災害ボランティア 2026 11月 12月",
+      "scope": "市町村の公式サイトと個別検索の候補抽出",
+      "adjudication": "PENDING",
+      "homepage_http_status": 200,
+      "candidate_pages": [
+        {
+          "title": "被災者生活再建支援制度のご案内(令和8年熊本地震)｜甲佐町",
+          "url": "https://www.town.kosa.lg.jp/q/aview/51/13627.html",
+          "found_via": "individual_search"
+        },
+        {
+          "title": "令和8年熊本地震にかかる仮設住宅等の入居者募集について｜甲佐町",
+          "url": "https://www.town.kosa.lg.jp/q/aview/51/13683.html",
+          "found_via": "individual_search"
+        }
+      ]
+    },
+    {
+      "entity": "山都町",
+      "official_homepage": "http://www.town.kumamoto-yamato.lg.jp/",
+      "checked_at": "2026-12-04T11:37:51+09:00",
+      "query": "山都町 公式 令和8年熊本地震 受援 生活再建 仮設住宅 支援 災害ボランティア 2026 11月 12月",
+      "scope": "市町村の公式サイトと個別検索の候補抽出",
+      "adjudication": "PENDING",
+      "homepage_http_status": 200,
+      "candidate_pages": []
+    },
+    {
+      "entity": "八代市",
+      "official_homepage": "http://www.city.yatsushiro.lg.jp/",
+      "checked_at": "2026-12-04T11:37:52+09:00",
+      "query": "八代市 公式 令和8年熊本地震 受援 生活再建 仮設住宅 支援 災害ボランティア 2026 11月 12月",
+      "scope": "市町村の公式サイトと個別検索の候補抽出",
+      "adjudication": "PENDING",
+      "homepage_http_status": 200,
+      "candidate_pages": [
+        {
+          "title": "〖令和８年熊本地震〗「八代市地域支え合いセンター」を開設しました / 熊本県八代市",
+          "url": "https://www.city.yatsushiro.lg.jp/kiji00327252/index.html",
+          "found_via": "individual_search"
+        },
+        {
+          "title": "令和８年熊本地震に係る被災者生活再建支援金について / 熊本県八代市",
+          "url": "https://www.city.yatsushiro.lg.jp/kiji00326937/",
+          "found_via": "individual_search"
+        },
+        {
+          "title": "令和8年熊本地震における災害義援金の支給（第2次配分）について / 熊本県八代市",
+          "url": "https://www.city.yatsushiro.lg.jp/kiji00327216/",
+          "found_via": "individual_search"
+        },
+        {
+          "title": "令和8年熊本地震における災害義援金の支給について / 熊本県八代市",
+          "url": "https://www.city.yatsushiro.lg.jp/kiji00327216/index.html",
+          "found_via": "individual_search"
+        }
+      ]
+    },
+    {
+      "entity": "氷川町",
+      "official_homepage": "https://www.town.hikawa.kumamoto.jp/",
+      "checked_at": "2026-12-04T11:37:53+09:00",
+      "query": "氷川町 公式 令和8年熊本地震 受援 生活再建 仮設住宅 支援 災害ボランティア 2026 11月 12月",
+      "scope": "市町村の公式サイトと個別検索の候補抽出",
+      "adjudication": "PENDING",
+      "homepage_http_status": 200,
+      "candidate_pages": [
+        {
+          "title": "令和8年熊本地震",
+          "url": "https://www.town.hikawa.kumamoto.jp/list00849.html",
+          "found_via": "official_homepage"
+        },
+        {
+          "title": "R8熊本地震に係る12月の相談窓口について",
+          "url": "https://www.town.hikawa.kumamoto.jp/kinkyu.html#kid77",
+          "found_via": "official_homepage"
+        },
+        {
+          "title": "令和8年熊本地震関連情報",
+          "url": "https://www.town.hikawa.kumamoto.jp/kiji0036768/index.html",
+          "found_via": "official_homepage"
+        },
+        {
+          "title": "【令和8年熊本地震】災害援護資金の貸付（申請期限を延長しました）",
+          "url": "https://www.town.hikawa.kumamoto.jp/kiji0036833/index.html",
+          "found_via": "official_homepage"
+        },
+        {
+          "title": "【令和8年熊本地震】被災者生活再建支援金",
+          "url": "https://www.town.hikawa.kumamoto.jp/kiji0036783/index.html",
+          "found_via": "official_homepage"
+        },
+        {
+          "title": "令和8年熊本地震に伴う農地等災害復旧事業におけるコンクリート畦畔の受付期限延長について",
+          "url": "https://www.town.hikawa.kumamoto.jp/kiji0036892/index.html",
+          "found_via": "official_homepage"
+        },
+        {
+          "title": "令和8年熊本地震に伴う災害ごみ仮置場への受入れについて",
+          "url": "https://www.town.hikawa.kumamoto.jp/kiji0036755/index.html",
+          "found_via": "official_homepage"
+        },
+        {
+          "title": "令和8年熊本地震に係る町税・後期高齢者医療保険料・介護保険料の減免について",
+          "url": "https://www.town.hikawa.kumamoto.jp/kiji0036918/index.html",
+          "found_via": "official_homepage"
+        },
+        {
+          "title": "令和8年熊本地震に係る建設型仮設住宅について / 氷川町",
+          "url": "https://www.town.hikawa.kumamoto.jp/kiji0036786/index.html",
+          "found_via": "individual_search"
+        }
+      ]
+    },
+    {
+      "entity": "水俣市",
+      "official_homepage": "http://www.city.minamata.lg.jp/",
+      "checked_at": "2026-12-04T11:37:55+09:00",
+      "query": "水俣市 公式 令和8年熊本地震 受援 生活再建 仮設住宅 支援 災害ボランティア 2026 11月 12月",
+      "scope": "市町村の公式サイトと個別検索の候補抽出",
+      "adjudication": "PENDING",
+      "homepage_http_status": 200,
+      "candidate_pages": [
+        {
+          "title": "令和８年熊本地震に関する支援等 / 水俣市",
+          "url": "https://www.city.minamata.lg.jp/kiji0034805/index.html",
+          "found_via": "individual_search"
+        }
+      ]
+    },
+    {
+      "entity": "芦北町",
+      "official_homepage": "https://www.town.ashikita.lg.jp/",
+      "checked_at": "2026-12-04T11:37:55+09:00",
+      "query": "芦北町 公式 令和8年熊本地震 受援 生活再建 仮設住宅 支援 災害ボランティア 2026 11月 12月",
+      "scope": "市町村の公式サイトと個別検索の候補抽出",
+      "adjudication": "PENDING",
+      "homepage_http_status": 200,
+      "candidate_pages": [
+        {
+          "title": "2026年7月30日 【令和8年熊本地震】 「義援金」、「寄附金」及び「ふるさと納税」の受付について",
+          "url": "https://www.town.ashikita.lg.jp/article.php?id=2111605",
+          "found_via": "official_homepage"
+        },
+        {
+          "title": "令和8年熊本地震被災者生活再建相談会 / 芦北町",
+          "url": "https://www.town.ashikita.lg.jp/chosei/soshiki/kenkoufukushi/2126340",
+          "found_via": "individual_search"
+        }
+      ]
+    },
+    {
+      "entity": "津奈木町",
+      "official_homepage": "http://www.town.tsunagi.lg.jp/",
+      "checked_at": "2026-12-04T11:37:56+09:00",
+      "query": "津奈木町 公式 令和8年熊本地震 受援 生活再建 仮設住宅 支援 災害ボランティア 2026 11月 12月",
+      "scope": "市町村の公式サイトと個別検索の候補抽出",
+      "adjudication": "PENDING",
+      "homepage_http_status": 200,
+      "candidate_pages": [
+        {
+          "title": "令和8年熊本地震における罹災証明手続きについて",
+          "url": "https://www.town.tsunagi.lg.jp/kinkyu/pub/default.aspx?c_id=9",
+          "found_via": "official_homepage"
+        },
+        {
+          "title": "令和8年熊本地震被災者生活再建相談会が実施されます / 津奈木町",
+          "url": "https://www.town.tsunagi.lg.jp/page4788.html",
+          "found_via": "individual_search"
+        },
+        {
+          "title": "令和8年熊本地震 被災者支援制度について / 津奈木町",
+          "url": "https://www.town.tsunagi.lg.jp/page4736.html?type=top",
+          "found_via": "individual_search"
+        }
+      ]
+    },
+    {
+      "entity": "人吉市",
+      "official_homepage": "http://www.city.hitoyoshi.lg.jp/",
+      "checked_at": "2026-12-04T11:37:56+09:00",
+      "query": "人吉市 公式 令和8年熊本地震 受援 生活再建 仮設住宅 支援 災害ボランティア 2026 11月 12月",
+      "scope": "市町村の公式サイトと個別検索の候補抽出",
+      "adjudication": "PENDING",
+      "homepage_http_status": 200,
+      "candidate_pages": [
+        {
+          "title": "令和8年熊本地震 関連情報",
+          "url": "https://www.city.hitoyoshi.lg.jp/toppage/r8_jishin",
+          "found_via": "official_homepage"
+        },
+        {
+          "title": "令和8年熊本地震の被災者への市営住宅の一時提供について / 人吉市",
+          "url": "https://www.city.hitoyoshi.lg.jp/kurashi/bosai_bohan/bosai/2503714",
+          "found_via": "individual_search"
+        }
+      ]
+    },
+    {
+      "entity": "錦町",
+      "official_homepage": "https://www.town.kumamoto-nishiki.lg.jp/",
+      "checked_at": "2026-12-04T11:37:57+09:00",
+      "query": "錦町 公式 令和8年熊本地震 受援 生活再建 仮設住宅 支援 災害ボランティア 2026 11月 12月",
+      "scope": "市町村の公式サイトと個別検索の候補抽出",
+      "adjudication": "PENDING",
+      "homepage_http_status": 200,
+      "candidate_pages": []
+    },
+    {
+      "entity": "多良木町",
+      "official_homepage": "http://www.town.taragi.lg.jp/",
+      "checked_at": "2026-12-04T11:37:57+09:00",
+      "query": "多良木町 公式 令和8年熊本地震 受援 生活再建 仮設住宅 支援 災害ボランティア 2026 11月 12月",
+      "scope": "市町村の公式サイトと個別検索の候補抽出",
+      "adjudication": "PENDING",
+      "homepage_http_status": 200,
+      "candidate_pages": []
+    },
+    {
+      "entity": "湯前町",
+      "official_homepage": "https://www.town.yunomae.lg.jp/",
+      "checked_at": "2026-12-04T11:37:59+09:00",
+      "query": "湯前町 公式 令和8年熊本地震 受援 生活再建 仮設住宅 支援 災害ボランティア 2026 11月 12月",
+      "scope": "市町村の公式サイトと個別検索の候補抽出",
+      "adjudication": "PENDING",
+      "homepage_http_status": 200,
+      "candidate_pages": [
+        {
+          "title": "令和8年熊本地震の被災市町任期付職員合同採用試験について",
+          "url": "https://www.town.yunomae.lg.jp/kiji0035742/index.html",
+          "found_via": "official_homepage"
+        }
+      ]
+    },
+    {
+      "entity": "水上村",
+      "official_homepage": "http://www.vill.mizukami.lg.jp/",
+      "checked_at": "2026-12-04T11:37:59+09:00",
+      "query": "水上村 公式 令和8年熊本地震 受援 生活再建 仮設住宅 支援 災害ボランティア 2026 11月 12月",
+      "scope": "市町村の公式サイトと個別検索の候補抽出",
+      "adjudication": "PENDING",
+      "homepage_http_status": 200,
+      "candidate_pages": []
+    },
+    {
+      "entity": "相良村",
+      "official_homepage": "http://www.vill.sagara.lg.jp/",
+      "checked_at": "2026-12-04T11:38:00+09:00",
+      "query": "相良村 公式 令和8年熊本地震 受援 生活再建 仮設住宅 支援 災害ボランティア 2026 11月 12月",
+      "scope": "市町村の公式サイトと個別検索の候補抽出",
+      "adjudication": "PENDING",
+      "homepage_http_status": 200,
+      "candidate_pages": []
+    },
+    {
+      "entity": "五木村",
+      "official_homepage": "http://www.vill.itsuki.lg.jp/",
+      "checked_at": "2026-12-04T11:38:00+09:00",
+      "query": "五木村 公式 令和8年熊本地震 受援 生活再建 仮設住宅 支援 災害ボランティア 2026 11月 12月",
+      "scope": "市町村の公式サイトと個別検索の候補抽出",
+      "adjudication": "PENDING",
+      "homepage_http_status": 200,
+      "candidate_pages": []
+    },
+    {
+      "entity": "山江村",
+      "official_homepage": "http://www.vill.yamae.lg.jp/",
+      "checked_at": "2026-12-04T11:38:00+09:00",
+      "query": "山江村 公式 令和8年熊本地震 受援 生活再建 仮設住宅 支援 災害ボランティア 2026 11月 12月",
+      "scope": "市町村の公式サイトと個別検索の候補抽出",
+      "adjudication": "PENDING",
+      "homepage_http_status": 200,
+      "candidate_pages": []
+    },
+    {
+      "entity": "球磨村",
+      "official_homepage": "http://www.kumamura.com/",
+      "checked_at": "2026-12-04T11:38:01+09:00",
+      "query": "球磨村 公式 令和8年熊本地震 受援 生活再建 仮設住宅 支援 災害ボランティア 2026 11月 12月",
+      "scope": "市町村の公式サイトと個別検索の候補抽出",
+      "adjudication": "PENDING",
+      "homepage_http_status": 200,
+      "candidate_pages": []
+    },
+    {
+      "entity": "あさぎり町",
+      "official_homepage": "https://www.town.asagiri.lg.jp/",
+      "checked_at": "2026-12-04T11:38:01+09:00",
+      "query": "あさぎり町 公式 令和8年熊本地震 受援 生活再建 仮設住宅 支援 災害ボランティア 2026 11月 12月",
+      "scope": "市町村の公式サイトと個別検索の候補抽出",
+      "adjudication": "PENDING",
+      "homepage_http_status": 200,
+      "candidate_pages": []
+    },
+    {
+      "entity": "上天草市",
+      "official_homepage": "http://www.city.kamiamakusa.kumamoto.jp/",
+      "checked_at": "2026-12-04T11:38:01+09:00",
+      "query": "上天草市 公式 令和8年熊本地震 受援 生活再建 仮設住宅 支援 災害ボランティア 2026 11月 12月",
+      "scope": "市町村の公式サイトと個別検索の候補抽出",
+      "adjudication": "PENDING",
+      "homepage_http_status": 200,
+      "candidate_pages": [
+        {
+          "title": "〖更新〗令和8年熊本地震に係る被災者支援各種制度について(第3版)｜上天草市",
+          "url": "https://www.city.kamiamakusa.kumamoto.jp/q/aview/545/23366.html",
+          "found_via": "individual_search"
+        },
+        {
+          "title": "令和8年熊本地震に係る被災者生活再建支援金について｜上天草市",
+          "url": "https://www.city.kamiamakusa.kumamoto.jp/q/aview/545/23393.html",
+          "found_via": "individual_search"
+        },
+        {
+          "title": "〖令和8年熊本地震〗地震により被災した住宅の応急修理について｜上天草市",
+          "url": "https://www.city.kamiamakusa.kumamoto.jp/q/aview/400/23163.html",
+          "found_via": "individual_search"
+        },
+        {
+          "title": "令和8年熊本地震｜上天草市",
+          "url": "https://www.city.kamiamakusa.kumamoto.jp/q/list/542.html",
+          "found_via": "individual_search"
+        },
+        {
+          "title": "〖令和8年熊本地震〗お住まいの家の被害拡大を防止する緊急修理について｜上天草市",
+          "url": "https://www.city.kamiamakusa.kumamoto.jp/q/aview/545/23180.html",
+          "found_via": "individual_search"
+        },
+        {
+          "title": "令和8年熊本地震にかかる災害見舞金等の支給について｜上天草市",
+          "url": "https://www.city.kamiamakusa.kumamoto.jp/q/aview/400/23374.html",
+          "found_via": "individual_search"
+        }
+      ]
+    },
+    {
+      "entity": "天草市",
+      "official_homepage": "http://www.city.amakusa.kumamoto.jp/",
+      "checked_at": "2026-12-04T11:38:01+09:00",
+      "query": "天草市 公式 令和8年熊本地震 受援 生活再建 仮設住宅 支援 災害ボランティア 2026 11月 12月",
+      "scope": "市町村の公式サイトと個別検索の候補抽出",
+      "adjudication": "PENDING",
+      "homepage_http_status": 200,
+      "candidate_pages": [
+        {
+          "title": "令和８年熊本地震の被害に遭われた方へ（各種支援制度の紹介） / 防災サイトTOP / 天草市",
+          "url": "https://www.city.amakusa.kumamoto.jp/bousai/kiji00314592/index.html",
+          "found_via": "individual_search"
+        },
+        {
+          "title": "令和８年熊本地震に伴う住宅の緊急修理支援制度 / 防災サイトTOP / 天草市",
+          "url": "https://www.city.amakusa.kumamoto.jp/bousai/kiji00314571/index.html",
+          "found_via": "individual_search"
+        },
+        {
+          "title": "令和８年熊本地震の被災者への市営住宅と教職員住宅の一時提供 / 天草市",
+          "url": "https://www.city.amakusa.kumamoto.jp/kiji00314600/index.html",
+          "found_via": "individual_search"
+        }
+      ]
+    },
+    {
+      "entity": "苓北町",
+      "official_homepage": "https://reihoku-kumamoto.jp/",
+      "checked_at": "2026-12-04T11:38:02+09:00",
+      "query": "苓北町 公式 令和8年熊本地震 受援 生活再建 仮設住宅 支援 災害ボランティア 2026 11月 12月",
+      "scope": "市町村の公式サイトと個別検索の候補抽出",
+      "adjudication": "PENDING",
+      "homepage_http_status": 200,
+      "candidate_pages": []
+    }
+  ]
+}

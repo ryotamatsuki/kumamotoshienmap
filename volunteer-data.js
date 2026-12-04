@@ -1,13 +1,13 @@
 globalThis.VOLUNTEER_DATA = Object.freeze({
   "meta": {
-    "reference_at": "2026-09-25T16:11:00+09:00",
-    "reference_date": "2026-09-25",
-    "checked_at": "2026-09-25T16:11:00+09:00",
+    "reference_at": "2026-12-04T11:38:25+09:00",
+    "reference_date": "2026-12-04",
+    "checked_at": "2026-12-04T11:38:25+09:00",
     "oldest_checked_at": "2026-09-02T16:35:00+09:00",
     "initial_snapshot": false,
     "next_review_required": true,
     "caution": "災害ボランティアの募集条件は随時変更されます。活動前には必ず各災害ボランティアセンターの最新の公式情報を確認してください。",
-    "latest_audit": "volunteer-source-recheck-20260925-1611.json"
+    "latest_audit": "volunteer-source-recheck-20261204-1107.json"
   },
   "all_municipalities": [
     "熊本市",
@@ -60,23 +60,23 @@ globalThis.VOLUNTEER_DATA = Object.freeze({
     {
       "municipality": "熊本市",
       "district": "市内全域",
-      "center_status": "開設・活動中",
-      "recruitment_status": "第7期（9月21日～27日）。9月25日はニーズ調査のため一般ボランティア募集なし",
-      "activity_start_date": "2026-09-21",
-      "activity_end_date": "2026-09-27",
-      "activity_dates_text": "第7期は9月21日～27日。9月24日・25日はニーズ調査のため一般ボランティア募集なし。",
+      "center_status": "閉所",
+      "recruitment_status": "募集終了",
+      "activity_start_date": null,
+      "activity_end_date": null,
+      "activity_dates_text": "災害ボランティアセンター閉所日 2026-10-18",
       "daily_capacity": null,
       "total_capacity": null,
       "capacity_unit": null,
-      "capacity_disclosed": null,
+      "capacity_disclosed": false,
       "remaining_capacity": null,
       "recruitment_area": null,
       "outside_prefecture_allowed": null,
-      "individual_allowed": true,
+      "individual_allowed": null,
       "group_allowed": null,
       "group_application_available": null,
-      "minimum_age": "高校生以上",
-      "age_conditions": "高校生以上の健康な方",
+      "minimum_age": null,
+      "age_conditions": null,
       "activity_types": [
         "家屋内の片付け",
         "家財の搬出",
@@ -84,14 +84,14 @@ globalThis.VOLUNTEER_DATA = Object.freeze({
         "物資の仕分け・運搬"
       ],
       "activity_description": "家屋内外の片付け、清掃、家具等の搬出、支援物資等の仕分け。軽トラック提供者を歓迎。",
-      "application_required": true,
-      "application_method": "第6期公式案内に従い事前申込。9月14日～18日はニーズ調査のため一般活動日として扱わない。",
+      "application_required": null,
+      "application_method": null,
       "application_url": null,
-      "application_deadline": "第6期9月19日～20日。最新の受付状況は公式ページで確認。",
+      "application_deadline": null,
       "meeting_place": "熊本市城南福祉センター 1階（南区サテライト）",
       "address": "熊本市南区城南町宮地1050番地",
-      "reception_time": "9:00～",
-      "activity_time": "9:00～16:00",
+      "reception_time": null,
+      "activity_time": null,
       "parking": "第1駐車場：城南まちづくりセンター西側砂利駐車場／第2駐車場：旧熊本市城南老人福祉センター跡地",
       "vehicle_access": null,
       "vehicle_need": "軽トラック提供可能者を歓迎",
@@ -105,45 +105,32 @@ globalThis.VOLUNTEER_DATA = Object.freeze({
       "toll_exemption_information": null,
       "contact": "080-1545-0531",
       "email": "volunteer@kumamoto-city-csw.or.jp",
-      "group_dispatch_assessment": "第4期は必要人数到達で受付終了。9月7日以降の団体受入条件は未公表のため要再確認。",
-      "ehime_dispatch_status": "第4期受付終了・9月7日以降要再確認",
-      "official_source_name": "熊本市社会福祉協議会",
-      "official_source_title": "第7期ボランティア募集について",
-      "official_source_url": "https://www.kumamoto-city-csw.or.jp/%E3%80%90%E7%AC%AC%EF%BC%97%E6%9C%9F%E3%80%80%E3%83%9C%E3%83%A9%E3%83%B3%E3%83%86%E3%82%A3%E3%82%A2%E5%8B%9F%E9%9B%86%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E3%80%91/",
-      "source_published_at": "2026-09-11",
-      "source_updated_at": "2026-09-15",
-      "checked_at": "2026-09-25T16:11:00+09:00",
+      "group_dispatch_assessment": null,
+      "ehime_dispatch_status": null,
+      "official_source_name": "熊本市",
+      "official_source_title": "災害ボランティアセンターの閉所",
+      "official_source_url": "https://www.city.kumamoto.jp/kiji00373157/index.html",
+      "source_published_at": null,
+      "source_updated_at": null,
+      "checked_at": "2026-12-04T11:38:25+09:00",
       "change_status": "第6期9月19日～20日募集へ更新",
       "remarks": "9月14日～18日はニーズ調査。一般ボランティア活動は9月19日～20日",
       "outside_kyushu_allowed": null,
       "ehime_participation_allowed": null,
       "outside_prefecture_note": null,
-      "application_form_status": "第6期9月19日～20日募集",
+      "application_form_status": null,
       "safety_note": null,
       "infrastructure_note": null,
       "priority_note": null,
-      "needs_reconfirmation": true,
+      "needs_reconfirmation": false,
       "information_confidence": "高（公式一次情報を確認）",
       "change_from_previous": "第3期締切・8月31日以降未定から、8月31日～9月2日のニーズ調査活動と第4期9月3日～6日の必要人数到達を確認。",
       "changes_from_previous": [
         "第2期8月16～23日は本部センター・南区サテライトとも必要人数到達で締切。8月24日以降は再告知予定で現況未確定。"
       ],
       "previous_known_state": "受付終了（第3期・8月26日～30日必要人数到達）・8月31日以降未定",
-      "application_urls": null,
-      "activity_windows": [
-        {
-          "start_date": "2026-09-14",
-          "end_date": "2026-09-18",
-          "status": "ニーズ調査活動",
-          "form_status": "一般活動日ではない"
-        },
-        {
-          "start_date": "2026-09-19",
-          "end_date": "2026-09-20",
-          "status": "募集中",
-          "form_status": "第6期募集"
-        }
-      ],
+      "application_urls": {},
+      "activity_windows": [],
       "sources": [
         {
           "publisher": "熊本市社会福祉協議会",
@@ -200,81 +187,45 @@ globalThis.VOLUNTEER_DATA = Object.freeze({
           "facts_used": "9月14～18日ニーズ調査、第6期9月19～20日募集"
         }
       ],
-      "district_capacities": null,
+      "district_capacities": [],
       "official_information_conflict": null,
       "portal_coverage_checked_at": null,
-      "recheck_status": "2026年9月25日再確認済み",
+      "recheck_status": "一次情報確認",
       "recheck_note": "2026年9月15日、公式一次情報をゼロベース再確認。予定期間経過だけで現況を推定しない。",
       "eligibility_currently_applicable": false,
       "researched": true,
-      "activity_dates_confirmed": true,
-      "calendar_overrides": {
-        "2026-09-14": {
-          "key": "unknown",
-          "label": "ニーズ調査活動・一般募集なし",
-          "countable": false
-        },
-        "2026-09-15": {
-          "key": "unknown",
-          "label": "ニーズ調査活動・一般募集なし",
-          "countable": false
-        },
-        "2026-09-16": {
-          "key": "unknown",
-          "label": "ニーズ調査活動・一般募集なし",
-          "countable": false
-        },
-        "2026-09-17": {
-          "key": "unknown",
-          "label": "ニーズ調査活動・一般募集なし",
-          "countable": false
-        },
-        "2026-09-18": {
-          "key": "unknown",
-          "label": "ニーズ調査活動・一般募集なし",
-          "countable": false
-        },
-        "2026-09-19": {
-          "key": "recruiting",
-          "label": "第6期募集中",
-          "countable": true
-        },
-        "2026-09-20": {
-          "key": "recruiting",
-          "label": "第6期募集中",
-          "countable": true
-        }
-      }
+      "activity_dates_confirmed": false,
+      "calendar_overrides": {}
     },
     {
       "municipality": "八代市",
       "district": null,
-      "center_status": "開設・活動中",
-      "recruitment_status": "募集中（個人第6弾9月14日～30日／個人第7弾10月1日～14日／団体第6弾10月15日～28日）",
-      "activity_start_date": "2026-09-14",
-      "activity_end_date": "2026-10-28",
-      "activity_dates_text": "個人第6弾は9月14日～30日、個人第7弾は10月1日～14日。5人以上の団体第6弾は10月15日～28日。",
+      "center_status": "開設",
+      "recruitment_status": "募集告知あり・空き枠は詳細要確認",
+      "activity_start_date": "2026-12-11",
+      "activity_end_date": "2026-12-12",
+      "activity_dates_text": "12月11日・12日、当日受付9:00～10:00。事前予約を要する個人参加。団体受付は11月で終了。",
       "daily_capacity": null,
       "total_capacity": null,
       "capacity_unit": null,
-      "capacity_disclosed": null,
+      "capacity_disclosed": false,
       "remaining_capacity": null,
       "recruitment_area": null,
       "outside_prefecture_allowed": null,
       "individual_allowed": true,
-      "group_allowed": true,
-      "group_application_available": true,
+      "group_allowed": false,
+      "group_application_available": false,
       "minimum_age": null,
       "age_conditions": null,
       "activity_types": [],
       "activity_description": null,
       "application_required": true,
-      "application_method": "個人・団体それぞれ公式申込フォーム。団体はフォーム入力後にセンターが活動日を調整し、入力完了だけでは確定しない。",
-      "application_url": "https://9c3d4cf9.form.kintoneapp.com/public/saigaivc-yoyaku-dantai-08-yatsushiro",
-      "application_deadline": "個人9月14日～30日／団体10月1日～14日",
+      "application_method": "公式告知の事前申込フォームで確認",
+      "application_url": "https://forms.gle/kiWmbGgjQXLNzHKL7",
+      "application_deadline": null,
       "meeting_place": null,
       "address": null,
-      "reception_time": null,
+      "reception_time": "9:00～10:00",
       "activity_time": null,
       "parking": null,
       "vehicle_access": null,
@@ -289,20 +240,20 @@ globalThis.VOLUNTEER_DATA = Object.freeze({
       "toll_exemption_information": null,
       "contact": "0965-62-8228",
       "email": "info@yatsushiro-shakyo.jp",
-      "group_dispatch_assessment": "5人以上の団体は事前相談経路あり。ただし県外団体、愛媛県団体、受入人数及び大型バス条件は要照会",
-      "ehime_dispatch_status": "個人・5人以上団体募集・県外条件要照会",
+      "group_dispatch_assessment": null,
+      "ehime_dispatch_status": null,
       "official_source_name": "八代市社会福祉協議会",
-      "official_source_title": "令和8年熊本地震 災害ボランティア募集",
+      "official_source_title": "個人ボランティア募集 第13弾",
       "official_source_url": "https://www.yatsushiro-shakyo.jp/homepage_new/R08_saigai_vc_volunteer.html",
-      "source_published_at": "2026-08-10",
-      "source_updated_at": "2026-09-24",
-      "checked_at": "2026-09-25T16:11:00+09:00",
+      "source_published_at": null,
+      "source_updated_at": "2026-12-03",
+      "checked_at": "2026-12-04T11:38:25+09:00",
       "change_status": "個人第6弾・団体第5弾へ更新",
       "remarks": "団体は5人以上。申込フォーム入力だけでは参加確定ではない",
       "outside_kyushu_allowed": null,
       "ehime_participation_allowed": null,
       "outside_prefecture_note": null,
-      "application_form_status": "個人第6弾・団体第5弾受付",
+      "application_form_status": "申込導線確認・受付枠未確認",
       "safety_note": null,
       "infrastructure_note": null,
       "priority_note": null,
@@ -314,23 +265,9 @@ globalThis.VOLUNTEER_DATA = Object.freeze({
       ],
       "previous_known_state": "限定募集（団体・個別照会）",
       "application_urls": {
-        "group": "https://9c3d4cf9.form.kintoneapp.com/public/saigaivc-yoyaku-dantai-08-yatsushiro",
-        "individual": "https://www.yatsushiro-shakyo.jp/homepage_new/R08_saigai_vc_volunteer.html"
+        "individual": "https://forms.gle/kiWmbGgjQXLNzHKL7"
       },
-      "activity_windows": [
-        {
-          "start_date": "2026-09-14",
-          "end_date": "2026-09-30",
-          "status": "個人募集中",
-          "form_status": "第6弾"
-        },
-        {
-          "start_date": "2026-10-01",
-          "end_date": "2026-10-14",
-          "status": "団体募集中",
-          "form_status": "第5弾・5人以上"
-        }
-      ],
+      "activity_windows": [],
       "sources": [
         {
           "publisher": "八代市社会福祉協議会",
@@ -352,171 +289,15 @@ globalThis.VOLUNTEER_DATA = Object.freeze({
           "facts_used": "個人第6弾9月14～30日、団体第5弾10月1～14日"
         }
       ],
-      "district_capacities": null,
+      "district_capacities": [],
       "official_information_conflict": null,
       "portal_coverage_checked_at": null,
-      "recheck_status": "2026年9月25日再確認済み",
+      "recheck_status": "一次情報確認",
       "recheck_note": "2026年9月15日、公式一次情報をゼロベース再確認。予定期間経過だけで現況を推定しない。",
-      "eligibility_currently_applicable": true,
+      "eligibility_currently_applicable": false,
       "researched": true,
       "activity_dates_confirmed": true,
-      "calendar_overrides": {
-        "2026-09-14": {
-          "key": "recruiting",
-          "label": "個人第6弾募集中",
-          "countable": true
-        },
-        "2026-09-15": {
-          "key": "recruiting",
-          "label": "個人第6弾募集中",
-          "countable": true
-        },
-        "2026-09-16": {
-          "key": "recruiting",
-          "label": "個人第6弾募集中",
-          "countable": true
-        },
-        "2026-09-17": {
-          "key": "recruiting",
-          "label": "個人第6弾募集中",
-          "countable": true
-        },
-        "2026-09-18": {
-          "key": "recruiting",
-          "label": "個人第6弾募集中",
-          "countable": true
-        },
-        "2026-09-19": {
-          "key": "recruiting",
-          "label": "個人第6弾募集中",
-          "countable": true
-        },
-        "2026-09-20": {
-          "key": "recruiting",
-          "label": "個人第6弾募集中",
-          "countable": true
-        },
-        "2026-09-21": {
-          "key": "recruiting",
-          "label": "個人第6弾募集中",
-          "countable": true
-        },
-        "2026-09-22": {
-          "key": "recruiting",
-          "label": "個人第6弾募集中",
-          "countable": true
-        },
-        "2026-09-23": {
-          "key": "recruiting",
-          "label": "個人第6弾募集中",
-          "countable": true
-        },
-        "2026-09-24": {
-          "key": "recruiting",
-          "label": "個人第6弾募集中",
-          "countable": true
-        },
-        "2026-09-25": {
-          "key": "recruiting",
-          "label": "個人第6弾募集中",
-          "countable": true
-        },
-        "2026-09-26": {
-          "key": "recruiting",
-          "label": "個人第6弾募集中",
-          "countable": true
-        },
-        "2026-09-27": {
-          "key": "recruiting",
-          "label": "個人第6弾募集中",
-          "countable": true
-        },
-        "2026-09-28": {
-          "key": "recruiting",
-          "label": "個人第6弾募集中",
-          "countable": true
-        },
-        "2026-09-29": {
-          "key": "recruiting",
-          "label": "個人第6弾募集中",
-          "countable": true
-        },
-        "2026-09-30": {
-          "key": "recruiting",
-          "label": "個人第6弾募集中",
-          "countable": true
-        },
-        "2026-10-01": {
-          "key": "recruiting",
-          "label": "団体第5弾募集中",
-          "countable": true
-        },
-        "2026-10-02": {
-          "key": "recruiting",
-          "label": "団体第5弾募集中",
-          "countable": true
-        },
-        "2026-10-03": {
-          "key": "recruiting",
-          "label": "団体第5弾募集中",
-          "countable": true
-        },
-        "2026-10-04": {
-          "key": "recruiting",
-          "label": "団体第5弾募集中",
-          "countable": true
-        },
-        "2026-10-05": {
-          "key": "recruiting",
-          "label": "団体第5弾募集中",
-          "countable": true
-        },
-        "2026-10-06": {
-          "key": "recruiting",
-          "label": "団体第5弾募集中",
-          "countable": true
-        },
-        "2026-10-07": {
-          "key": "recruiting",
-          "label": "団体第5弾募集中",
-          "countable": true
-        },
-        "2026-10-08": {
-          "key": "recruiting",
-          "label": "団体第5弾募集中",
-          "countable": true
-        },
-        "2026-10-09": {
-          "key": "recruiting",
-          "label": "団体第5弾募集中",
-          "countable": true
-        },
-        "2026-10-10": {
-          "key": "recruiting",
-          "label": "団体第5弾募集中",
-          "countable": true
-        },
-        "2026-10-11": {
-          "key": "recruiting",
-          "label": "団体第5弾募集中",
-          "countable": true
-        },
-        "2026-10-12": {
-          "key": "recruiting",
-          "label": "団体第5弾募集中",
-          "countable": true
-        },
-        "2026-10-13": {
-          "key": "recruiting",
-          "label": "団体第5弾募集中",
-          "countable": true
-        },
-        "2026-10-14": {
-          "key": "recruiting",
-          "label": "団体第5弾募集中",
-          "countable": true
-        }
-      }
+      "calendar_overrides": {}
     },
     {
       "municipality": "人吉市",
@@ -983,23 +764,23 @@ globalThis.VOLUNTEER_DATA = Object.freeze({
     {
       "municipality": "宇土市",
       "district": "市内全域",
-      "center_status": "開設・活動中",
-      "recruitment_status": "募集中（第8期・9月28日～10月4日、9月29日活動休止）",
-      "activity_start_date": "2026-09-28",
-      "activity_end_date": "2026-10-04",
-      "activity_dates_text": "第8期は9月28日～10月4日。9月29日はニーズ調整のため活動休止。9月28日・30日および10月1～4日は各10人程度。団体申込は一時休止。",
+      "center_status": "設置履歴あり・活動の現況要確認",
+      "recruitment_status": "第9期は終了・後続の募集は要確認",
+      "activity_start_date": null,
+      "activity_end_date": null,
+      "activity_dates_text": "第9期（10月14日～20日）後の募集は確認できていません。",
       "daily_capacity": null,
       "total_capacity": null,
-      "capacity_unit": "日別目安（60／20／30／40／60／休止／60人）",
-      "capacity_disclosed": null,
+      "capacity_unit": null,
+      "capacity_disclosed": false,
       "remaining_capacity": null,
-      "recruitment_area": "全国",
-      "outside_prefecture_allowed": true,
-      "individual_allowed": true,
-      "group_allowed": false,
-      "group_application_available": false,
-      "minimum_age": "高校生以上",
-      "age_conditions": "高校生以上。九州内に限定せず全国から受付。",
+      "recruitment_area": null,
+      "outside_prefecture_allowed": null,
+      "individual_allowed": null,
+      "group_allowed": null,
+      "group_application_available": null,
+      "minimum_age": null,
+      "age_conditions": null,
       "activity_types": [
         "家屋内の片付け",
         "家財の搬出",
@@ -1007,14 +788,14 @@ globalThis.VOLUNTEER_DATA = Object.freeze({
         "瓦・がれき等の撤去"
       ],
       "activity_description": "家具類の移動・起こし、食器・衣類の整理等の屋内清掃、家周辺に落下した瓦の収集等",
-      "application_required": true,
-      "application_method": "個人は第6期公式案内から申込。団体参加申込は一時休止。",
+      "application_required": null,
+      "application_method": null,
       "application_url": null,
-      "application_deadline": "9月14日～20日（9月15日活動休止）",
+      "application_deadline": null,
       "meeting_place": "宇土市旧教育委員会",
       "address": "熊本県宇土市新小路町95",
-      "reception_time": "9:00～",
-      "activity_time": "9:30～15:30頃（16:00までに活動報告）",
+      "reception_time": null,
+      "activity_time": null,
       "parking": "センター駐車不可。鶴城中学校職員駐車場又は宇土市民会館駐車場から徒歩約3分",
       "vehicle_access": "指定駐車場から徒歩",
       "vehicle_need": "軽トラック提供可能者を歓迎。車両がなくても参加可能",
@@ -1028,20 +809,20 @@ globalThis.VOLUNTEER_DATA = Object.freeze({
       "toll_exemption_information": null,
       "contact": "0964-23-3756／080-5067-9986",
       "email": null,
-      "group_dispatch_assessment": "全国募集で5人以上の団体照会経路あり。ただし1団体当たり人数、大型バス及び駐車条件は事前調整が必要",
-      "ehime_dispatch_status": "全国募集（個人）・団体は5人以上の個別調整",
+      "group_dispatch_assessment": null,
+      "ehime_dispatch_status": null,
       "official_source_name": "宇土市社会福祉協議会",
-      "official_source_title": "令和8年熊本地震 災害ボランティア",
+      "official_source_title": "災害ボランティア関連情報",
       "official_source_url": "https://www.utoshakyou.jp/volunteer_2026.html",
       "source_published_at": null,
-      "source_updated_at": "2026-09-24",
-      "checked_at": "2026-09-25T16:11:00+09:00",
+      "source_updated_at": null,
+      "checked_at": "2026-12-04T11:38:25+09:00",
       "change_status": "第6期9月14日～20日・全国募集へ更新",
       "remarks": "9月15日はニーズ調整で活動休止。団体申込は一時休止",
-      "outside_kyushu_allowed": true,
-      "ehime_participation_allowed": true,
+      "outside_kyushu_allowed": null,
+      "ehime_participation_allowed": null,
       "outside_prefecture_note": "九州内に限定せず全国から受付。団体派遣は別途調整が必要。",
-      "application_form_status": "個人第6期受付・団体申込一時休止",
+      "application_form_status": null,
       "safety_note": null,
       "infrastructure_note": null,
       "priority_note": null,
@@ -1052,18 +833,8 @@ globalThis.VOLUNTEER_DATA = Object.freeze({
         "第1期8月3日～11日・20人程度／日・九州各県から、第2期8月13日～19日・50人程度／日・全国へ変更"
       ],
       "previous_known_state": "募集中（第2期・8月13日～19日）",
-      "application_urls": {
-        "individual": "https://forms.gle/FCwVAHmc4htUM5Au8",
-        "group": "https://www.utoshakyou.jp/volunteer_2026.html"
-      },
-      "activity_windows": [
-        {
-          "start_date": "2026-09-14",
-          "end_date": "2026-09-20",
-          "status": "個人募集中",
-          "form_status": "9月15日は活動休止・団体申込一時休止"
-        }
-      ],
+      "application_urls": {},
+      "activity_windows": [],
       "sources": [
         {
           "publisher": "宇土市社会福祉協議会",
@@ -1094,57 +865,15 @@ globalThis.VOLUNTEER_DATA = Object.freeze({
           "facts_used": "9月14～20日、9月15日休止、全国募集、高校生以上、日別受入目安"
         }
       ],
-      "district_capacities": null,
+      "district_capacities": [],
       "official_information_conflict": null,
       "portal_coverage_checked_at": null,
-      "recheck_status": "2026年9月25日再確認済み",
+      "recheck_status": "一次情報確認",
       "recheck_note": "2026年9月15日、公式一次情報をゼロベース再確認。予定期間経過だけで現況を推定しない。",
-      "eligibility_currently_applicable": true,
+      "eligibility_currently_applicable": false,
       "researched": true,
-      "activity_dates_confirmed": true,
-      "calendar_overrides": {
-        "2026-09-14": {
-          "key": "recruiting",
-          "label": "第6期募集中・40人目安",
-          "capacity": "40人目安／日",
-          "countable": true
-        },
-        "2026-09-15": {
-          "key": "paused",
-          "label": "ニーズ調整のため活動休止",
-          "countable": false
-        },
-        "2026-09-16": {
-          "key": "recruiting",
-          "label": "第6期募集中・15人目安",
-          "capacity": "15人目安／日",
-          "countable": true
-        },
-        "2026-09-17": {
-          "key": "recruiting",
-          "label": "第6期募集中・25人目安",
-          "capacity": "25人目安／日",
-          "countable": true
-        },
-        "2026-09-18": {
-          "key": "recruiting",
-          "label": "第6期募集中・30人目安",
-          "capacity": "30人目安／日",
-          "countable": true
-        },
-        "2026-09-19": {
-          "key": "recruiting",
-          "label": "第6期募集中・15人目安",
-          "capacity": "15人目安／日",
-          "countable": true
-        },
-        "2026-09-20": {
-          "key": "recruiting",
-          "label": "第6期募集中・15人目安",
-          "capacity": "15人目安／日",
-          "countable": true
-        }
-      }
+      "activity_dates_confirmed": false,
+      "calendar_overrides": {}
     },
     {
       "municipality": "上天草市",
@@ -1226,23 +955,23 @@ globalThis.VOLUNTEER_DATA = Object.freeze({
     {
       "municipality": "宇城市",
       "district": "避難所等",
-      "center_status": "開設・活動中",
-      "recruitment_status": "募集中（日別事前申込。9月25日以降の申込フォームを確認）",
-      "activity_start_date": "2026-09-25",
+      "center_status": "一時休止",
+      "recruitment_status": "一時休止",
+      "activity_start_date": null,
       "activity_end_date": null,
-      "activity_dates_text": "9月25日以降の日別事前申込を公式ページで確認。9月26・27日は悪天候により早期終了の可能性あり。",
+      "activity_dates_text": "11月25日で活動を一時休止。12月以降の活動は調整中。",
       "daily_capacity": null,
       "total_capacity": null,
       "capacity_unit": null,
-      "capacity_disclosed": null,
+      "capacity_disclosed": false,
       "remaining_capacity": null,
       "recruitment_area": null,
       "outside_prefecture_allowed": null,
-      "individual_allowed": true,
+      "individual_allowed": null,
       "group_allowed": null,
       "group_application_available": null,
-      "minimum_age": "中学生以上",
-      "age_conditions": "中学生は保護者同伴、高校生は保護者の参加同意書が必要",
+      "minimum_age": null,
+      "age_conditions": null,
       "activity_types": [
         "避難所支援",
         "物資の仕分け・運搬",
@@ -1250,14 +979,14 @@ globalThis.VOLUNTEER_DATA = Object.freeze({
         "災害ごみの分別・運搬"
       ],
       "activity_description": "避難所支援・物資の受入れ及び搬送を先行募集。家屋（母屋）の片づけは8月5日受付開始、8月6日から本格活動。主な活動は住居内の片付けと住居・敷地内のがれき撤去",
-      "application_required": true,
-      "application_method": "個人の日別公式事前申込フォーム。8月25日は活動なし。団体申込は一時休止。",
+      "application_required": null,
+      "application_method": null,
       "application_url": null,
-      "application_deadline": "日別フォームの受付状況による",
+      "application_deadline": null,
       "meeting_place": "熊本県博物館ネットワークセンター",
       "address": "熊本県宇城市松橋町豊福1695",
-      "reception_time": "9:00～10:00及び12:30～13:00",
-      "activity_time": "1日活動。詳細は当日の指示による",
+      "reception_time": null,
+      "activity_time": null,
       "parking": null,
       "vehicle_access": null,
       "vehicle_need": "軽トラック持参者に当日使用の協力を依頼",
@@ -1271,20 +1000,20 @@ globalThis.VOLUNTEER_DATA = Object.freeze({
       "toll_exemption_information": "高速道路料金無料制度あり。事前手続が必要。活動後にセンター本部で確認印対応",
       "contact": "080-5063-9672／080-5063-9989",
       "email": null,
-      "group_dispatch_assessment": "日別の個人申込を確認。団体名欄だけでは団体一括受入れを確認できず、県外団体、人数及び大型バスは要照会",
-      "ehime_dispatch_status": "個人募集・団体申込一時休止",
+      "group_dispatch_assessment": null,
+      "ehime_dispatch_status": null,
       "official_source_name": "宇城市社会福祉協議会",
-      "official_source_title": "災害ボランティアセンター活動日程",
-      "official_source_url": "https://www.shakyou-uki.jp/oshirase/12239-2/",
-      "source_published_at": "2026-08-23",
-      "source_updated_at": "2026-09-24",
-      "checked_at": "2026-09-25T16:11:00+09:00",
+      "official_source_title": "災害ボランティアセンター一時休止のお知らせ",
+      "official_source_url": "https://www.shakyou-uki.jp/oshirase/12239-2-2-2-2-2-2/",
+      "source_published_at": null,
+      "source_updated_at": "2026-11-26",
+      "checked_at": "2026-12-04T11:38:25+09:00",
       "change_status": "日別公表日程終了後の現況を要確認へ更新",
       "remarks": "センターの活動開始は公式確認できるが、9月15日の個別活動日程は直接確認できないため現行募集数に含めない",
       "outside_kyushu_allowed": null,
       "ehime_participation_allowed": null,
       "outside_prefecture_note": null,
-      "application_form_status": "一般事前登録フォーム掲載・日別日程は9月13日まで確認",
+      "application_form_status": null,
       "safety_note": null,
       "infrastructure_note": null,
       "priority_note": null,
@@ -1295,21 +1024,8 @@ globalThis.VOLUNTEER_DATA = Object.freeze({
         "限定募集から家屋片付け等の本格活動へ移行し、8月15日～23日の日別申込と軽トラック協力を追加"
       ],
       "previous_known_state": "募集中（8月17日～24日・26日～31日）",
-      "application_urls": null,
-      "activity_windows": [
-        {
-          "start_date": "2026-08-20",
-          "end_date": "2026-08-24",
-          "status": "募集中",
-          "form_status": "個人日別フォーム"
-        },
-        {
-          "start_date": "2026-08-26",
-          "end_date": "2026-08-31",
-          "status": "募集中",
-          "form_status": "個人日別フォーム"
-        }
-      ],
+      "application_urls": {},
+      "activity_windows": [],
       "sources": [
         {
           "publisher": "宇城市社会福祉協議会",
@@ -1331,26 +1047,15 @@ globalThis.VOLUNTEER_DATA = Object.freeze({
           "facts_used": "日別事前申込は9月13日まで。9月8日は活動なし。"
         }
       ],
-      "district_capacities": null,
-      "official_information_conflict": "熊本県社会福祉協議会の市町一覧（2026年8月2日）は宇城市を『準備中』と表示。一方、宇城市社会福祉協議会（2026年8月3日）は避難所・物資支援の先行募集、8月4日～8日の事前登録、8月5日以降の家屋支援を掲載。一般募集と限定募集の範囲が異なるため、日別フォームの最新受付状況を優先確認する。",
+      "district_capacities": [],
+      "official_information_conflict": null,
       "portal_coverage_checked_at": null,
-      "recheck_status": "2026年9月25日再確認済み",
+      "recheck_status": "一次情報確認",
       "recheck_note": "2026年9月15日、公式一次情報をゼロベース再確認。予定期間経過だけで現況を推定しない。",
-      "eligibility_currently_applicable": true,
+      "eligibility_currently_applicable": false,
       "researched": true,
       "activity_dates_confirmed": false,
-      "calendar_overrides": {
-        "2026-09-14": {
-          "key": "unknown",
-          "label": "日別活動日程要確認",
-          "countable": false
-        },
-        "2026-09-15": {
-          "key": "unknown",
-          "label": "日別活動日程要確認",
-          "countable": false
-        }
-      }
+      "calendar_overrides": {}
     },
     {
       "municipality": "阿蘇市",
@@ -1586,37 +1291,37 @@ globalThis.VOLUNTEER_DATA = Object.freeze({
     {
       "municipality": "美里町",
       "district": "町内全域",
-      "center_status": "開設・活動中",
-      "recruitment_status": "募集中（事前登録受付・公式ページで人手不足を案内）",
+      "center_status": "閉所",
+      "recruitment_status": "募集終了",
       "activity_start_date": null,
       "activity_end_date": null,
-      "activity_dates_text": "活動日はセンター調整。9月25日確認時点で公式ページが事前登録と人手不足を案内。",
+      "activity_dates_text": "災害ボランティアセンター閉所日 2026-09-18",
       "daily_capacity": null,
       "total_capacity": null,
       "capacity_unit": null,
-      "capacity_disclosed": null,
+      "capacity_disclosed": false,
       "remaining_capacity": null,
       "recruitment_area": null,
       "outside_prefecture_allowed": null,
-      "individual_allowed": true,
+      "individual_allowed": null,
       "group_allowed": null,
       "group_application_available": null,
-      "minimum_age": "中学生以上",
-      "age_conditions": "中学生は保護者同伴、高校生は保護者の参加同意書が必要",
+      "minimum_age": null,
+      "age_conditions": null,
       "activity_types": [
         "家屋内の片付け",
         "家財の搬出",
         "清掃"
       ],
       "activity_description": "家屋内外の片付け、家財等の屋外への搬出・移動。高所作業や危険な建物内の作業は対象外",
-      "application_required": true,
-      "application_method": "公式登録フォームで事前登録。活動日はセンターの調整に従う。",
+      "application_required": null,
+      "application_method": null,
       "application_url": null,
-      "application_deadline": "随時・最新案内を確認",
+      "application_deadline": null,
       "meeting_place": "美里町災害ボランティアセンター（美里町役場砥用庁舎）",
       "address": "熊本県下益城郡美里町三和420",
-      "reception_time": "9:00～",
-      "activity_time": "活動終了予定15:00（センター開設9:00～16:00）",
+      "reception_time": null,
+      "activity_time": null,
       "parking": "原則乗合せ。マイクロバス利用時は台数等を事前連絡",
       "vehicle_access": "センターから活動現場まで参加者側で移動",
       "vehicle_need": "活動現場までは各自移動し、車両提供を依頼（掲載継続）",
@@ -1630,39 +1335,32 @@ globalThis.VOLUNTEER_DATA = Object.freeze({
       "toll_exemption_information": "フォームからNEXCO西日本の災害ボランティア車両無料措置を案内",
       "contact": "0964-47-0065",
       "email": null,
-      "group_dispatch_assessment": "現行募集は休止。以前確認できた団体フォームを現在の団体受入れ又は愛媛県団体受入れとは判定しない",
-      "ehime_dispatch_status": "募集案内掲載・現行フォーム受付終了・県外団体条件要照会",
-      "official_source_name": "美里町社会福祉協議会",
-      "official_source_title": "災害ボランティアセンター",
-      "official_source_url": "https://misatoshakyo.or.jp/pages/455/",
+      "group_dispatch_assessment": null,
+      "ehime_dispatch_status": null,
+      "official_source_name": "熊本県",
+      "official_source_title": "災害ボランティアセンターの閉所",
+      "official_source_url": "https://www.pref.kumamoto.jp/soshiki/27/275523.html",
       "source_published_at": null,
       "source_updated_at": null,
-      "checked_at": "2026-09-25T16:11:00+09:00",
+      "checked_at": "2026-12-04T11:38:25+09:00",
       "change_status": "事前登録受付・人手不足の現行案内を確認",
       "remarks": "公式ページが現在人手不足と明示。活動時間9:00～16:00",
       "outside_kyushu_allowed": null,
       "ehime_participation_allowed": null,
       "outside_prefecture_note": null,
-      "application_form_status": "事前登録受付中",
+      "application_form_status": null,
       "safety_note": null,
       "infrastructure_note": null,
       "priority_note": null,
-      "needs_reconfirmation": true,
+      "needs_reconfirmation": false,
       "information_confidence": "高（公式一次情報を確認）",
       "change_from_previous": "募集休止から8月22～30日の募集へ更新。各日約40人を現行値とする。",
       "changes_from_previous": [
         "募集中（一部日定員到達）から、募集期間内の定員到達による休止へ変更。再開日は公表なし"
       ],
       "previous_known_state": "募集休止（定員到達）",
-      "application_urls": null,
-      "activity_windows": [
-        {
-          "start_date": "2026-08-22",
-          "end_date": "2026-08-30",
-          "status": "募集中",
-          "form_status": "公式受付"
-        }
-      ],
+      "application_urls": {},
+      "activity_windows": [],
       "sources": [
         {
           "publisher": "美里町社会福祉協議会",
@@ -1692,70 +1390,15 @@ globalThis.VOLUNTEER_DATA = Object.freeze({
           "facts_used": "事前登録受付、中学生以上、現在人手不足、9:00～16:00"
         }
       ],
-      "district_capacities": null,
-      "official_information_conflict": "熊本県社会福祉協議会の市町一覧（2026年8月2日）は美里町を『準備中』と表示。美里町社会福祉協議会（2026年8月3日）は8月4日～9日の一次募集と個人・団体フォームを掲載しているため、日別フォームの受付状況を優先確認する。",
+      "district_capacities": [],
+      "official_information_conflict": null,
       "portal_coverage_checked_at": null,
-      "recheck_status": "2026年9月25日再確認済み",
+      "recheck_status": "一次情報確認",
       "recheck_note": "2026年9月15日、公式一次情報をゼロベース再確認。予定期間経過だけで現況を推定しない。",
-      "eligibility_currently_applicable": true,
+      "eligibility_currently_applicable": false,
       "researched": true,
       "activity_dates_confirmed": false,
-      "calendar_overrides": {
-        "2026-08-22": {
-          "key": "unknown",
-          "label": "現行フォーム受付終了・要再確認",
-          "capacity": "約40人／日",
-          "countable": false
-        },
-        "2026-08-23": {
-          "key": "unknown",
-          "label": "現行フォーム受付終了・要再確認",
-          "capacity": "約40人／日",
-          "countable": false
-        },
-        "2026-08-24": {
-          "key": "unknown",
-          "label": "現行フォーム受付終了・要再確認",
-          "capacity": "約40人／日",
-          "countable": false
-        },
-        "2026-08-25": {
-          "key": "unknown",
-          "label": "現行フォーム受付終了・要再確認",
-          "capacity": "約40人／日",
-          "countable": false
-        },
-        "2026-08-26": {
-          "key": "unknown",
-          "label": "現行フォーム受付終了・要再確認",
-          "capacity": "約40人／日",
-          "countable": false
-        },
-        "2026-08-27": {
-          "key": "unknown",
-          "label": "現行フォーム受付終了・要再確認",
-          "capacity": "約40人／日",
-          "countable": false
-        },
-        "2026-08-28": {
-          "key": "unknown",
-          "label": "現行フォーム受付終了・要再確認",
-          "capacity": "約40人／日",
-          "countable": false
-        },
-        "2026-08-29": {
-          "key": "unknown",
-          "label": "現行フォーム受付終了・要再確認",
-          "capacity": "約40人／日",
-          "countable": false
-        },
-        "2026-08-30": {
-          "key": "unknown",
-          "label": "現行フォーム受付終了・要再確認",
-          "capacity": "約40人／日",
-          "countable": false
-        }
-      }
+      "calendar_overrides": {}
     },
     {
       "municipality": "玉東町",
@@ -2684,23 +2327,23 @@ globalThis.VOLUNTEER_DATA = Object.freeze({
     {
       "municipality": "御船町",
       "district": "町内全域",
-      "center_status": "開設・活動中",
-      "recruitment_status": "募集中（センター開設継続。最新の具体的活動日は公式案内で要確認）",
-      "activity_start_date": "2026-09-10",
+      "center_status": "閉所",
+      "recruitment_status": "募集終了",
+      "activity_start_date": null,
       "activity_end_date": null,
-      "activity_dates_text": "センター開設は公式ページで確認。具体的な新規活動日は参加前に公式案内で再確認。",
+      "activity_dates_text": "災害ボランティアセンター閉所日 2026-09-30",
       "daily_capacity": null,
       "total_capacity": null,
       "capacity_unit": null,
-      "capacity_disclosed": null,
+      "capacity_disclosed": false,
       "remaining_capacity": null,
       "recruitment_area": null,
       "outside_prefecture_allowed": null,
-      "individual_allowed": true,
-      "group_allowed": true,
-      "group_application_available": true,
-      "minimum_age": "高校生以上",
-      "age_conditions": "高校生は保護者の参加同意書が必要",
+      "individual_allowed": null,
+      "group_allowed": null,
+      "group_application_available": null,
+      "minimum_age": null,
+      "age_conditions": null,
       "activity_types": [
         "家屋内の片付け",
         "家財の搬出",
@@ -2708,14 +2351,14 @@ globalThis.VOLUNTEER_DATA = Object.freeze({
         "災害ごみの分別・運搬"
       ],
       "activity_description": "室内の片付け・清掃、家具の移動・搬出、災害ごみ仮置場への搬送等",
-      "application_required": true,
-      "application_method": "日別の事前登録。8月24日は団体のみ。参加確定はセンターからの連絡で確認する。",
+      "application_required": null,
+      "application_method": null,
       "application_url": null,
       "application_deadline": null,
       "meeting_place": "御船高校セミナーハウス",
       "address": "熊本県上益城郡御船町木倉1253",
-      "reception_time": "9:00～16:00",
-      "activity_time": "9:00～16:00（ニーズ・天候により休止の場合あり）",
+      "reception_time": null,
+      "activity_time": null,
       "parking": "ふれあい広場第2駐車場",
       "vehicle_access": "センターから活動現場まで参加者側で移動",
       "vehicle_need": "軽トラック提供可能者を募集（掲載継続）",
@@ -2729,51 +2372,32 @@ globalThis.VOLUNTEER_DATA = Object.freeze({
       "toll_exemption_information": "高速道路無料措置あり。事前手続が必要",
       "contact": "070-7628-1357",
       "email": null,
-      "group_dispatch_assessment": "公表済み期間は終了し、現行日程を確認できず。県外、団体、人数及び大型バスは要照会",
-      "ehime_dispatch_status": "8月24日団体のみ・参加可否要照会",
-      "official_source_name": "御船町社会福祉協議会",
-      "official_source_title": "急募！！御船町災害ボランティアセンターよりお知らせです（9/11以降の活動について）",
-      "official_source_url": "https://mifune-shakyo.jp/pages/51/detail=1/b_id=269/r_id=61",
-      "source_published_at": "2026-08-04",
-      "source_updated_at": "2026-09-10",
-      "checked_at": "2026-09-25T16:11:00+09:00",
+      "group_dispatch_assessment": null,
+      "ehime_dispatch_status": null,
+      "official_source_name": "熊本県",
+      "official_source_title": "災害ボランティアセンターの閉所",
+      "official_source_url": "https://www.pref.kumamoto.jp/soshiki/27/275523.html",
+      "source_published_at": null,
+      "source_updated_at": null,
+      "checked_at": "2026-12-04T11:38:25+09:00",
       "change_status": "旧日程を現況扱いせず要確認へ更新",
       "remarks": "確認できた公表日程は8月31日まで",
       "outside_kyushu_allowed": null,
       "ehime_participation_allowed": null,
       "outside_prefecture_note": null,
-      "application_form_status": "現況要確認",
+      "application_form_status": null,
       "safety_note": null,
       "infrastructure_note": null,
       "priority_note": null,
-      "needs_reconfirmation": true,
+      "needs_reconfirmation": false,
       "information_confidence": "高（公式一次情報を確認）",
       "change_from_previous": "8月24日以降の日程を更新し、団体のみの日を分離。活動なしの日も明示。",
       "changes_from_previous": [
         "8月3日～8日の募集期間が終了。8月9日以降の追加日程を確認できないため、募集中とは判定しない"
       ],
       "previous_known_state": "情報未確認（8月16日～22日・人数上限あり）",
-      "application_urls": null,
-      "activity_windows": [
-        {
-          "start_date": "2026-08-24",
-          "end_date": "2026-08-24",
-          "status": "団体受付",
-          "form_status": "団体のみ"
-        },
-        {
-          "start_date": "2026-08-25",
-          "end_date": "2026-08-25",
-          "status": "募集中",
-          "form_status": "日別受付"
-        },
-        {
-          "start_date": "2026-08-27",
-          "end_date": "2026-08-29",
-          "status": "募集中",
-          "form_status": "日別受付"
-        }
-      ],
+      "application_urls": {},
+      "activity_windows": [],
       "sources": [
         {
           "publisher": "御船町社会福祉協議会",
@@ -2802,76 +2426,35 @@ globalThis.VOLUNTEER_DATA = Object.freeze({
           "facts_used": "既知募集期間、8月9日以降の追加予定、軽トラック協力"
         }
       ],
-      "district_capacities": null,
+      "district_capacities": [],
       "official_information_conflict": null,
       "portal_coverage_checked_at": null,
-      "recheck_status": "2026年9月25日再確認済み",
+      "recheck_status": "一次情報確認",
       "recheck_note": "2026年9月15日、公式一次情報をゼロベース再確認。予定期間経過だけで現況を推定しない。",
-      "eligibility_currently_applicable": true,
+      "eligibility_currently_applicable": false,
       "researched": true,
       "activity_dates_confirmed": false,
-      "calendar_overrides": {
-        "2026-08-24": {
-          "key": "recruiting",
-          "label": "団体のみ",
-          "countable": true
-        },
-        "2026-08-25": {
-          "key": "recruiting",
-          "label": "募集中",
-          "countable": true
-        },
-        "2026-08-26": {
-          "key": "none",
-          "label": "活動なし",
-          "countable": false
-        },
-        "2026-08-27": {
-          "key": "recruiting",
-          "label": "募集中",
-          "countable": true
-        },
-        "2026-08-28": {
-          "key": "recruiting",
-          "label": "募集中",
-          "countable": true
-        },
-        "2026-08-29": {
-          "key": "recruiting",
-          "label": "募集中",
-          "countable": true
-        },
-        "2026-08-30": {
-          "key": "none",
-          "label": "活動なし",
-          "countable": false
-        },
-        "2026-08-31": {
-          "key": "none",
-          "label": "活動なし",
-          "countable": false
-        }
-      }
+      "calendar_overrides": {}
     },
     {
       "municipality": "嘉島町",
       "district": "町内全域",
-      "center_status": "閉所（8月31日）",
-      "recruitment_status": "募集終了・災害ボランティアセンター閉所（8月31日）",
+      "center_status": "閉所",
+      "recruitment_status": "募集終了",
       "activity_start_date": null,
       "activity_end_date": null,
-      "activity_dates_text": "8月24日確認時、公式サイトをTLS証明書エラーで取得できず。8月21～22日の旧募集案内を現況へ流用しない。",
+      "activity_dates_text": "災害ボランティアセンター閉所日 2026-08-31",
       "daily_capacity": null,
       "total_capacity": null,
-      "capacity_unit": "人／日",
-      "capacity_disclosed": null,
+      "capacity_unit": null,
+      "capacity_disclosed": false,
       "remaining_capacity": null,
       "recruitment_area": null,
       "outside_prefecture_allowed": null,
-      "individual_allowed": true,
+      "individual_allowed": null,
       "group_allowed": null,
       "group_application_available": null,
-      "minimum_age": "中学生以上",
+      "minimum_age": null,
       "age_conditions": null,
       "activity_types": [
         "避難所支援",
@@ -2881,13 +2464,13 @@ globalThis.VOLUNTEER_DATA = Object.freeze({
         "災害ボランティアセンター運営支援"
       ],
       "activity_description": "避難所での物資仕分け・清掃、災害ボランティアセンター運営、在宅要援護世帯等の家屋掃除・片付け支援。建物の安全確保を優先",
-      "application_required": true,
-      "application_method": "8月21日～22日の事前受付案内を確認。現行フォームは受付終了のため、人数・対象地域・団体条件・再開は公式ホームページとセンターへ要確認。",
+      "application_required": null,
+      "application_method": null,
       "application_url": null,
-      "application_deadline": "8月9日・10日分は受付終了",
+      "application_deadline": null,
       "meeting_place": "嘉島町福祉センター",
       "address": "熊本県上益城郡嘉島町上島551",
-      "reception_time": "9:00～16:00",
+      "reception_time": null,
       "activity_time": null,
       "parking": "嘉島町町民会館駐車場",
       "vehicle_access": null,
@@ -2902,39 +2485,32 @@ globalThis.VOLUNTEER_DATA = Object.freeze({
       "toll_exemption_information": null,
       "contact": "096-237-2981",
       "email": null,
-      "group_dispatch_assessment": "県内居住者の個人募集を確認。団体、県外団体、人数及び大型バス条件は未公表",
-      "ehime_dispatch_status": "現行フォーム受付終了・愛媛県参加可否要照会",
-      "official_source_name": "嘉島町",
-      "official_source_title": "令和8年熊本地震に関する情報（嘉島町災害ボランティアセンター閉所）",
-      "official_source_url": "https://www.town.kumamoto-kashima.lg.jp/q/aview/55/6035.html",
-      "source_published_at": "2026-08-05",
-      "source_updated_at": "2026-09-15",
-      "checked_at": "2026-09-25T16:11:00+09:00",
+      "group_dispatch_assessment": null,
+      "ehime_dispatch_status": null,
+      "official_source_name": "熊本県",
+      "official_source_title": "災害ボランティアセンターの閉所",
+      "official_source_url": "https://www.pref.kumamoto.jp/soshiki/27/275523.html",
+      "source_published_at": null,
+      "source_updated_at": null,
+      "checked_at": "2026-12-04T11:38:25+09:00",
       "change_status": "旧日程を現況扱いせず要確認へ更新",
       "remarks": "最新募集条件を直接確認できず",
       "outside_kyushu_allowed": null,
       "ehime_participation_allowed": null,
       "outside_prefecture_note": null,
-      "application_form_status": "現況要確認",
+      "application_form_status": null,
       "safety_note": null,
       "infrastructure_note": null,
       "priority_note": null,
-      "needs_reconfirmation": true,
+      "needs_reconfirmation": false,
       "information_confidence": "高（公式一次情報を確認）",
       "change_from_previous": "未確認から8月21～22日の事前受付へ更新。対象地域・人数・団体条件は要照会。",
       "changes_from_previous": [
         "8月8日～10日を追加後、8月9日・10日は受付終了。8月11日～16日は活動休止"
       ],
       "previous_known_state": "情報未確認（8月17日以降要確認）",
-      "application_urls": null,
-      "activity_windows": [
-        {
-          "start_date": "2026-08-21",
-          "end_date": "2026-08-22",
-          "status": "事前受付",
-          "form_status": "公式案内"
-        }
-      ],
+      "application_urls": {},
+      "activity_windows": [],
       "sources": [
         {
           "publisher": "嘉島町社会福祉協議会",
@@ -2973,73 +2549,32 @@ globalThis.VOLUNTEER_DATA = Object.freeze({
           "facts_used": "8月21～22日の事前受付案内、現行フォーム受付終了"
         }
       ],
-      "district_capacities": null,
-      "official_information_conflict": "7月31日の開設記事には『受け入れは今しばらくお待ちください』との記載が残る一方、同日付の事前受付記事と現在受付中の日別フォームがある。更新時刻が確認できる事前受付記事・フォームの現況を現在状態の根拠として採用",
+      "district_capacities": [],
+      "official_information_conflict": null,
       "portal_coverage_checked_at": null,
-      "recheck_status": "2026年9月25日再確認済み",
+      "recheck_status": "一次情報確認",
       "recheck_note": "2026年9月15日、公式一次情報をゼロベース再確認。予定期間経過だけで現況を推定しない。",
       "eligibility_currently_applicable": false,
       "researched": true,
       "activity_dates_confirmed": false,
-      "calendar_overrides": {
-        "2026-08-24": {
-          "key": "unknown",
-          "label": "公式サイト取得不能・要確認",
-          "countable": false
-        },
-        "2026-08-25": {
-          "key": "unknown",
-          "label": "公式サイト取得不能・要確認",
-          "countable": false
-        },
-        "2026-08-26": {
-          "key": "unknown",
-          "label": "公式サイト取得不能・要確認",
-          "countable": false
-        },
-        "2026-08-27": {
-          "key": "unknown",
-          "label": "公式サイト取得不能・要確認",
-          "countable": false
-        },
-        "2026-08-28": {
-          "key": "unknown",
-          "label": "公式サイト取得不能・要確認",
-          "countable": false
-        },
-        "2026-08-29": {
-          "key": "unknown",
-          "label": "公式サイト取得不能・要確認",
-          "countable": false
-        },
-        "2026-08-30": {
-          "key": "unknown",
-          "label": "公式サイト取得不能・要確認",
-          "countable": false
-        },
-        "2026-08-31": {
-          "key": "unknown",
-          "label": "公式サイト取得不能・要確認",
-          "countable": false
-        }
-      }
+      "calendar_overrides": {}
     },
     {
       "municipality": "益城町",
       "district": "町内全域",
-      "center_status": "開設・活動中",
-      "recruitment_status": "現況要確認（9月6日分は受付終了、以降の新募集を確認できず）",
+      "center_status": "閉所",
+      "recruitment_status": "募集終了",
       "activity_start_date": null,
-      "activity_end_date": "2026-09-06",
-      "activity_dates_text": "9月6日分は募集人数30人程度に達して受付終了。9月7日以降の現況を推定しない。",
-      "daily_capacity": 30,
+      "activity_end_date": null,
+      "activity_dates_text": "災害ボランティアセンター閉所日 2026-10-09",
+      "daily_capacity": null,
       "total_capacity": null,
-      "capacity_unit": "人／日",
-      "capacity_disclosed": true,
+      "capacity_unit": null,
+      "capacity_disclosed": false,
       "remaining_capacity": null,
       "recruitment_area": null,
       "outside_prefecture_allowed": null,
-      "individual_allowed": true,
+      "individual_allowed": null,
       "group_allowed": null,
       "group_application_available": null,
       "minimum_age": null,
@@ -3051,14 +2586,14 @@ globalThis.VOLUNTEER_DATA = Object.freeze({
         "災害ごみの分別・運搬"
       ],
       "activity_description": "住居内・敷地内の後片付けと掃除、使えなくなった生活用品・家具類の仮置場への運搬。",
-      "application_required": true,
-      "application_method": "第3期公式申込フォーム。各日30人で、定員到達時は受付終了。",
+      "application_required": null,
+      "application_method": null,
       "application_url": null,
-      "application_deadline": "第3期8月24日～28日・各日30人。",
+      "application_deadline": null,
       "meeting_place": "益城町保健福祉センター はぴねす",
       "address": "熊本県上益城郡益城町惣領1470",
-      "reception_time": "9:00～",
-      "activity_time": "9:30～16:00（15:30までにセンターへ戻り、16:00までに活動報告）",
+      "reception_time": null,
+      "activity_time": null,
       "parking": null,
       "vehicle_access": null,
       "vehicle_need": "軽トラック提供可能者を歓迎",
@@ -3072,39 +2607,32 @@ globalThis.VOLUNTEER_DATA = Object.freeze({
       "toll_exemption_information": null,
       "contact": "090-5290-4050",
       "email": null,
-      "group_dispatch_assessment": "個人募集を確認。県外団体、1団体当たり人数及び大型バス条件は要照会",
-      "ehime_dispatch_status": "募集中・団体受入要照会",
+      "group_dispatch_assessment": null,
+      "ehime_dispatch_status": null,
       "official_source_name": "益城町社会福祉協議会",
-      "official_source_title": "災害ボランティアセンターお知らせ",
-      "official_source_url": "https://www.mashiki-shakyo.or.jp/news/",
-      "source_published_at": "2026-08-06",
-      "source_updated_at": "2026-09-03",
-      "checked_at": "2026-09-25T16:11:00+09:00",
+      "official_source_title": "災害ボランティアセンターの閉所",
+      "official_source_url": "https://www.mashiki-shakyo.or.jp/news/2111/",
+      "source_published_at": null,
+      "source_updated_at": null,
+      "checked_at": "2026-12-04T11:38:25+09:00",
       "change_status": "9月6日受付終了・以降要確認へ更新",
       "remarks": "9月6日分は30人程度到達で受付終了。後続日程を確認できないため現行募集数に含めない",
       "outside_kyushu_allowed": null,
       "ehime_participation_allowed": null,
       "outside_prefecture_note": null,
-      "application_form_status": "9月6日受付終了・以降要確認",
+      "application_form_status": null,
       "safety_note": null,
       "infrastructure_note": null,
       "priority_note": null,
-      "needs_reconfirmation": true,
+      "needs_reconfirmation": false,
       "information_confidence": "高（公式一次情報を確認）",
       "change_from_previous": "休止後の未確認状態から、第3期8月24～28日・各日30人へ更新。",
       "changes_from_previous": [
         "第1期30人程度／日の定員到達後、8月7日～10日は追加40人を含む70人程度／日で再募集。8月11日～16日は休止"
       ],
       "previous_known_state": "情報未確認（8月17日以降の再開条件要確認）",
-      "application_urls": null,
-      "activity_windows": [
-        {
-          "start_date": "2026-08-24",
-          "end_date": "2026-08-28",
-          "status": "募集中",
-          "form_status": "第3期公式受付"
-        }
-      ],
+      "application_urls": {},
+      "activity_windows": [],
       "sources": [
         {
           "publisher": "益城町社会福祉協議会",
@@ -3143,59 +2671,28 @@ globalThis.VOLUNTEER_DATA = Object.freeze({
           "facts_used": "9月6日募集30人程度到達・受付終了"
         }
       ],
-      "district_capacities": null,
+      "district_capacities": [],
       "official_information_conflict": null,
       "portal_coverage_checked_at": null,
-      "recheck_status": "2026年9月25日再確認済み",
+      "recheck_status": "一次情報確認",
       "recheck_note": "2026年9月15日、公式一次情報をゼロベース再確認。予定期間経過だけで現況を推定しない。",
       "eligibility_currently_applicable": false,
       "researched": true,
       "activity_dates_confirmed": false,
-      "calendar_overrides": {
-        "2026-08-24": {
-          "key": "recruiting",
-          "label": "第3期募集中・30人／日",
-          "capacity": "30人／日",
-          "countable": true
-        },
-        "2026-08-25": {
-          "key": "recruiting",
-          "label": "第3期募集中・30人／日",
-          "capacity": "30人／日",
-          "countable": true
-        },
-        "2026-08-26": {
-          "key": "recruiting",
-          "label": "第3期募集中・30人／日",
-          "capacity": "30人／日",
-          "countable": true
-        },
-        "2026-08-27": {
-          "key": "recruiting",
-          "label": "第3期募集中・30人／日",
-          "capacity": "30人／日",
-          "countable": true
-        },
-        "2026-08-28": {
-          "key": "recruiting",
-          "label": "第3期募集中・30人／日",
-          "capacity": "30人／日",
-          "countable": true
-        }
-      }
+      "calendar_overrides": {}
     },
     {
       "municipality": "甲佐町",
       "district": "町内全域",
-      "center_status": "開設・募集準備中",
-      "recruitment_status": "募集終了（9月12日まで。以降の新しい募集日程を確認できず）",
+      "center_status": "閉所",
+      "recruitment_status": "募集終了",
       "activity_start_date": null,
       "activity_end_date": null,
-      "activity_dates_text": "8月29日までの公表日程は必要人数到達で受付終了。8月30日以降は決まり次第公式告知を確認する。",
+      "activity_dates_text": "災害ボランティアセンター閉所日 2026-09-30",
       "daily_capacity": null,
       "total_capacity": null,
-      "capacity_unit": "人／日",
-      "capacity_disclosed": null,
+      "capacity_unit": null,
+      "capacity_disclosed": false,
       "remaining_capacity": null,
       "recruitment_area": null,
       "outside_prefecture_allowed": null,
@@ -3203,20 +2700,20 @@ globalThis.VOLUNTEER_DATA = Object.freeze({
       "group_allowed": null,
       "group_application_available": null,
       "minimum_age": null,
-      "age_conditions": "個人申込フォームに年齢入力欄はあるが、最低年齢の公表なし。",
+      "age_conditions": null,
       "activity_types": [
         "家屋内の片付け",
         "瓦・がれき等の撤去",
         "家財の搬出"
       ],
       "activity_description": "被災者宅の片付け、割れた瓦の片付けなど。現地確認や活動調整のため待機となる場合あり。",
-      "application_required": true,
-      "application_method": "8月29日まで受付終了。8月30日以降の募集日程・申込方法は決まり次第公式告知を確認する。",
+      "application_required": null,
+      "application_method": null,
       "application_url": null,
-      "application_deadline": "8月29日まで必要人数到達で受付終了。8月30日以降は未定。",
+      "application_deadline": null,
       "meeting_place": "甲佐町老人いこいの家（甲佐町災害ボランティアセンター）",
       "address": "熊本県上益城郡甲佐町岩下24",
-      "reception_time": "申込・問合せは平日9:00～16:00。当日のボランティア受付は9:30締切。",
+      "reception_time": null,
       "activity_time": null,
       "parking": null,
       "vehicle_access": null,
@@ -3231,31 +2728,31 @@ globalThis.VOLUNTEER_DATA = Object.freeze({
       "toll_exemption_information": null,
       "contact": "096-234-1192",
       "email": null,
-      "group_dispatch_assessment": "8月29日まで必要人数到達で受付終了。愛媛県団体、人数及び大型バスは個別調整が必要",
-      "ehime_dispatch_status": "8月29日まで受付終了・以降の参加条件要照会",
-      "official_source_name": "熊本市（県内災害ボランティア募集情報）",
-      "official_source_title": "「くまもとアプリ」に熊本県内の災害ボランティア募集情報を掲載",
-      "official_source_url": "https://www.city.kumamoto.jp/kiji00372213/index.html",
+      "group_dispatch_assessment": null,
+      "ehime_dispatch_status": null,
+      "official_source_name": "甲佐町",
+      "official_source_title": "災害ボランティアセンターの閉所",
+      "official_source_url": "https://www.town.kosa.lg.jp/q/aview/51/13538.html",
       "source_published_at": null,
-      "source_updated_at": "2026-09-15",
-      "checked_at": "2026-09-25T16:11:00+09:00",
+      "source_updated_at": null,
+      "checked_at": "2026-12-04T11:38:25+09:00",
       "change_status": "旧日程を現況扱いせず要確認へ更新",
       "remarks": "8月29日までの受付終了後の新日程を確認できず",
       "outside_kyushu_allowed": null,
       "ehime_participation_allowed": null,
       "outside_prefecture_note": "現行ページで8月29日までの受付終了と以降未定を確認。県外・愛媛県の参加条件は現行条件として断定しない。",
-      "application_form_status": "現況要確認",
+      "application_form_status": null,
       "safety_note": null,
       "infrastructure_note": null,
       "priority_note": null,
-      "needs_reconfirmation": true,
+      "needs_reconfirmation": false,
       "information_confidence": "高（公式一次情報を確認）",
       "change_from_previous": "近日募集予定・詳細未確認から、8月29日まで受付終了・以降未定へ更新。",
       "changes_from_previous": [
         "8月5日～7日の20人程度／日募集から、8月12日までの募集締切へ変更。8月8日は活動中止、8月13日以降は近日募集予定"
       ],
       "previous_known_state": "受付終了・団体は要調整",
-      "application_urls": null,
+      "application_urls": {},
       "activity_windows": [],
       "sources": [
         {
@@ -3268,66 +2765,15 @@ globalThis.VOLUNTEER_DATA = Object.freeze({
           "facts_used": "8月29日まで必要人数到達で受付終了、8月30日以降は未定"
         }
       ],
-      "district_capacities": null,
+      "district_capacities": [],
       "official_information_conflict": null,
       "portal_coverage_checked_at": null,
-      "recheck_status": "2026年9月25日再確認済み",
+      "recheck_status": "一次情報確認",
       "recheck_note": "2026年9月15日、公式一次情報をゼロベース再確認。予定期間経過だけで現況を推定しない。",
       "eligibility_currently_applicable": false,
       "researched": true,
       "activity_dates_confirmed": false,
-      "calendar_overrides": {
-        "2026-08-22": {
-          "key": "full",
-          "label": "必要人数到達・受付終了",
-          "countable": false
-        },
-        "2026-08-23": {
-          "key": "full",
-          "label": "必要人数到達・受付終了",
-          "countable": false
-        },
-        "2026-08-24": {
-          "key": "full",
-          "label": "必要人数到達・受付終了",
-          "countable": false
-        },
-        "2026-08-25": {
-          "key": "full",
-          "label": "必要人数到達・受付終了",
-          "countable": false
-        },
-        "2026-08-26": {
-          "key": "full",
-          "label": "必要人数到達・受付終了",
-          "countable": false
-        },
-        "2026-08-27": {
-          "key": "full",
-          "label": "必要人数到達・受付終了",
-          "countable": false
-        },
-        "2026-08-28": {
-          "key": "full",
-          "label": "必要人数到達・受付終了",
-          "countable": false
-        },
-        "2026-08-29": {
-          "key": "full",
-          "label": "必要人数到達・受付終了",
-          "countable": false
-        },
-        "2026-08-30": {
-          "key": "unknown",
-          "label": "8月30日以降は未定",
-          "countable": false
-        },
-        "2026-08-31": {
-          "key": "unknown",
-          "label": "8月30日以降は未定",
-          "countable": false
-        }
-      }
+      "calendar_overrides": {}
     },
     {
       "municipality": "山都町",
@@ -3409,15 +2855,15 @@ globalThis.VOLUNTEER_DATA = Object.freeze({
     {
       "municipality": "氷川町",
       "district": "町内全域",
-      "center_status": "開設・活動中",
-      "recruitment_status": "募集中（9月15日更新の県内公式一覧で募集継続を確認）",
-      "activity_start_date": null,
-      "activity_end_date": null,
-      "activity_dates_text": "熊本市公式の県内災害ボランティア募集情報で氷川町を募集中として掲載。活動日・定員は参加前に各センター公式情報で確認。",
+      "center_status": "開設",
+      "recruitment_status": "募集告知あり・空き枠は詳細要確認",
+      "activity_start_date": "2026-12-05",
+      "activity_end_date": "2026-12-05",
+      "activity_dates_text": "12月5日、当日受付9:00～9:30。事前登録。中学生以上で、未成年者は公式告知の同伴・同意書要件を確認。",
       "daily_capacity": null,
       "total_capacity": null,
       "capacity_unit": null,
-      "capacity_disclosed": null,
+      "capacity_disclosed": false,
       "remaining_capacity": null,
       "recruitment_area": null,
       "outside_prefecture_allowed": null,
@@ -3425,7 +2871,7 @@ globalThis.VOLUNTEER_DATA = Object.freeze({
       "group_allowed": null,
       "group_application_available": null,
       "minimum_age": "中学生以上",
-      "age_conditions": "中学生は保護者同伴。高校生以下は保護者の理解・同意が必要。高校生は同意書提出。",
+      "age_conditions": "中学生は保護者同伴。高校生以下は保護者の参加同意書を提出。",
       "activity_types": [
         "家財の搬出",
         "家屋内の片付け",
@@ -3436,12 +2882,12 @@ globalThis.VOLUNTEER_DATA = Object.freeze({
       ],
       "activity_description": "被災者向けニーズ受付例として、倒れた家具・家財の移動整理、割れたガラスや小物の片付け清掃、壊れた家具・災害ごみの搬出、敷地内の瓦・ブロック片付け等を公表。参加者の活動日程は未公表。",
       "application_required": true,
-      "application_method": "公式Googleフォームによる事前登録。中学生以上。中学生は保護者同伴、高校生は同意書が必要。",
-      "application_url": null,
-      "application_deadline": "日別の受付状況による",
+      "application_method": "公式告知の事前申込フォームで確認",
+      "application_url": "https://forms.gle/71hR3Nca1VreAwFG8",
+      "application_deadline": null,
       "meeting_place": "氷川町災害ボランティアセンター（氷川町屋内ゲートボール場）",
       "address": "熊本県八代郡氷川町島地636番地1",
-      "reception_time": "9:00～10:00",
+      "reception_time": "9:00～9:30",
       "activity_time": null,
       "parking": null,
       "vehicle_access": null,
@@ -3456,20 +2902,20 @@ globalThis.VOLUNTEER_DATA = Object.freeze({
       "toll_exemption_information": null,
       "contact": "080-5799-8428 / 080-5799-8429",
       "email": null,
-      "group_dispatch_assessment": "現行記事では対象地域・全国募集・団体受入条件が未公表。1団体当たり人数及び大型バス条件を含め要照会",
-      "ehime_dispatch_status": "全国募集中・参加確定要確認",
-      "official_source_name": "熊本市（県内災害ボランティア募集情報）",
-      "official_source_title": "「くまもとアプリ」に熊本県内の災害ボランティア募集情報を掲載",
-      "official_source_url": "https://www.city.kumamoto.jp/kiji00372213/index.html",
-      "source_published_at": "2026-08-24",
-      "source_updated_at": "2026-09-15",
-      "checked_at": "2026-09-25T16:11:00+09:00",
+      "group_dispatch_assessment": null,
+      "ehime_dispatch_status": null,
+      "official_source_name": "氷川町社会福祉協議会",
+      "official_source_title": "災害ボランティア募集 12月5日",
+      "official_source_url": "https://hikawa-syakyo.jp/news/%E3%80%90%E6%B0%B7%E5%B7%9D%E7%94%BA%E7%81%BD%E5%AE%B3%EF%BD%96%EF%BD%83%E3%80%91%E7%81%BD%E5%AE%B3%E3%83%9C%E3%83%A9%E3%83%B3%E3%83%86%E3%82%A3%E3%82%A2%E5%8B%9F%E9%9B%86%E3%81%AE%E3%81%8A-15/",
+      "source_published_at": null,
+      "source_updated_at": "2026-12-01",
+      "checked_at": "2026-12-04T11:38:25+09:00",
       "change_status": "旧日程を現況扱いせず要確認へ更新",
       "remarks": "確認できた公表日程は9月3日まで",
       "outside_kyushu_allowed": null,
       "ehime_participation_allowed": null,
       "outside_prefecture_note": "現行記事では対象地域・県外参加条件の明記なし。団体受入条件は別途確認が必要。",
-      "application_form_status": "現況要確認",
+      "application_form_status": "申込導線確認・受付枠未確認",
       "safety_note": "熱中症警戒アラート発表時は活動内容の変更又は中止の場合あり",
       "infrastructure_note": null,
       "priority_note": null,
@@ -3480,15 +2926,10 @@ globalThis.VOLUNTEER_DATA = Object.freeze({
         "募集準備中から、8月8日～12日の全国募集へ変更"
       ],
       "previous_known_state": "募集中（8月14日～20日・8月17日休止）",
-      "application_urls": null,
-      "activity_windows": [
-        {
-          "start_date": "2026-08-21",
-          "end_date": "2026-08-27",
-          "status": "募集中",
-          "form_status": "8月24日休止"
-        }
-      ],
+      "application_urls": {
+        "individual": "https://forms.gle/71hR3Nca1VreAwFG8"
+      },
+      "activity_windows": [],
       "sources": [
         {
           "publisher": "氷川町社会福祉協議会",
@@ -3535,84 +2976,28 @@ globalThis.VOLUNTEER_DATA = Object.freeze({
           "facts_used": "8月8日～12日、全国募集、熱中症時の変更又は中止"
         }
       ],
-      "district_capacities": null,
+      "district_capacities": [],
       "official_information_conflict": null,
       "portal_coverage_checked_at": null,
-      "recheck_status": "2026年9月25日再確認済み",
+      "recheck_status": "一次情報確認",
       "recheck_note": "2026年9月15日、公式一次情報をゼロベース再確認。予定期間経過だけで現況を推定しない。",
-      "eligibility_currently_applicable": true,
+      "eligibility_currently_applicable": false,
       "researched": true,
-      "activity_dates_confirmed": false,
-      "calendar_overrides": {
-        "2026-08-24": {
-          "key": "none",
-          "label": "活動休止",
-          "countable": false
-        },
-        "2026-08-25": {
-          "key": "recruiting",
-          "label": "8/21～27募集期間",
-          "countable": true
-        },
-        "2026-08-26": {
-          "key": "recruiting",
-          "label": "8/21～27募集期間",
-          "countable": true
-        },
-        "2026-08-27": {
-          "key": "recruiting",
-          "label": "8/21～27募集期間",
-          "countable": true
-        },
-        "2026-08-28": {
-          "key": "recruiting",
-          "label": "8/28～9/3募集中",
-          "countable": true
-        },
-        "2026-08-29": {
-          "key": "recruiting",
-          "label": "8/28～9/3募集中",
-          "countable": true
-        },
-        "2026-08-30": {
-          "key": "recruiting",
-          "label": "8/28～9/3募集中",
-          "countable": true
-        },
-        "2026-08-31": {
-          "key": "none",
-          "label": "仮置場休業のため活動休止",
-          "countable": false
-        },
-        "2026-09-01": {
-          "key": "recruiting",
-          "label": "8/28～9/3募集中",
-          "countable": true
-        },
-        "2026-09-02": {
-          "key": "recruiting",
-          "label": "8/28～9/3募集中",
-          "countable": true
-        },
-        "2026-09-03": {
-          "key": "recruiting",
-          "label": "8/28～9/3募集中",
-          "countable": true
-        }
-      }
+      "activity_dates_confirmed": true,
+      "calendar_overrides": {}
     },
     {
       "municipality": "芦北町",
       "district": null,
-      "center_status": "閉所（8月31日）",
-      "recruitment_status": "募集終了・災害ボランティアセンター閉所（8月31日）",
+      "center_status": "閉所",
+      "recruitment_status": "募集終了",
       "activity_start_date": null,
-      "activity_end_date": "2026-08-31",
-      "activity_dates_text": "芦北町社会福祉協議会が8月31日に災害ボランティアセンター閉所を公表。",
+      "activity_end_date": null,
+      "activity_dates_text": "災害ボランティアセンター閉所日 2026-08-31",
       "daily_capacity": null,
       "total_capacity": null,
       "capacity_unit": null,
-      "capacity_disclosed": null,
+      "capacity_disclosed": false,
       "remaining_capacity": null,
       "recruitment_area": null,
       "outside_prefecture_allowed": null,
@@ -3623,13 +3008,13 @@ globalThis.VOLUNTEER_DATA = Object.freeze({
       "age_conditions": null,
       "activity_types": [],
       "activity_description": null,
-      "application_required": false,
-      "application_method": "募集終了",
+      "application_required": null,
+      "application_method": null,
       "application_url": null,
-      "application_deadline": "終了",
+      "application_deadline": null,
       "meeting_place": null,
       "address": null,
-      "reception_time": "9:00～16:00",
+      "reception_time": null,
       "activity_time": null,
       "parking": null,
       "vehicle_access": null,
@@ -3644,31 +3029,31 @@ globalThis.VOLUNTEER_DATA = Object.freeze({
       "toll_exemption_information": null,
       "contact": "080-5799-8377 / 080-5799-8379",
       "email": null,
-      "group_dispatch_assessment": "一般公開募集は終了。事前登録者への必要時個別依頼方式で、愛媛県団体・大型バス・駐車場所及び人数は要照会",
-      "ehime_dispatch_status": "事前登録者への個別依頼・参加条件要照会",
-      "official_source_name": "芦北町社会福祉協議会",
-      "official_source_title": "災害ボランティアセンター閉所",
-      "official_source_url": "https://www.ashikita-shakyo.com/news/",
-      "source_published_at": "2026-08-31",
-      "source_updated_at": "2026-08-31",
-      "checked_at": "2026-09-25T16:11:00+09:00",
+      "group_dispatch_assessment": null,
+      "ehime_dispatch_status": null,
+      "official_source_name": "熊本県",
+      "official_source_title": "災害ボランティアセンターの閉所",
+      "official_source_url": "https://www.pref.kumamoto.jp/soshiki/27/275523.html",
+      "source_published_at": null,
+      "source_updated_at": null,
+      "checked_at": "2026-12-04T11:38:25+09:00",
       "change_status": "8月31日閉所を確認",
       "remarks": "8月31日閉所",
       "outside_kyushu_allowed": null,
       "ehime_participation_allowed": null,
       "outside_prefecture_note": "公式に鹿児島県など県外居住者を明示。愛媛県を含むとは明示されていない。",
-      "application_form_status": "終了",
+      "application_form_status": null,
       "safety_note": null,
       "infrastructure_note": null,
       "priority_note": null,
-      "needs_reconfirmation": true,
+      "needs_reconfirmation": false,
       "information_confidence": "高（公式一次情報を確認）",
       "change_from_previous": "一般公開募集終了後の運営方式を確認し、事前登録者への個別依頼として表示。",
       "changes_from_previous": [
         "情報未確認から、8月7日活動開始、8月9日～14日の地域限定個人・団体募集へ変更"
       ],
       "previous_known_state": "情報未確認（8月17日以降の通常VC移行条件要確認）",
-      "application_urls": null,
+      "application_urls": {},
       "activity_windows": [],
       "sources": [
         {
@@ -3726,21 +3111,15 @@ globalThis.VOLUNTEER_DATA = Object.freeze({
           "facts_used": "8月31日の災害ボランティアセンター閉所"
         }
       ],
-      "district_capacities": null,
+      "district_capacities": [],
       "official_information_conflict": null,
       "portal_coverage_checked_at": null,
-      "recheck_status": "2026年9月25日再確認済み",
+      "recheck_status": "一次情報確認",
       "recheck_note": "2026年9月15日、公式一次情報をゼロベース再確認。予定期間経過だけで現況を推定しない。",
       "eligibility_currently_applicable": false,
       "researched": true,
       "activity_dates_confirmed": false,
-      "calendar_overrides": {
-        "2026-09-15": {
-          "key": "none",
-          "label": "災害VC閉所済み",
-          "countable": false
-        }
-      }
+      "calendar_overrides": {}
     },
     {
       "municipality": "津奈木町",
@@ -4609,23 +3988,23 @@ globalThis.VOLUNTEER_DATA = Object.freeze({
     {
       "municipality": "熊本市",
       "district": "市内全域",
-      "center_status": "開設・活動中",
-      "recruitment_status": "第7期（9月21日～27日）。9月25日はニーズ調査のため一般ボランティア募集なし",
-      "activity_start_date": "2026-09-21",
-      "activity_end_date": "2026-09-27",
-      "activity_dates_text": "第7期は9月21日～27日。9月24日・25日はニーズ調査のため一般ボランティア募集なし。",
+      "center_status": "閉所",
+      "recruitment_status": "募集終了",
+      "activity_start_date": null,
+      "activity_end_date": null,
+      "activity_dates_text": "災害ボランティアセンター閉所日 2026-10-18",
       "daily_capacity": null,
       "total_capacity": null,
       "capacity_unit": null,
-      "capacity_disclosed": null,
+      "capacity_disclosed": false,
       "remaining_capacity": null,
       "recruitment_area": null,
       "outside_prefecture_allowed": null,
-      "individual_allowed": true,
+      "individual_allowed": null,
       "group_allowed": null,
       "group_application_available": null,
-      "minimum_age": "高校生以上",
-      "age_conditions": "高校生以上の健康な方",
+      "minimum_age": null,
+      "age_conditions": null,
       "activity_types": [
         "家屋内の片付け",
         "家財の搬出",
@@ -4633,14 +4012,14 @@ globalThis.VOLUNTEER_DATA = Object.freeze({
         "物資の仕分け・運搬"
       ],
       "activity_description": "家屋内外の片付け、清掃、家具等の搬出、支援物資等の仕分け。軽トラック提供者を歓迎。",
-      "application_required": true,
-      "application_method": "第6期公式案内に従い事前申込。9月14日～18日はニーズ調査のため一般活動日として扱わない。",
+      "application_required": null,
+      "application_method": null,
       "application_url": null,
-      "application_deadline": "第6期9月19日～20日。最新の受付状況は公式ページで確認。",
+      "application_deadline": null,
       "meeting_place": "熊本市城南福祉センター 1階（南区サテライト）",
       "address": "熊本市南区城南町宮地1050番地",
-      "reception_time": "9:00～",
-      "activity_time": "9:00～16:00",
+      "reception_time": null,
+      "activity_time": null,
       "parking": "第1駐車場：城南まちづくりセンター西側砂利駐車場／第2駐車場：旧熊本市城南老人福祉センター跡地",
       "vehicle_access": null,
       "vehicle_need": "軽トラック提供可能者を歓迎",
@@ -4654,45 +4033,32 @@ globalThis.VOLUNTEER_DATA = Object.freeze({
       "toll_exemption_information": null,
       "contact": "080-1545-0531",
       "email": "volunteer@kumamoto-city-csw.or.jp",
-      "group_dispatch_assessment": "第4期は必要人数到達で受付終了。9月7日以降の団体受入条件は未公表のため要再確認。",
-      "ehime_dispatch_status": "第4期受付終了・9月7日以降要再確認",
-      "official_source_name": "熊本市社会福祉協議会",
-      "official_source_title": "第7期ボランティア募集について",
-      "official_source_url": "https://www.kumamoto-city-csw.or.jp/%E3%80%90%E7%AC%AC%EF%BC%97%E6%9C%9F%E3%80%80%E3%83%9C%E3%83%A9%E3%83%B3%E3%83%86%E3%82%A3%E3%82%A2%E5%8B%9F%E9%9B%86%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E3%80%91/",
-      "source_published_at": "2026-09-11",
-      "source_updated_at": "2026-09-15",
-      "checked_at": "2026-09-25T16:11:00+09:00",
+      "group_dispatch_assessment": null,
+      "ehime_dispatch_status": null,
+      "official_source_name": "熊本市",
+      "official_source_title": "災害ボランティアセンターの閉所",
+      "official_source_url": "https://www.city.kumamoto.jp/kiji00373157/index.html",
+      "source_published_at": null,
+      "source_updated_at": null,
+      "checked_at": "2026-12-04T11:38:25+09:00",
       "change_status": "第6期9月19日～20日募集へ更新",
       "remarks": "9月14日～18日はニーズ調査。一般ボランティア活動は9月19日～20日",
       "outside_kyushu_allowed": null,
       "ehime_participation_allowed": null,
       "outside_prefecture_note": null,
-      "application_form_status": "第6期9月19日～20日募集",
+      "application_form_status": null,
       "safety_note": null,
       "infrastructure_note": null,
       "priority_note": null,
-      "needs_reconfirmation": true,
+      "needs_reconfirmation": false,
       "information_confidence": "高（公式一次情報を確認）",
       "change_from_previous": "第3期締切・8月31日以降未定から、8月31日～9月2日のニーズ調査活動と第4期9月3日～6日の必要人数到達を確認。",
       "changes_from_previous": [
         "第2期8月16～23日は本部センター・南区サテライトとも必要人数到達で締切。8月24日以降は再告知予定で現況未確定。"
       ],
       "previous_known_state": "受付終了（第3期・8月26日～30日必要人数到達）・8月31日以降未定",
-      "application_urls": null,
-      "activity_windows": [
-        {
-          "start_date": "2026-09-14",
-          "end_date": "2026-09-18",
-          "status": "ニーズ調査活動",
-          "form_status": "一般活動日ではない"
-        },
-        {
-          "start_date": "2026-09-19",
-          "end_date": "2026-09-20",
-          "status": "募集中",
-          "form_status": "第6期募集"
-        }
-      ],
+      "application_urls": {},
+      "activity_windows": [],
       "sources": [
         {
           "publisher": "熊本市社会福祉協議会",
@@ -4749,72 +4115,36 @@ globalThis.VOLUNTEER_DATA = Object.freeze({
           "facts_used": "9月14～18日ニーズ調査、第6期9月19～20日募集"
         }
       ],
-      "district_capacities": null,
+      "district_capacities": [],
       "official_information_conflict": null,
       "portal_coverage_checked_at": null,
-      "recheck_status": "2026年9月25日再確認済み",
+      "recheck_status": "一次情報確認",
       "recheck_note": "2026年9月15日、公式一次情報をゼロベース再確認。予定期間経過だけで現況を推定しない。",
       "eligibility_currently_applicable": false,
       "researched": true,
-      "activity_dates_confirmed": true,
-      "calendar_overrides": {
-        "2026-09-14": {
-          "key": "unknown",
-          "label": "ニーズ調査活動・一般募集なし",
-          "countable": false
-        },
-        "2026-09-15": {
-          "key": "unknown",
-          "label": "ニーズ調査活動・一般募集なし",
-          "countable": false
-        },
-        "2026-09-16": {
-          "key": "unknown",
-          "label": "ニーズ調査活動・一般募集なし",
-          "countable": false
-        },
-        "2026-09-17": {
-          "key": "unknown",
-          "label": "ニーズ調査活動・一般募集なし",
-          "countable": false
-        },
-        "2026-09-18": {
-          "key": "unknown",
-          "label": "ニーズ調査活動・一般募集なし",
-          "countable": false
-        },
-        "2026-09-19": {
-          "key": "recruiting",
-          "label": "第6期募集中",
-          "countable": true
-        },
-        "2026-09-20": {
-          "key": "recruiting",
-          "label": "第6期募集中",
-          "countable": true
-        }
-      }
+      "activity_dates_confirmed": false,
+      "calendar_overrides": {}
     },
     {
       "municipality": "宇土市",
       "district": "市内全域",
-      "center_status": "開設・活動中",
-      "recruitment_status": "募集中（第8期・9月28日～10月4日、9月29日活動休止）",
-      "activity_start_date": "2026-09-28",
-      "activity_end_date": "2026-10-04",
-      "activity_dates_text": "第8期は9月28日～10月4日。9月29日はニーズ調整のため活動休止。9月28日・30日および10月1～4日は各10人程度。団体申込は一時休止。",
+      "center_status": "設置履歴あり・活動の現況要確認",
+      "recruitment_status": "第9期は終了・後続の募集は要確認",
+      "activity_start_date": null,
+      "activity_end_date": null,
+      "activity_dates_text": "第9期（10月14日～20日）後の募集は確認できていません。",
       "daily_capacity": null,
       "total_capacity": null,
-      "capacity_unit": "日別目安（60／20／30／40／60／休止／60人）",
-      "capacity_disclosed": null,
+      "capacity_unit": null,
+      "capacity_disclosed": false,
       "remaining_capacity": null,
-      "recruitment_area": "全国",
-      "outside_prefecture_allowed": true,
-      "individual_allowed": true,
-      "group_allowed": false,
-      "group_application_available": false,
-      "minimum_age": "高校生以上",
-      "age_conditions": "高校生以上。九州内に限定せず全国から受付。",
+      "recruitment_area": null,
+      "outside_prefecture_allowed": null,
+      "individual_allowed": null,
+      "group_allowed": null,
+      "group_application_available": null,
+      "minimum_age": null,
+      "age_conditions": null,
       "activity_types": [
         "家屋内の片付け",
         "家財の搬出",
@@ -4822,14 +4152,14 @@ globalThis.VOLUNTEER_DATA = Object.freeze({
         "瓦・がれき等の撤去"
       ],
       "activity_description": "家具類の移動・起こし、食器・衣類の整理等の屋内清掃、家周辺に落下した瓦の収集等",
-      "application_required": true,
-      "application_method": "個人は第6期公式案内から申込。団体参加申込は一時休止。",
+      "application_required": null,
+      "application_method": null,
       "application_url": null,
-      "application_deadline": "9月14日～20日（9月15日活動休止）",
+      "application_deadline": null,
       "meeting_place": "宇土市旧教育委員会",
       "address": "熊本県宇土市新小路町95",
-      "reception_time": "9:00～",
-      "activity_time": "9:30～15:30頃（16:00までに活動報告）",
+      "reception_time": null,
+      "activity_time": null,
       "parking": "センター駐車不可。鶴城中学校職員駐車場又は宇土市民会館駐車場から徒歩約3分",
       "vehicle_access": "指定駐車場から徒歩",
       "vehicle_need": "軽トラック提供可能者を歓迎。車両がなくても参加可能",
@@ -4843,20 +4173,20 @@ globalThis.VOLUNTEER_DATA = Object.freeze({
       "toll_exemption_information": null,
       "contact": "0964-23-3756／080-5067-9986",
       "email": null,
-      "group_dispatch_assessment": "全国募集で5人以上の団体照会経路あり。ただし1団体当たり人数、大型バス及び駐車条件は事前調整が必要",
-      "ehime_dispatch_status": "全国募集（個人）・団体は5人以上の個別調整",
+      "group_dispatch_assessment": null,
+      "ehime_dispatch_status": null,
       "official_source_name": "宇土市社会福祉協議会",
-      "official_source_title": "令和8年熊本地震 災害ボランティア",
+      "official_source_title": "災害ボランティア関連情報",
       "official_source_url": "https://www.utoshakyou.jp/volunteer_2026.html",
       "source_published_at": null,
-      "source_updated_at": "2026-09-24",
-      "checked_at": "2026-09-25T16:11:00+09:00",
+      "source_updated_at": null,
+      "checked_at": "2026-12-04T11:38:25+09:00",
       "change_status": "第6期9月14日～20日・全国募集へ更新",
       "remarks": "9月15日はニーズ調整で活動休止。団体申込は一時休止",
-      "outside_kyushu_allowed": true,
-      "ehime_participation_allowed": true,
+      "outside_kyushu_allowed": null,
+      "ehime_participation_allowed": null,
       "outside_prefecture_note": "九州内に限定せず全国から受付。団体派遣は別途調整が必要。",
-      "application_form_status": "個人第6期受付・団体申込一時休止",
+      "application_form_status": null,
       "safety_note": null,
       "infrastructure_note": null,
       "priority_note": null,
@@ -4867,18 +4197,8 @@ globalThis.VOLUNTEER_DATA = Object.freeze({
         "第1期8月3日～11日・20人程度／日・九州各県から、第2期8月13日～19日・50人程度／日・全国へ変更"
       ],
       "previous_known_state": "募集中（第2期・8月13日～19日）",
-      "application_urls": {
-        "individual": "https://forms.gle/FCwVAHmc4htUM5Au8",
-        "group": "https://www.utoshakyou.jp/volunteer_2026.html"
-      },
-      "activity_windows": [
-        {
-          "start_date": "2026-09-14",
-          "end_date": "2026-09-20",
-          "status": "個人募集中",
-          "form_status": "9月15日は活動休止・団体申込一時休止"
-        }
-      ],
+      "application_urls": {},
+      "activity_windows": [],
       "sources": [
         {
           "publisher": "宇土市社会福祉協議会",
@@ -4909,78 +4229,36 @@ globalThis.VOLUNTEER_DATA = Object.freeze({
           "facts_used": "9月14～20日、9月15日休止、全国募集、高校生以上、日別受入目安"
         }
       ],
-      "district_capacities": null,
+      "district_capacities": [],
       "official_information_conflict": null,
       "portal_coverage_checked_at": null,
-      "recheck_status": "2026年9月25日再確認済み",
+      "recheck_status": "一次情報確認",
       "recheck_note": "2026年9月15日、公式一次情報をゼロベース再確認。予定期間経過だけで現況を推定しない。",
-      "eligibility_currently_applicable": true,
+      "eligibility_currently_applicable": false,
       "researched": true,
-      "activity_dates_confirmed": true,
-      "calendar_overrides": {
-        "2026-09-14": {
-          "key": "recruiting",
-          "label": "第6期募集中・40人目安",
-          "capacity": "40人目安／日",
-          "countable": true
-        },
-        "2026-09-15": {
-          "key": "paused",
-          "label": "ニーズ調整のため活動休止",
-          "countable": false
-        },
-        "2026-09-16": {
-          "key": "recruiting",
-          "label": "第6期募集中・15人目安",
-          "capacity": "15人目安／日",
-          "countable": true
-        },
-        "2026-09-17": {
-          "key": "recruiting",
-          "label": "第6期募集中・25人目安",
-          "capacity": "25人目安／日",
-          "countable": true
-        },
-        "2026-09-18": {
-          "key": "recruiting",
-          "label": "第6期募集中・30人目安",
-          "capacity": "30人目安／日",
-          "countable": true
-        },
-        "2026-09-19": {
-          "key": "recruiting",
-          "label": "第6期募集中・15人目安",
-          "capacity": "15人目安／日",
-          "countable": true
-        },
-        "2026-09-20": {
-          "key": "recruiting",
-          "label": "第6期募集中・15人目安",
-          "capacity": "15人目安／日",
-          "countable": true
-        }
-      }
+      "activity_dates_confirmed": false,
+      "calendar_overrides": {}
     },
     {
       "municipality": "宇城市",
       "district": "避難所等",
-      "center_status": "開設・活動中",
-      "recruitment_status": "募集中（日別事前申込。9月25日以降の申込フォームを確認）",
-      "activity_start_date": "2026-09-25",
+      "center_status": "一時休止",
+      "recruitment_status": "一時休止",
+      "activity_start_date": null,
       "activity_end_date": null,
-      "activity_dates_text": "9月25日以降の日別事前申込を公式ページで確認。9月26・27日は悪天候により早期終了の可能性あり。",
+      "activity_dates_text": "11月25日で活動を一時休止。12月以降の活動は調整中。",
       "daily_capacity": null,
       "total_capacity": null,
       "capacity_unit": null,
-      "capacity_disclosed": null,
+      "capacity_disclosed": false,
       "remaining_capacity": null,
       "recruitment_area": null,
       "outside_prefecture_allowed": null,
-      "individual_allowed": true,
+      "individual_allowed": null,
       "group_allowed": null,
       "group_application_available": null,
-      "minimum_age": "中学生以上",
-      "age_conditions": "中学生は保護者同伴、高校生は保護者の参加同意書が必要",
+      "minimum_age": null,
+      "age_conditions": null,
       "activity_types": [
         "避難所支援",
         "物資の仕分け・運搬",
@@ -4988,14 +4266,14 @@ globalThis.VOLUNTEER_DATA = Object.freeze({
         "災害ごみの分別・運搬"
       ],
       "activity_description": "避難所支援・物資の受入れ及び搬送を先行募集。家屋（母屋）の片づけは8月5日受付開始、8月6日から本格活動。主な活動は住居内の片付けと住居・敷地内のがれき撤去",
-      "application_required": true,
-      "application_method": "個人の日別公式事前申込フォーム。8月25日は活動なし。団体申込は一時休止。",
+      "application_required": null,
+      "application_method": null,
       "application_url": null,
-      "application_deadline": "日別フォームの受付状況による",
+      "application_deadline": null,
       "meeting_place": "熊本県博物館ネットワークセンター",
       "address": "熊本県宇城市松橋町豊福1695",
-      "reception_time": "9:00～10:00及び12:30～13:00",
-      "activity_time": "1日活動。詳細は当日の指示による",
+      "reception_time": null,
+      "activity_time": null,
       "parking": null,
       "vehicle_access": null,
       "vehicle_need": "軽トラック持参者に当日使用の協力を依頼",
@@ -5009,20 +4287,20 @@ globalThis.VOLUNTEER_DATA = Object.freeze({
       "toll_exemption_information": "高速道路料金無料制度あり。事前手続が必要。活動後にセンター本部で確認印対応",
       "contact": "080-5063-9672／080-5063-9989",
       "email": null,
-      "group_dispatch_assessment": "日別の個人申込を確認。団体名欄だけでは団体一括受入れを確認できず、県外団体、人数及び大型バスは要照会",
-      "ehime_dispatch_status": "個人募集・団体申込一時休止",
+      "group_dispatch_assessment": null,
+      "ehime_dispatch_status": null,
       "official_source_name": "宇城市社会福祉協議会",
-      "official_source_title": "災害ボランティアセンター活動日程",
-      "official_source_url": "https://www.shakyou-uki.jp/oshirase/12239-2/",
-      "source_published_at": "2026-08-23",
-      "source_updated_at": "2026-09-24",
-      "checked_at": "2026-09-25T16:11:00+09:00",
+      "official_source_title": "災害ボランティアセンター一時休止のお知らせ",
+      "official_source_url": "https://www.shakyou-uki.jp/oshirase/12239-2-2-2-2-2-2/",
+      "source_published_at": null,
+      "source_updated_at": "2026-11-26",
+      "checked_at": "2026-12-04T11:38:25+09:00",
       "change_status": "日別公表日程終了後の現況を要確認へ更新",
       "remarks": "センターの活動開始は公式確認できるが、9月15日の個別活動日程は直接確認できないため現行募集数に含めない",
       "outside_kyushu_allowed": null,
       "ehime_participation_allowed": null,
       "outside_prefecture_note": null,
-      "application_form_status": "一般事前登録フォーム掲載・日別日程は9月13日まで確認",
+      "application_form_status": null,
       "safety_note": null,
       "infrastructure_note": null,
       "priority_note": null,
@@ -5033,21 +4311,8 @@ globalThis.VOLUNTEER_DATA = Object.freeze({
         "限定募集から家屋片付け等の本格活動へ移行し、8月15日～23日の日別申込と軽トラック協力を追加"
       ],
       "previous_known_state": "募集中（8月17日～24日・26日～31日）",
-      "application_urls": null,
-      "activity_windows": [
-        {
-          "start_date": "2026-08-20",
-          "end_date": "2026-08-24",
-          "status": "募集中",
-          "form_status": "個人日別フォーム"
-        },
-        {
-          "start_date": "2026-08-26",
-          "end_date": "2026-08-31",
-          "status": "募集中",
-          "form_status": "個人日別フォーム"
-        }
-      ],
+      "application_urls": {},
+      "activity_windows": [],
       "sources": [
         {
           "publisher": "宇城市社会福祉協議会",
@@ -5069,61 +4334,50 @@ globalThis.VOLUNTEER_DATA = Object.freeze({
           "facts_used": "日別事前申込は9月13日まで。9月8日は活動なし。"
         }
       ],
-      "district_capacities": null,
-      "official_information_conflict": "熊本県社会福祉協議会の市町一覧（2026年8月2日）は宇城市を『準備中』と表示。一方、宇城市社会福祉協議会（2026年8月3日）は避難所・物資支援の先行募集、8月4日～8日の事前登録、8月5日以降の家屋支援を掲載。一般募集と限定募集の範囲が異なるため、日別フォームの最新受付状況を優先確認する。",
+      "district_capacities": [],
+      "official_information_conflict": null,
       "portal_coverage_checked_at": null,
-      "recheck_status": "2026年9月25日再確認済み",
+      "recheck_status": "一次情報確認",
       "recheck_note": "2026年9月15日、公式一次情報をゼロベース再確認。予定期間経過だけで現況を推定しない。",
-      "eligibility_currently_applicable": true,
+      "eligibility_currently_applicable": false,
       "researched": true,
       "activity_dates_confirmed": false,
-      "calendar_overrides": {
-        "2026-09-14": {
-          "key": "unknown",
-          "label": "日別活動日程要確認",
-          "countable": false
-        },
-        "2026-09-15": {
-          "key": "unknown",
-          "label": "日別活動日程要確認",
-          "countable": false
-        }
-      }
+      "calendar_overrides": {}
     },
     {
       "municipality": "美里町",
       "district": "町内全域",
-      "center_status": "開設・活動中",
-      "recruitment_status": "募集中（事前登録受付・公式ページで人手不足を案内）",
+      "center_status": "閉所",
+      "recruitment_status": "募集終了",
       "activity_start_date": null,
       "activity_end_date": null,
-      "activity_dates_text": "活動日はセンター調整。9月25日確認時点で公式ページが事前登録と人手不足を案内。",
+      "activity_dates_text": "災害ボランティアセンター閉所日 2026-09-18",
       "daily_capacity": null,
       "total_capacity": null,
       "capacity_unit": null,
-      "capacity_disclosed": null,
+      "capacity_disclosed": false,
       "remaining_capacity": null,
       "recruitment_area": null,
       "outside_prefecture_allowed": null,
-      "individual_allowed": true,
+      "individual_allowed": null,
       "group_allowed": null,
       "group_application_available": null,
-      "minimum_age": "中学生以上",
-      "age_conditions": "中学生は保護者同伴、高校生は保護者の参加同意書が必要",
+      "minimum_age": null,
+      "age_conditions": null,
       "activity_types": [
         "家屋内の片付け",
         "家財の搬出",
         "清掃"
       ],
       "activity_description": "家屋内外の片付け、家財等の屋外への搬出・移動。高所作業や危険な建物内の作業は対象外",
-      "application_required": true,
-      "application_method": "公式登録フォームで事前登録。活動日はセンターの調整に従う。",
+      "application_required": null,
+      "application_method": null,
       "application_url": null,
-      "application_deadline": "随時・最新案内を確認",
+      "application_deadline": null,
       "meeting_place": "美里町災害ボランティアセンター（美里町役場砥用庁舎）",
       "address": "熊本県下益城郡美里町三和420",
-      "reception_time": "9:00～",
-      "activity_time": "活動終了予定15:00（センター開設9:00～16:00）",
+      "reception_time": null,
+      "activity_time": null,
       "parking": "原則乗合せ。マイクロバス利用時は台数等を事前連絡",
       "vehicle_access": "センターから活動現場まで参加者側で移動",
       "vehicle_need": "活動現場までは各自移動し、車両提供を依頼（掲載継続）",
@@ -5137,39 +4391,32 @@ globalThis.VOLUNTEER_DATA = Object.freeze({
       "toll_exemption_information": "フォームからNEXCO西日本の災害ボランティア車両無料措置を案内",
       "contact": "0964-47-0065",
       "email": null,
-      "group_dispatch_assessment": "現行募集は休止。以前確認できた団体フォームを現在の団体受入れ又は愛媛県団体受入れとは判定しない",
-      "ehime_dispatch_status": "募集案内掲載・現行フォーム受付終了・県外団体条件要照会",
-      "official_source_name": "美里町社会福祉協議会",
-      "official_source_title": "災害ボランティアセンター",
-      "official_source_url": "https://misatoshakyo.or.jp/pages/455/",
+      "group_dispatch_assessment": null,
+      "ehime_dispatch_status": null,
+      "official_source_name": "熊本県",
+      "official_source_title": "災害ボランティアセンターの閉所",
+      "official_source_url": "https://www.pref.kumamoto.jp/soshiki/27/275523.html",
       "source_published_at": null,
       "source_updated_at": null,
-      "checked_at": "2026-09-25T16:11:00+09:00",
+      "checked_at": "2026-12-04T11:38:25+09:00",
       "change_status": "事前登録受付・人手不足の現行案内を確認",
       "remarks": "公式ページが現在人手不足と明示。活動時間9:00～16:00",
       "outside_kyushu_allowed": null,
       "ehime_participation_allowed": null,
       "outside_prefecture_note": null,
-      "application_form_status": "事前登録受付中",
+      "application_form_status": null,
       "safety_note": null,
       "infrastructure_note": null,
       "priority_note": null,
-      "needs_reconfirmation": true,
+      "needs_reconfirmation": false,
       "information_confidence": "高（公式一次情報を確認）",
       "change_from_previous": "募集休止から8月22～30日の募集へ更新。各日約40人を現行値とする。",
       "changes_from_previous": [
         "募集中（一部日定員到達）から、募集期間内の定員到達による休止へ変更。再開日は公表なし"
       ],
       "previous_known_state": "募集休止（定員到達）",
-      "application_urls": null,
-      "activity_windows": [
-        {
-          "start_date": "2026-08-22",
-          "end_date": "2026-08-30",
-          "status": "募集中",
-          "form_status": "公式受付"
-        }
-      ],
+      "application_urls": {},
+      "activity_windows": [],
       "sources": [
         {
           "publisher": "美里町社会福祉協議会",
@@ -5199,91 +4446,36 @@ globalThis.VOLUNTEER_DATA = Object.freeze({
           "facts_used": "事前登録受付、中学生以上、現在人手不足、9:00～16:00"
         }
       ],
-      "district_capacities": null,
-      "official_information_conflict": "熊本県社会福祉協議会の市町一覧（2026年8月2日）は美里町を『準備中』と表示。美里町社会福祉協議会（2026年8月3日）は8月4日～9日の一次募集と個人・団体フォームを掲載しているため、日別フォームの受付状況を優先確認する。",
+      "district_capacities": [],
+      "official_information_conflict": null,
       "portal_coverage_checked_at": null,
-      "recheck_status": "2026年9月25日再確認済み",
+      "recheck_status": "一次情報確認",
       "recheck_note": "2026年9月15日、公式一次情報をゼロベース再確認。予定期間経過だけで現況を推定しない。",
-      "eligibility_currently_applicable": true,
+      "eligibility_currently_applicable": false,
       "researched": true,
       "activity_dates_confirmed": false,
-      "calendar_overrides": {
-        "2026-08-22": {
-          "key": "unknown",
-          "label": "現行フォーム受付終了・要再確認",
-          "capacity": "約40人／日",
-          "countable": false
-        },
-        "2026-08-23": {
-          "key": "unknown",
-          "label": "現行フォーム受付終了・要再確認",
-          "capacity": "約40人／日",
-          "countable": false
-        },
-        "2026-08-24": {
-          "key": "unknown",
-          "label": "現行フォーム受付終了・要再確認",
-          "capacity": "約40人／日",
-          "countable": false
-        },
-        "2026-08-25": {
-          "key": "unknown",
-          "label": "現行フォーム受付終了・要再確認",
-          "capacity": "約40人／日",
-          "countable": false
-        },
-        "2026-08-26": {
-          "key": "unknown",
-          "label": "現行フォーム受付終了・要再確認",
-          "capacity": "約40人／日",
-          "countable": false
-        },
-        "2026-08-27": {
-          "key": "unknown",
-          "label": "現行フォーム受付終了・要再確認",
-          "capacity": "約40人／日",
-          "countable": false
-        },
-        "2026-08-28": {
-          "key": "unknown",
-          "label": "現行フォーム受付終了・要再確認",
-          "capacity": "約40人／日",
-          "countable": false
-        },
-        "2026-08-29": {
-          "key": "unknown",
-          "label": "現行フォーム受付終了・要再確認",
-          "capacity": "約40人／日",
-          "countable": false
-        },
-        "2026-08-30": {
-          "key": "unknown",
-          "label": "現行フォーム受付終了・要再確認",
-          "capacity": "約40人／日",
-          "countable": false
-        }
-      }
+      "calendar_overrides": {}
     },
     {
       "municipality": "御船町",
       "district": "町内全域",
-      "center_status": "開設・活動中",
-      "recruitment_status": "募集中（センター開設継続。最新の具体的活動日は公式案内で要確認）",
-      "activity_start_date": "2026-09-10",
+      "center_status": "閉所",
+      "recruitment_status": "募集終了",
+      "activity_start_date": null,
       "activity_end_date": null,
-      "activity_dates_text": "センター開設は公式ページで確認。具体的な新規活動日は参加前に公式案内で再確認。",
+      "activity_dates_text": "災害ボランティアセンター閉所日 2026-09-30",
       "daily_capacity": null,
       "total_capacity": null,
       "capacity_unit": null,
-      "capacity_disclosed": null,
+      "capacity_disclosed": false,
       "remaining_capacity": null,
       "recruitment_area": null,
       "outside_prefecture_allowed": null,
-      "individual_allowed": true,
-      "group_allowed": true,
-      "group_application_available": true,
-      "minimum_age": "高校生以上",
-      "age_conditions": "高校生は保護者の参加同意書が必要",
+      "individual_allowed": null,
+      "group_allowed": null,
+      "group_application_available": null,
+      "minimum_age": null,
+      "age_conditions": null,
       "activity_types": [
         "家屋内の片付け",
         "家財の搬出",
@@ -5291,14 +4483,14 @@ globalThis.VOLUNTEER_DATA = Object.freeze({
         "災害ごみの分別・運搬"
       ],
       "activity_description": "室内の片付け・清掃、家具の移動・搬出、災害ごみ仮置場への搬送等",
-      "application_required": true,
-      "application_method": "日別の事前登録。8月24日は団体のみ。参加確定はセンターからの連絡で確認する。",
+      "application_required": null,
+      "application_method": null,
       "application_url": null,
       "application_deadline": null,
       "meeting_place": "御船高校セミナーハウス",
       "address": "熊本県上益城郡御船町木倉1253",
-      "reception_time": "9:00～16:00",
-      "activity_time": "9:00～16:00（ニーズ・天候により休止の場合あり）",
+      "reception_time": null,
+      "activity_time": null,
       "parking": "ふれあい広場第2駐車場",
       "vehicle_access": "センターから活動現場まで参加者側で移動",
       "vehicle_need": "軽トラック提供可能者を募集（掲載継続）",
@@ -5312,51 +4504,32 @@ globalThis.VOLUNTEER_DATA = Object.freeze({
       "toll_exemption_information": "高速道路無料措置あり。事前手続が必要",
       "contact": "070-7628-1357",
       "email": null,
-      "group_dispatch_assessment": "公表済み期間は終了し、現行日程を確認できず。県外、団体、人数及び大型バスは要照会",
-      "ehime_dispatch_status": "8月24日団体のみ・参加可否要照会",
-      "official_source_name": "御船町社会福祉協議会",
-      "official_source_title": "急募！！御船町災害ボランティアセンターよりお知らせです（9/11以降の活動について）",
-      "official_source_url": "https://mifune-shakyo.jp/pages/51/detail=1/b_id=269/r_id=61",
-      "source_published_at": "2026-08-04",
-      "source_updated_at": "2026-09-10",
-      "checked_at": "2026-09-25T16:11:00+09:00",
+      "group_dispatch_assessment": null,
+      "ehime_dispatch_status": null,
+      "official_source_name": "熊本県",
+      "official_source_title": "災害ボランティアセンターの閉所",
+      "official_source_url": "https://www.pref.kumamoto.jp/soshiki/27/275523.html",
+      "source_published_at": null,
+      "source_updated_at": null,
+      "checked_at": "2026-12-04T11:38:25+09:00",
       "change_status": "旧日程を現況扱いせず要確認へ更新",
       "remarks": "確認できた公表日程は8月31日まで",
       "outside_kyushu_allowed": null,
       "ehime_participation_allowed": null,
       "outside_prefecture_note": null,
-      "application_form_status": "現況要確認",
+      "application_form_status": null,
       "safety_note": null,
       "infrastructure_note": null,
       "priority_note": null,
-      "needs_reconfirmation": true,
+      "needs_reconfirmation": false,
       "information_confidence": "高（公式一次情報を確認）",
       "change_from_previous": "8月24日以降の日程を更新し、団体のみの日を分離。活動なしの日も明示。",
       "changes_from_previous": [
         "8月3日～8日の募集期間が終了。8月9日以降の追加日程を確認できないため、募集中とは判定しない"
       ],
       "previous_known_state": "情報未確認（8月16日～22日・人数上限あり）",
-      "application_urls": null,
-      "activity_windows": [
-        {
-          "start_date": "2026-08-24",
-          "end_date": "2026-08-24",
-          "status": "団体受付",
-          "form_status": "団体のみ"
-        },
-        {
-          "start_date": "2026-08-25",
-          "end_date": "2026-08-25",
-          "status": "募集中",
-          "form_status": "日別受付"
-        },
-        {
-          "start_date": "2026-08-27",
-          "end_date": "2026-08-29",
-          "status": "募集中",
-          "form_status": "日別受付"
-        }
-      ],
+      "application_urls": {},
+      "activity_windows": [],
       "sources": [
         {
           "publisher": "御船町社会福祉協議会",
@@ -5385,76 +4558,35 @@ globalThis.VOLUNTEER_DATA = Object.freeze({
           "facts_used": "既知募集期間、8月9日以降の追加予定、軽トラック協力"
         }
       ],
-      "district_capacities": null,
+      "district_capacities": [],
       "official_information_conflict": null,
       "portal_coverage_checked_at": null,
-      "recheck_status": "2026年9月25日再確認済み",
+      "recheck_status": "一次情報確認",
       "recheck_note": "2026年9月15日、公式一次情報をゼロベース再確認。予定期間経過だけで現況を推定しない。",
-      "eligibility_currently_applicable": true,
+      "eligibility_currently_applicable": false,
       "researched": true,
       "activity_dates_confirmed": false,
-      "calendar_overrides": {
-        "2026-08-24": {
-          "key": "recruiting",
-          "label": "団体のみ",
-          "countable": true
-        },
-        "2026-08-25": {
-          "key": "recruiting",
-          "label": "募集中",
-          "countable": true
-        },
-        "2026-08-26": {
-          "key": "none",
-          "label": "活動なし",
-          "countable": false
-        },
-        "2026-08-27": {
-          "key": "recruiting",
-          "label": "募集中",
-          "countable": true
-        },
-        "2026-08-28": {
-          "key": "recruiting",
-          "label": "募集中",
-          "countable": true
-        },
-        "2026-08-29": {
-          "key": "recruiting",
-          "label": "募集中",
-          "countable": true
-        },
-        "2026-08-30": {
-          "key": "none",
-          "label": "活動なし",
-          "countable": false
-        },
-        "2026-08-31": {
-          "key": "none",
-          "label": "活動なし",
-          "countable": false
-        }
-      }
+      "calendar_overrides": {}
     },
     {
       "municipality": "嘉島町",
       "district": "町内全域",
-      "center_status": "閉所（8月31日）",
-      "recruitment_status": "募集終了・災害ボランティアセンター閉所（8月31日）",
+      "center_status": "閉所",
+      "recruitment_status": "募集終了",
       "activity_start_date": null,
       "activity_end_date": null,
-      "activity_dates_text": "8月24日確認時、公式サイトをTLS証明書エラーで取得できず。8月21～22日の旧募集案内を現況へ流用しない。",
+      "activity_dates_text": "災害ボランティアセンター閉所日 2026-08-31",
       "daily_capacity": null,
       "total_capacity": null,
-      "capacity_unit": "人／日",
-      "capacity_disclosed": null,
+      "capacity_unit": null,
+      "capacity_disclosed": false,
       "remaining_capacity": null,
       "recruitment_area": null,
       "outside_prefecture_allowed": null,
-      "individual_allowed": true,
+      "individual_allowed": null,
       "group_allowed": null,
       "group_application_available": null,
-      "minimum_age": "中学生以上",
+      "minimum_age": null,
       "age_conditions": null,
       "activity_types": [
         "避難所支援",
@@ -5464,13 +4596,13 @@ globalThis.VOLUNTEER_DATA = Object.freeze({
         "災害ボランティアセンター運営支援"
       ],
       "activity_description": "避難所での物資仕分け・清掃、災害ボランティアセンター運営、在宅要援護世帯等の家屋掃除・片付け支援。建物の安全確保を優先",
-      "application_required": true,
-      "application_method": "8月21日～22日の事前受付案内を確認。現行フォームは受付終了のため、人数・対象地域・団体条件・再開は公式ホームページとセンターへ要確認。",
+      "application_required": null,
+      "application_method": null,
       "application_url": null,
-      "application_deadline": "8月9日・10日分は受付終了",
+      "application_deadline": null,
       "meeting_place": "嘉島町福祉センター",
       "address": "熊本県上益城郡嘉島町上島551",
-      "reception_time": "9:00～16:00",
+      "reception_time": null,
       "activity_time": null,
       "parking": "嘉島町町民会館駐車場",
       "vehicle_access": null,
@@ -5485,39 +4617,32 @@ globalThis.VOLUNTEER_DATA = Object.freeze({
       "toll_exemption_information": null,
       "contact": "096-237-2981",
       "email": null,
-      "group_dispatch_assessment": "県内居住者の個人募集を確認。団体、県外団体、人数及び大型バス条件は未公表",
-      "ehime_dispatch_status": "現行フォーム受付終了・愛媛県参加可否要照会",
-      "official_source_name": "嘉島町",
-      "official_source_title": "令和8年熊本地震に関する情報（嘉島町災害ボランティアセンター閉所）",
-      "official_source_url": "https://www.town.kumamoto-kashima.lg.jp/q/aview/55/6035.html",
-      "source_published_at": "2026-08-05",
-      "source_updated_at": "2026-09-15",
-      "checked_at": "2026-09-25T16:11:00+09:00",
+      "group_dispatch_assessment": null,
+      "ehime_dispatch_status": null,
+      "official_source_name": "熊本県",
+      "official_source_title": "災害ボランティアセンターの閉所",
+      "official_source_url": "https://www.pref.kumamoto.jp/soshiki/27/275523.html",
+      "source_published_at": null,
+      "source_updated_at": null,
+      "checked_at": "2026-12-04T11:38:25+09:00",
       "change_status": "旧日程を現況扱いせず要確認へ更新",
       "remarks": "最新募集条件を直接確認できず",
       "outside_kyushu_allowed": null,
       "ehime_participation_allowed": null,
       "outside_prefecture_note": null,
-      "application_form_status": "現況要確認",
+      "application_form_status": null,
       "safety_note": null,
       "infrastructure_note": null,
       "priority_note": null,
-      "needs_reconfirmation": true,
+      "needs_reconfirmation": false,
       "information_confidence": "高（公式一次情報を確認）",
       "change_from_previous": "未確認から8月21～22日の事前受付へ更新。対象地域・人数・団体条件は要照会。",
       "changes_from_previous": [
         "8月8日～10日を追加後、8月9日・10日は受付終了。8月11日～16日は活動休止"
       ],
       "previous_known_state": "情報未確認（8月17日以降要確認）",
-      "application_urls": null,
-      "activity_windows": [
-        {
-          "start_date": "2026-08-21",
-          "end_date": "2026-08-22",
-          "status": "事前受付",
-          "form_status": "公式案内"
-        }
-      ],
+      "application_urls": {},
+      "activity_windows": [],
       "sources": [
         {
           "publisher": "嘉島町社会福祉協議会",
@@ -5556,73 +4681,32 @@ globalThis.VOLUNTEER_DATA = Object.freeze({
           "facts_used": "8月21～22日の事前受付案内、現行フォーム受付終了"
         }
       ],
-      "district_capacities": null,
-      "official_information_conflict": "7月31日の開設記事には『受け入れは今しばらくお待ちください』との記載が残る一方、同日付の事前受付記事と現在受付中の日別フォームがある。更新時刻が確認できる事前受付記事・フォームの現況を現在状態の根拠として採用",
+      "district_capacities": [],
+      "official_information_conflict": null,
       "portal_coverage_checked_at": null,
-      "recheck_status": "2026年9月25日再確認済み",
+      "recheck_status": "一次情報確認",
       "recheck_note": "2026年9月15日、公式一次情報をゼロベース再確認。予定期間経過だけで現況を推定しない。",
       "eligibility_currently_applicable": false,
       "researched": true,
       "activity_dates_confirmed": false,
-      "calendar_overrides": {
-        "2026-08-24": {
-          "key": "unknown",
-          "label": "公式サイト取得不能・要確認",
-          "countable": false
-        },
-        "2026-08-25": {
-          "key": "unknown",
-          "label": "公式サイト取得不能・要確認",
-          "countable": false
-        },
-        "2026-08-26": {
-          "key": "unknown",
-          "label": "公式サイト取得不能・要確認",
-          "countable": false
-        },
-        "2026-08-27": {
-          "key": "unknown",
-          "label": "公式サイト取得不能・要確認",
-          "countable": false
-        },
-        "2026-08-28": {
-          "key": "unknown",
-          "label": "公式サイト取得不能・要確認",
-          "countable": false
-        },
-        "2026-08-29": {
-          "key": "unknown",
-          "label": "公式サイト取得不能・要確認",
-          "countable": false
-        },
-        "2026-08-30": {
-          "key": "unknown",
-          "label": "公式サイト取得不能・要確認",
-          "countable": false
-        },
-        "2026-08-31": {
-          "key": "unknown",
-          "label": "公式サイト取得不能・要確認",
-          "countable": false
-        }
-      }
+      "calendar_overrides": {}
     },
     {
       "municipality": "益城町",
       "district": "町内全域",
-      "center_status": "開設・活動中",
-      "recruitment_status": "現況要確認（9月6日分は受付終了、以降の新募集を確認できず）",
+      "center_status": "閉所",
+      "recruitment_status": "募集終了",
       "activity_start_date": null,
-      "activity_end_date": "2026-09-06",
-      "activity_dates_text": "9月6日分は募集人数30人程度に達して受付終了。9月7日以降の現況を推定しない。",
-      "daily_capacity": 30,
+      "activity_end_date": null,
+      "activity_dates_text": "災害ボランティアセンター閉所日 2026-10-09",
+      "daily_capacity": null,
       "total_capacity": null,
-      "capacity_unit": "人／日",
-      "capacity_disclosed": true,
+      "capacity_unit": null,
+      "capacity_disclosed": false,
       "remaining_capacity": null,
       "recruitment_area": null,
       "outside_prefecture_allowed": null,
-      "individual_allowed": true,
+      "individual_allowed": null,
       "group_allowed": null,
       "group_application_available": null,
       "minimum_age": null,
@@ -5634,14 +4718,14 @@ globalThis.VOLUNTEER_DATA = Object.freeze({
         "災害ごみの分別・運搬"
       ],
       "activity_description": "住居内・敷地内の後片付けと掃除、使えなくなった生活用品・家具類の仮置場への運搬。",
-      "application_required": true,
-      "application_method": "第3期公式申込フォーム。各日30人で、定員到達時は受付終了。",
+      "application_required": null,
+      "application_method": null,
       "application_url": null,
-      "application_deadline": "第3期8月24日～28日・各日30人。",
+      "application_deadline": null,
       "meeting_place": "益城町保健福祉センター はぴねす",
       "address": "熊本県上益城郡益城町惣領1470",
-      "reception_time": "9:00～",
-      "activity_time": "9:30～16:00（15:30までにセンターへ戻り、16:00までに活動報告）",
+      "reception_time": null,
+      "activity_time": null,
       "parking": null,
       "vehicle_access": null,
       "vehicle_need": "軽トラック提供可能者を歓迎",
@@ -5655,39 +4739,32 @@ globalThis.VOLUNTEER_DATA = Object.freeze({
       "toll_exemption_information": null,
       "contact": "090-5290-4050",
       "email": null,
-      "group_dispatch_assessment": "個人募集を確認。県外団体、1団体当たり人数及び大型バス条件は要照会",
-      "ehime_dispatch_status": "募集中・団体受入要照会",
+      "group_dispatch_assessment": null,
+      "ehime_dispatch_status": null,
       "official_source_name": "益城町社会福祉協議会",
-      "official_source_title": "災害ボランティアセンターお知らせ",
-      "official_source_url": "https://www.mashiki-shakyo.or.jp/news/",
-      "source_published_at": "2026-08-06",
-      "source_updated_at": "2026-09-03",
-      "checked_at": "2026-09-25T16:11:00+09:00",
+      "official_source_title": "災害ボランティアセンターの閉所",
+      "official_source_url": "https://www.mashiki-shakyo.or.jp/news/2111/",
+      "source_published_at": null,
+      "source_updated_at": null,
+      "checked_at": "2026-12-04T11:38:25+09:00",
       "change_status": "9月6日受付終了・以降要確認へ更新",
       "remarks": "9月6日分は30人程度到達で受付終了。後続日程を確認できないため現行募集数に含めない",
       "outside_kyushu_allowed": null,
       "ehime_participation_allowed": null,
       "outside_prefecture_note": null,
-      "application_form_status": "9月6日受付終了・以降要確認",
+      "application_form_status": null,
       "safety_note": null,
       "infrastructure_note": null,
       "priority_note": null,
-      "needs_reconfirmation": true,
+      "needs_reconfirmation": false,
       "information_confidence": "高（公式一次情報を確認）",
       "change_from_previous": "休止後の未確認状態から、第3期8月24～28日・各日30人へ更新。",
       "changes_from_previous": [
         "第1期30人程度／日の定員到達後、8月7日～10日は追加40人を含む70人程度／日で再募集。8月11日～16日は休止"
       ],
       "previous_known_state": "情報未確認（8月17日以降の再開条件要確認）",
-      "application_urls": null,
-      "activity_windows": [
-        {
-          "start_date": "2026-08-24",
-          "end_date": "2026-08-28",
-          "status": "募集中",
-          "form_status": "第3期公式受付"
-        }
-      ],
+      "application_urls": {},
+      "activity_windows": [],
       "sources": [
         {
           "publisher": "益城町社会福祉協議会",
@@ -5726,59 +4803,28 @@ globalThis.VOLUNTEER_DATA = Object.freeze({
           "facts_used": "9月6日募集30人程度到達・受付終了"
         }
       ],
-      "district_capacities": null,
+      "district_capacities": [],
       "official_information_conflict": null,
       "portal_coverage_checked_at": null,
-      "recheck_status": "2026年9月25日再確認済み",
+      "recheck_status": "一次情報確認",
       "recheck_note": "2026年9月15日、公式一次情報をゼロベース再確認。予定期間経過だけで現況を推定しない。",
       "eligibility_currently_applicable": false,
       "researched": true,
       "activity_dates_confirmed": false,
-      "calendar_overrides": {
-        "2026-08-24": {
-          "key": "recruiting",
-          "label": "第3期募集中・30人／日",
-          "capacity": "30人／日",
-          "countable": true
-        },
-        "2026-08-25": {
-          "key": "recruiting",
-          "label": "第3期募集中・30人／日",
-          "capacity": "30人／日",
-          "countable": true
-        },
-        "2026-08-26": {
-          "key": "recruiting",
-          "label": "第3期募集中・30人／日",
-          "capacity": "30人／日",
-          "countable": true
-        },
-        "2026-08-27": {
-          "key": "recruiting",
-          "label": "第3期募集中・30人／日",
-          "capacity": "30人／日",
-          "countable": true
-        },
-        "2026-08-28": {
-          "key": "recruiting",
-          "label": "第3期募集中・30人／日",
-          "capacity": "30人／日",
-          "countable": true
-        }
-      }
+      "calendar_overrides": {}
     },
     {
       "municipality": "甲佐町",
       "district": "町内全域",
-      "center_status": "開設・募集準備中",
-      "recruitment_status": "募集終了（9月12日まで。以降の新しい募集日程を確認できず）",
+      "center_status": "閉所",
+      "recruitment_status": "募集終了",
       "activity_start_date": null,
       "activity_end_date": null,
-      "activity_dates_text": "8月29日までの公表日程は必要人数到達で受付終了。8月30日以降は決まり次第公式告知を確認する。",
+      "activity_dates_text": "災害ボランティアセンター閉所日 2026-09-30",
       "daily_capacity": null,
       "total_capacity": null,
-      "capacity_unit": "人／日",
-      "capacity_disclosed": null,
+      "capacity_unit": null,
+      "capacity_disclosed": false,
       "remaining_capacity": null,
       "recruitment_area": null,
       "outside_prefecture_allowed": null,
@@ -5786,20 +4832,20 @@ globalThis.VOLUNTEER_DATA = Object.freeze({
       "group_allowed": null,
       "group_application_available": null,
       "minimum_age": null,
-      "age_conditions": "個人申込フォームに年齢入力欄はあるが、最低年齢の公表なし。",
+      "age_conditions": null,
       "activity_types": [
         "家屋内の片付け",
         "瓦・がれき等の撤去",
         "家財の搬出"
       ],
       "activity_description": "被災者宅の片付け、割れた瓦の片付けなど。現地確認や活動調整のため待機となる場合あり。",
-      "application_required": true,
-      "application_method": "8月29日まで受付終了。8月30日以降の募集日程・申込方法は決まり次第公式告知を確認する。",
+      "application_required": null,
+      "application_method": null,
       "application_url": null,
-      "application_deadline": "8月29日まで必要人数到達で受付終了。8月30日以降は未定。",
+      "application_deadline": null,
       "meeting_place": "甲佐町老人いこいの家（甲佐町災害ボランティアセンター）",
       "address": "熊本県上益城郡甲佐町岩下24",
-      "reception_time": "申込・問合せは平日9:00～16:00。当日のボランティア受付は9:30締切。",
+      "reception_time": null,
       "activity_time": null,
       "parking": null,
       "vehicle_access": null,
@@ -5814,31 +4860,31 @@ globalThis.VOLUNTEER_DATA = Object.freeze({
       "toll_exemption_information": null,
       "contact": "096-234-1192",
       "email": null,
-      "group_dispatch_assessment": "8月29日まで必要人数到達で受付終了。愛媛県団体、人数及び大型バスは個別調整が必要",
-      "ehime_dispatch_status": "8月29日まで受付終了・以降の参加条件要照会",
-      "official_source_name": "熊本市（県内災害ボランティア募集情報）",
-      "official_source_title": "「くまもとアプリ」に熊本県内の災害ボランティア募集情報を掲載",
-      "official_source_url": "https://www.city.kumamoto.jp/kiji00372213/index.html",
+      "group_dispatch_assessment": null,
+      "ehime_dispatch_status": null,
+      "official_source_name": "甲佐町",
+      "official_source_title": "災害ボランティアセンターの閉所",
+      "official_source_url": "https://www.town.kosa.lg.jp/q/aview/51/13538.html",
       "source_published_at": null,
-      "source_updated_at": "2026-09-15",
-      "checked_at": "2026-09-25T16:11:00+09:00",
+      "source_updated_at": null,
+      "checked_at": "2026-12-04T11:38:25+09:00",
       "change_status": "旧日程を現況扱いせず要確認へ更新",
       "remarks": "8月29日までの受付終了後の新日程を確認できず",
       "outside_kyushu_allowed": null,
       "ehime_participation_allowed": null,
       "outside_prefecture_note": "現行ページで8月29日までの受付終了と以降未定を確認。県外・愛媛県の参加条件は現行条件として断定しない。",
-      "application_form_status": "現況要確認",
+      "application_form_status": null,
       "safety_note": null,
       "infrastructure_note": null,
       "priority_note": null,
-      "needs_reconfirmation": true,
+      "needs_reconfirmation": false,
       "information_confidence": "高（公式一次情報を確認）",
       "change_from_previous": "近日募集予定・詳細未確認から、8月29日まで受付終了・以降未定へ更新。",
       "changes_from_previous": [
         "8月5日～7日の20人程度／日募集から、8月12日までの募集締切へ変更。8月8日は活動中止、8月13日以降は近日募集予定"
       ],
       "previous_known_state": "受付終了・団体は要調整",
-      "application_urls": null,
+      "application_urls": {},
       "activity_windows": [],
       "sources": [
         {
@@ -5851,96 +4897,45 @@ globalThis.VOLUNTEER_DATA = Object.freeze({
           "facts_used": "8月29日まで必要人数到達で受付終了、8月30日以降は未定"
         }
       ],
-      "district_capacities": null,
+      "district_capacities": [],
       "official_information_conflict": null,
       "portal_coverage_checked_at": null,
-      "recheck_status": "2026年9月25日再確認済み",
+      "recheck_status": "一次情報確認",
       "recheck_note": "2026年9月15日、公式一次情報をゼロベース再確認。予定期間経過だけで現況を推定しない。",
       "eligibility_currently_applicable": false,
       "researched": true,
       "activity_dates_confirmed": false,
-      "calendar_overrides": {
-        "2026-08-22": {
-          "key": "full",
-          "label": "必要人数到達・受付終了",
-          "countable": false
-        },
-        "2026-08-23": {
-          "key": "full",
-          "label": "必要人数到達・受付終了",
-          "countable": false
-        },
-        "2026-08-24": {
-          "key": "full",
-          "label": "必要人数到達・受付終了",
-          "countable": false
-        },
-        "2026-08-25": {
-          "key": "full",
-          "label": "必要人数到達・受付終了",
-          "countable": false
-        },
-        "2026-08-26": {
-          "key": "full",
-          "label": "必要人数到達・受付終了",
-          "countable": false
-        },
-        "2026-08-27": {
-          "key": "full",
-          "label": "必要人数到達・受付終了",
-          "countable": false
-        },
-        "2026-08-28": {
-          "key": "full",
-          "label": "必要人数到達・受付終了",
-          "countable": false
-        },
-        "2026-08-29": {
-          "key": "full",
-          "label": "必要人数到達・受付終了",
-          "countable": false
-        },
-        "2026-08-30": {
-          "key": "unknown",
-          "label": "8月30日以降は未定",
-          "countable": false
-        },
-        "2026-08-31": {
-          "key": "unknown",
-          "label": "8月30日以降は未定",
-          "countable": false
-        }
-      }
+      "calendar_overrides": {}
     },
     {
       "municipality": "八代市",
       "district": null,
-      "center_status": "開設・活動中",
-      "recruitment_status": "募集中（個人第6弾9月14日～30日／個人第7弾10月1日～14日／団体第6弾10月15日～28日）",
-      "activity_start_date": "2026-09-14",
-      "activity_end_date": "2026-10-28",
-      "activity_dates_text": "個人第6弾は9月14日～30日、個人第7弾は10月1日～14日。5人以上の団体第6弾は10月15日～28日。",
+      "center_status": "開設",
+      "recruitment_status": "募集告知あり・空き枠は詳細要確認",
+      "activity_start_date": "2026-12-11",
+      "activity_end_date": "2026-12-12",
+      "activity_dates_text": "12月11日・12日、当日受付9:00～10:00。事前予約を要する個人参加。団体受付は11月で終了。",
       "daily_capacity": null,
       "total_capacity": null,
       "capacity_unit": null,
-      "capacity_disclosed": null,
+      "capacity_disclosed": false,
       "remaining_capacity": null,
       "recruitment_area": null,
       "outside_prefecture_allowed": null,
       "individual_allowed": true,
-      "group_allowed": true,
-      "group_application_available": true,
+      "group_allowed": false,
+      "group_application_available": false,
       "minimum_age": null,
       "age_conditions": null,
       "activity_types": [],
       "activity_description": null,
       "application_required": true,
-      "application_method": "個人・団体それぞれ公式申込フォーム。団体はフォーム入力後にセンターが活動日を調整し、入力完了だけでは確定しない。",
-      "application_url": "https://9c3d4cf9.form.kintoneapp.com/public/saigaivc-yoyaku-dantai-08-yatsushiro",
-      "application_deadline": "個人9月14日～30日／団体10月1日～14日",
+      "application_method": "公式告知の事前申込フォームで確認",
+      "application_url": "https://forms.gle/kiWmbGgjQXLNzHKL7",
+      "application_deadline": null,
       "meeting_place": null,
       "address": null,
-      "reception_time": null,
+      "reception_time": "9:00～10:00",
       "activity_time": null,
       "parking": null,
       "vehicle_access": null,
@@ -5955,20 +4950,20 @@ globalThis.VOLUNTEER_DATA = Object.freeze({
       "toll_exemption_information": null,
       "contact": "0965-62-8228",
       "email": "info@yatsushiro-shakyo.jp",
-      "group_dispatch_assessment": "5人以上の団体は事前相談経路あり。ただし県外団体、愛媛県団体、受入人数及び大型バス条件は要照会",
-      "ehime_dispatch_status": "個人・5人以上団体募集・県外条件要照会",
+      "group_dispatch_assessment": null,
+      "ehime_dispatch_status": null,
       "official_source_name": "八代市社会福祉協議会",
-      "official_source_title": "令和8年熊本地震 災害ボランティア募集",
+      "official_source_title": "個人ボランティア募集 第13弾",
       "official_source_url": "https://www.yatsushiro-shakyo.jp/homepage_new/R08_saigai_vc_volunteer.html",
-      "source_published_at": "2026-08-10",
-      "source_updated_at": "2026-09-24",
-      "checked_at": "2026-09-25T16:11:00+09:00",
+      "source_published_at": null,
+      "source_updated_at": "2026-12-03",
+      "checked_at": "2026-12-04T11:38:25+09:00",
       "change_status": "個人第6弾・団体第5弾へ更新",
       "remarks": "団体は5人以上。申込フォーム入力だけでは参加確定ではない",
       "outside_kyushu_allowed": null,
       "ehime_participation_allowed": null,
       "outside_prefecture_note": null,
-      "application_form_status": "個人第6弾・団体第5弾受付",
+      "application_form_status": "申込導線確認・受付枠未確認",
       "safety_note": null,
       "infrastructure_note": null,
       "priority_note": null,
@@ -5980,23 +4975,9 @@ globalThis.VOLUNTEER_DATA = Object.freeze({
       ],
       "previous_known_state": "限定募集（団体・個別照会）",
       "application_urls": {
-        "group": "https://9c3d4cf9.form.kintoneapp.com/public/saigaivc-yoyaku-dantai-08-yatsushiro",
-        "individual": "https://www.yatsushiro-shakyo.jp/homepage_new/R08_saigai_vc_volunteer.html"
+        "individual": "https://forms.gle/kiWmbGgjQXLNzHKL7"
       },
-      "activity_windows": [
-        {
-          "start_date": "2026-09-14",
-          "end_date": "2026-09-30",
-          "status": "個人募集中",
-          "form_status": "第6弾"
-        },
-        {
-          "start_date": "2026-10-01",
-          "end_date": "2026-10-14",
-          "status": "団体募集中",
-          "form_status": "第5弾・5人以上"
-        }
-      ],
+      "activity_windows": [],
       "sources": [
         {
           "publisher": "八代市社会福祉協議会",
@@ -6018,184 +4999,28 @@ globalThis.VOLUNTEER_DATA = Object.freeze({
           "facts_used": "個人第6弾9月14～30日、団体第5弾10月1～14日"
         }
       ],
-      "district_capacities": null,
+      "district_capacities": [],
       "official_information_conflict": null,
       "portal_coverage_checked_at": null,
-      "recheck_status": "2026年9月25日再確認済み",
+      "recheck_status": "一次情報確認",
       "recheck_note": "2026年9月15日、公式一次情報をゼロベース再確認。予定期間経過だけで現況を推定しない。",
-      "eligibility_currently_applicable": true,
+      "eligibility_currently_applicable": false,
       "researched": true,
       "activity_dates_confirmed": true,
-      "calendar_overrides": {
-        "2026-09-14": {
-          "key": "recruiting",
-          "label": "個人第6弾募集中",
-          "countable": true
-        },
-        "2026-09-15": {
-          "key": "recruiting",
-          "label": "個人第6弾募集中",
-          "countable": true
-        },
-        "2026-09-16": {
-          "key": "recruiting",
-          "label": "個人第6弾募集中",
-          "countable": true
-        },
-        "2026-09-17": {
-          "key": "recruiting",
-          "label": "個人第6弾募集中",
-          "countable": true
-        },
-        "2026-09-18": {
-          "key": "recruiting",
-          "label": "個人第6弾募集中",
-          "countable": true
-        },
-        "2026-09-19": {
-          "key": "recruiting",
-          "label": "個人第6弾募集中",
-          "countable": true
-        },
-        "2026-09-20": {
-          "key": "recruiting",
-          "label": "個人第6弾募集中",
-          "countable": true
-        },
-        "2026-09-21": {
-          "key": "recruiting",
-          "label": "個人第6弾募集中",
-          "countable": true
-        },
-        "2026-09-22": {
-          "key": "recruiting",
-          "label": "個人第6弾募集中",
-          "countable": true
-        },
-        "2026-09-23": {
-          "key": "recruiting",
-          "label": "個人第6弾募集中",
-          "countable": true
-        },
-        "2026-09-24": {
-          "key": "recruiting",
-          "label": "個人第6弾募集中",
-          "countable": true
-        },
-        "2026-09-25": {
-          "key": "recruiting",
-          "label": "個人第6弾募集中",
-          "countable": true
-        },
-        "2026-09-26": {
-          "key": "recruiting",
-          "label": "個人第6弾募集中",
-          "countable": true
-        },
-        "2026-09-27": {
-          "key": "recruiting",
-          "label": "個人第6弾募集中",
-          "countable": true
-        },
-        "2026-09-28": {
-          "key": "recruiting",
-          "label": "個人第6弾募集中",
-          "countable": true
-        },
-        "2026-09-29": {
-          "key": "recruiting",
-          "label": "個人第6弾募集中",
-          "countable": true
-        },
-        "2026-09-30": {
-          "key": "recruiting",
-          "label": "個人第6弾募集中",
-          "countable": true
-        },
-        "2026-10-01": {
-          "key": "recruiting",
-          "label": "団体第5弾募集中",
-          "countable": true
-        },
-        "2026-10-02": {
-          "key": "recruiting",
-          "label": "団体第5弾募集中",
-          "countable": true
-        },
-        "2026-10-03": {
-          "key": "recruiting",
-          "label": "団体第5弾募集中",
-          "countable": true
-        },
-        "2026-10-04": {
-          "key": "recruiting",
-          "label": "団体第5弾募集中",
-          "countable": true
-        },
-        "2026-10-05": {
-          "key": "recruiting",
-          "label": "団体第5弾募集中",
-          "countable": true
-        },
-        "2026-10-06": {
-          "key": "recruiting",
-          "label": "団体第5弾募集中",
-          "countable": true
-        },
-        "2026-10-07": {
-          "key": "recruiting",
-          "label": "団体第5弾募集中",
-          "countable": true
-        },
-        "2026-10-08": {
-          "key": "recruiting",
-          "label": "団体第5弾募集中",
-          "countable": true
-        },
-        "2026-10-09": {
-          "key": "recruiting",
-          "label": "団体第5弾募集中",
-          "countable": true
-        },
-        "2026-10-10": {
-          "key": "recruiting",
-          "label": "団体第5弾募集中",
-          "countable": true
-        },
-        "2026-10-11": {
-          "key": "recruiting",
-          "label": "団体第5弾募集中",
-          "countable": true
-        },
-        "2026-10-12": {
-          "key": "recruiting",
-          "label": "団体第5弾募集中",
-          "countable": true
-        },
-        "2026-10-13": {
-          "key": "recruiting",
-          "label": "団体第5弾募集中",
-          "countable": true
-        },
-        "2026-10-14": {
-          "key": "recruiting",
-          "label": "団体第5弾募集中",
-          "countable": true
-        }
-      }
+      "calendar_overrides": {}
     },
     {
       "municipality": "氷川町",
       "district": "町内全域",
-      "center_status": "開設・活動中",
-      "recruitment_status": "募集中（9月15日更新の県内公式一覧で募集継続を確認）",
-      "activity_start_date": null,
-      "activity_end_date": null,
-      "activity_dates_text": "熊本市公式の県内災害ボランティア募集情報で氷川町を募集中として掲載。活動日・定員は参加前に各センター公式情報で確認。",
+      "center_status": "開設",
+      "recruitment_status": "募集告知あり・空き枠は詳細要確認",
+      "activity_start_date": "2026-12-05",
+      "activity_end_date": "2026-12-05",
+      "activity_dates_text": "12月5日、当日受付9:00～9:30。事前登録。中学生以上で、未成年者は公式告知の同伴・同意書要件を確認。",
       "daily_capacity": null,
       "total_capacity": null,
       "capacity_unit": null,
-      "capacity_disclosed": null,
+      "capacity_disclosed": false,
       "remaining_capacity": null,
       "recruitment_area": null,
       "outside_prefecture_allowed": null,
@@ -6203,7 +5028,7 @@ globalThis.VOLUNTEER_DATA = Object.freeze({
       "group_allowed": null,
       "group_application_available": null,
       "minimum_age": "中学生以上",
-      "age_conditions": "中学生は保護者同伴。高校生以下は保護者の理解・同意が必要。高校生は同意書提出。",
+      "age_conditions": "中学生は保護者同伴。高校生以下は保護者の参加同意書を提出。",
       "activity_types": [
         "家財の搬出",
         "家屋内の片付け",
@@ -6214,12 +5039,12 @@ globalThis.VOLUNTEER_DATA = Object.freeze({
       ],
       "activity_description": "被災者向けニーズ受付例として、倒れた家具・家財の移動整理、割れたガラスや小物の片付け清掃、壊れた家具・災害ごみの搬出、敷地内の瓦・ブロック片付け等を公表。参加者の活動日程は未公表。",
       "application_required": true,
-      "application_method": "公式Googleフォームによる事前登録。中学生以上。中学生は保護者同伴、高校生は同意書が必要。",
-      "application_url": null,
-      "application_deadline": "日別の受付状況による",
+      "application_method": "公式告知の事前申込フォームで確認",
+      "application_url": "https://forms.gle/71hR3Nca1VreAwFG8",
+      "application_deadline": null,
       "meeting_place": "氷川町災害ボランティアセンター（氷川町屋内ゲートボール場）",
       "address": "熊本県八代郡氷川町島地636番地1",
-      "reception_time": "9:00～10:00",
+      "reception_time": "9:00～9:30",
       "activity_time": null,
       "parking": null,
       "vehicle_access": null,
@@ -6234,20 +5059,20 @@ globalThis.VOLUNTEER_DATA = Object.freeze({
       "toll_exemption_information": null,
       "contact": "080-5799-8428 / 080-5799-8429",
       "email": null,
-      "group_dispatch_assessment": "現行記事では対象地域・全国募集・団体受入条件が未公表。1団体当たり人数及び大型バス条件を含め要照会",
-      "ehime_dispatch_status": "全国募集中・参加確定要確認",
-      "official_source_name": "熊本市（県内災害ボランティア募集情報）",
-      "official_source_title": "「くまもとアプリ」に熊本県内の災害ボランティア募集情報を掲載",
-      "official_source_url": "https://www.city.kumamoto.jp/kiji00372213/index.html",
-      "source_published_at": "2026-08-24",
-      "source_updated_at": "2026-09-15",
-      "checked_at": "2026-09-25T16:11:00+09:00",
+      "group_dispatch_assessment": null,
+      "ehime_dispatch_status": null,
+      "official_source_name": "氷川町社会福祉協議会",
+      "official_source_title": "災害ボランティア募集 12月5日",
+      "official_source_url": "https://hikawa-syakyo.jp/news/%E3%80%90%E6%B0%B7%E5%B7%9D%E7%94%BA%E7%81%BD%E5%AE%B3%EF%BD%96%EF%BD%83%E3%80%91%E7%81%BD%E5%AE%B3%E3%83%9C%E3%83%A9%E3%83%B3%E3%83%86%E3%82%A3%E3%82%A2%E5%8B%9F%E9%9B%86%E3%81%AE%E3%81%8A-15/",
+      "source_published_at": null,
+      "source_updated_at": "2026-12-01",
+      "checked_at": "2026-12-04T11:38:25+09:00",
       "change_status": "旧日程を現況扱いせず要確認へ更新",
       "remarks": "確認できた公表日程は9月3日まで",
       "outside_kyushu_allowed": null,
       "ehime_participation_allowed": null,
       "outside_prefecture_note": "現行記事では対象地域・県外参加条件の明記なし。団体受入条件は別途確認が必要。",
-      "application_form_status": "現況要確認",
+      "application_form_status": "申込導線確認・受付枠未確認",
       "safety_note": "熱中症警戒アラート発表時は活動内容の変更又は中止の場合あり",
       "infrastructure_note": null,
       "priority_note": null,
@@ -6258,15 +5083,10 @@ globalThis.VOLUNTEER_DATA = Object.freeze({
         "募集準備中から、8月8日～12日の全国募集へ変更"
       ],
       "previous_known_state": "募集中（8月14日～20日・8月17日休止）",
-      "application_urls": null,
-      "activity_windows": [
-        {
-          "start_date": "2026-08-21",
-          "end_date": "2026-08-27",
-          "status": "募集中",
-          "form_status": "8月24日休止"
-        }
-      ],
+      "application_urls": {
+        "individual": "https://forms.gle/71hR3Nca1VreAwFG8"
+      },
+      "activity_windows": [],
       "sources": [
         {
           "publisher": "氷川町社会福祉協議会",
@@ -6313,84 +5133,28 @@ globalThis.VOLUNTEER_DATA = Object.freeze({
           "facts_used": "8月8日～12日、全国募集、熱中症時の変更又は中止"
         }
       ],
-      "district_capacities": null,
+      "district_capacities": [],
       "official_information_conflict": null,
       "portal_coverage_checked_at": null,
-      "recheck_status": "2026年9月25日再確認済み",
+      "recheck_status": "一次情報確認",
       "recheck_note": "2026年9月15日、公式一次情報をゼロベース再確認。予定期間経過だけで現況を推定しない。",
-      "eligibility_currently_applicable": true,
+      "eligibility_currently_applicable": false,
       "researched": true,
-      "activity_dates_confirmed": false,
-      "calendar_overrides": {
-        "2026-08-24": {
-          "key": "none",
-          "label": "活動休止",
-          "countable": false
-        },
-        "2026-08-25": {
-          "key": "recruiting",
-          "label": "8/21～27募集期間",
-          "countable": true
-        },
-        "2026-08-26": {
-          "key": "recruiting",
-          "label": "8/21～27募集期間",
-          "countable": true
-        },
-        "2026-08-27": {
-          "key": "recruiting",
-          "label": "8/21～27募集期間",
-          "countable": true
-        },
-        "2026-08-28": {
-          "key": "recruiting",
-          "label": "8/28～9/3募集中",
-          "countable": true
-        },
-        "2026-08-29": {
-          "key": "recruiting",
-          "label": "8/28～9/3募集中",
-          "countable": true
-        },
-        "2026-08-30": {
-          "key": "recruiting",
-          "label": "8/28～9/3募集中",
-          "countable": true
-        },
-        "2026-08-31": {
-          "key": "none",
-          "label": "仮置場休業のため活動休止",
-          "countable": false
-        },
-        "2026-09-01": {
-          "key": "recruiting",
-          "label": "8/28～9/3募集中",
-          "countable": true
-        },
-        "2026-09-02": {
-          "key": "recruiting",
-          "label": "8/28～9/3募集中",
-          "countable": true
-        },
-        "2026-09-03": {
-          "key": "recruiting",
-          "label": "8/28～9/3募集中",
-          "countable": true
-        }
-      }
+      "activity_dates_confirmed": true,
+      "calendar_overrides": {}
     },
     {
       "municipality": "芦北町",
       "district": null,
-      "center_status": "閉所（8月31日）",
-      "recruitment_status": "募集終了・災害ボランティアセンター閉所（8月31日）",
+      "center_status": "閉所",
+      "recruitment_status": "募集終了",
       "activity_start_date": null,
-      "activity_end_date": "2026-08-31",
-      "activity_dates_text": "芦北町社会福祉協議会が8月31日に災害ボランティアセンター閉所を公表。",
+      "activity_end_date": null,
+      "activity_dates_text": "災害ボランティアセンター閉所日 2026-08-31",
       "daily_capacity": null,
       "total_capacity": null,
       "capacity_unit": null,
-      "capacity_disclosed": null,
+      "capacity_disclosed": false,
       "remaining_capacity": null,
       "recruitment_area": null,
       "outside_prefecture_allowed": null,
@@ -6401,13 +5165,13 @@ globalThis.VOLUNTEER_DATA = Object.freeze({
       "age_conditions": null,
       "activity_types": [],
       "activity_description": null,
-      "application_required": false,
-      "application_method": "募集終了",
+      "application_required": null,
+      "application_method": null,
       "application_url": null,
-      "application_deadline": "終了",
+      "application_deadline": null,
       "meeting_place": null,
       "address": null,
-      "reception_time": "9:00～16:00",
+      "reception_time": null,
       "activity_time": null,
       "parking": null,
       "vehicle_access": null,
@@ -6422,31 +5186,31 @@ globalThis.VOLUNTEER_DATA = Object.freeze({
       "toll_exemption_information": null,
       "contact": "080-5799-8377 / 080-5799-8379",
       "email": null,
-      "group_dispatch_assessment": "一般公開募集は終了。事前登録者への必要時個別依頼方式で、愛媛県団体・大型バス・駐車場所及び人数は要照会",
-      "ehime_dispatch_status": "事前登録者への個別依頼・参加条件要照会",
-      "official_source_name": "芦北町社会福祉協議会",
-      "official_source_title": "災害ボランティアセンター閉所",
-      "official_source_url": "https://www.ashikita-shakyo.com/news/",
-      "source_published_at": "2026-08-31",
-      "source_updated_at": "2026-08-31",
-      "checked_at": "2026-09-25T16:11:00+09:00",
+      "group_dispatch_assessment": null,
+      "ehime_dispatch_status": null,
+      "official_source_name": "熊本県",
+      "official_source_title": "災害ボランティアセンターの閉所",
+      "official_source_url": "https://www.pref.kumamoto.jp/soshiki/27/275523.html",
+      "source_published_at": null,
+      "source_updated_at": null,
+      "checked_at": "2026-12-04T11:38:25+09:00",
       "change_status": "8月31日閉所を確認",
       "remarks": "8月31日閉所",
       "outside_kyushu_allowed": null,
       "ehime_participation_allowed": null,
       "outside_prefecture_note": "公式に鹿児島県など県外居住者を明示。愛媛県を含むとは明示されていない。",
-      "application_form_status": "終了",
+      "application_form_status": null,
       "safety_note": null,
       "infrastructure_note": null,
       "priority_note": null,
-      "needs_reconfirmation": true,
+      "needs_reconfirmation": false,
       "information_confidence": "高（公式一次情報を確認）",
       "change_from_previous": "一般公開募集終了後の運営方式を確認し、事前登録者への個別依頼として表示。",
       "changes_from_previous": [
         "情報未確認から、8月7日活動開始、8月9日～14日の地域限定個人・団体募集へ変更"
       ],
       "previous_known_state": "情報未確認（8月17日以降の通常VC移行条件要確認）",
-      "application_urls": null,
+      "application_urls": {},
       "activity_windows": [],
       "sources": [
         {
@@ -6504,21 +5268,15 @@ globalThis.VOLUNTEER_DATA = Object.freeze({
           "facts_used": "8月31日の災害ボランティアセンター閉所"
         }
       ],
-      "district_capacities": null,
+      "district_capacities": [],
       "official_information_conflict": null,
       "portal_coverage_checked_at": null,
-      "recheck_status": "2026年9月25日再確認済み",
+      "recheck_status": "一次情報確認",
       "recheck_note": "2026年9月15日、公式一次情報をゼロベース再確認。予定期間経過だけで現況を推定しない。",
       "eligibility_currently_applicable": false,
       "researched": true,
       "activity_dates_confirmed": false,
-      "calendar_overrides": {
-        "2026-09-15": {
-          "key": "none",
-          "label": "災害VC閉所済み",
-          "countable": false
-        }
-      }
+      "calendar_overrides": {}
     }
   ],
   "changes": [],
@@ -6646,79 +5404,79 @@ globalThis.VOLUNTEER_DATA = Object.freeze({
     },
     {
       "municipality": "熊本市",
-      "checked_at": "2026-09-25T16:11:00+09:00",
-      "official_source_url": "https://www.kumamoto-city-csw.or.jp/%E3%80%90%E7%AC%AC%EF%BC%97%E6%9C%9F%E3%80%80%E3%83%9C%E3%83%A9%E3%83%B3%E3%83%86%E3%82%A3%E3%82%A2%E5%8B%9F%E9%9B%86%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E3%80%91/",
-      "result": "第7期（9月21日～27日）。9月25日はニーズ調査のため一般ボランティア募集なし",
-      "source": "最新ボランティア一次情報監査"
-    },
-    {
-      "municipality": "宇土市",
-      "checked_at": "2026-09-25T16:11:00+09:00",
-      "official_source_url": "https://www.utoshakyou.jp/volunteer_2026.html",
-      "result": "募集中（第8期・9月28日～10月4日、9月29日活動休止）",
-      "source": "最新ボランティア一次情報監査"
-    },
-    {
-      "municipality": "宇城市",
-      "checked_at": "2026-09-25T16:11:00+09:00",
-      "official_source_url": "https://www.shakyou-uki.jp/oshirase/12239-2/",
-      "result": "募集中（日別事前申込。9月25日以降の申込フォームを確認）",
-      "source": "最新ボランティア一次情報監査"
-    },
-    {
-      "municipality": "八代市",
-      "checked_at": "2026-09-25T16:11:00+09:00",
-      "official_source_url": "https://www.yatsushiro-shakyo.jp/homepage_new/R08_saigai_vc_volunteer.html",
-      "result": "募集中（個人第6弾9月14日～30日／個人第7弾10月1日～14日／団体第6弾10月15日～28日）",
+      "checked_at": "2026-12-04T11:38:25+09:00",
+      "official_source_url": "https://www.city.kumamoto.jp/kiji00373157/index.html",
+      "result": "募集終了",
       "source": "最新ボランティア一次情報監査"
     },
     {
       "municipality": "美里町",
-      "checked_at": "2026-09-25T16:11:00+09:00",
-      "official_source_url": "https://misatoshakyo.or.jp/pages/455/",
-      "result": "募集中（事前登録受付・公式ページで人手不足を案内）",
-      "source": "最新ボランティア一次情報監査"
-    },
-    {
-      "municipality": "益城町",
-      "checked_at": "2026-09-25T16:11:00+09:00",
-      "official_source_url": "https://www.mashiki-shakyo.or.jp/news/",
-      "result": "現況要確認（9月6日分は受付終了、以降の新募集を確認できず）",
-      "source": "最新ボランティア一次情報監査"
-    },
-    {
-      "municipality": "芦北町",
-      "checked_at": "2026-09-25T16:11:00+09:00",
-      "official_source_url": "https://www.ashikita-shakyo.com/news/",
-      "result": "募集終了・災害ボランティアセンター閉所（8月31日）",
+      "checked_at": "2026-12-04T11:38:25+09:00",
+      "official_source_url": "https://www.pref.kumamoto.jp/soshiki/27/275523.html",
+      "result": "募集終了",
       "source": "最新ボランティア一次情報監査"
     },
     {
       "municipality": "御船町",
-      "checked_at": "2026-09-25T16:11:00+09:00",
-      "official_source_url": "https://mifune-shakyo.jp/pages/51/detail=1/b_id=269/r_id=61",
-      "result": "募集中（センター開設継続。最新の具体的活動日は公式案内で要確認）",
+      "checked_at": "2026-12-04T11:38:25+09:00",
+      "official_source_url": "https://www.pref.kumamoto.jp/soshiki/27/275523.html",
+      "result": "募集終了",
       "source": "最新ボランティア一次情報監査"
     },
     {
       "municipality": "嘉島町",
-      "checked_at": "2026-09-25T16:11:00+09:00",
-      "official_source_url": "https://www.town.kumamoto-kashima.lg.jp/q/aview/55/6035.html",
-      "result": "募集終了・災害ボランティアセンター閉所（8月31日）",
+      "checked_at": "2026-12-04T11:38:25+09:00",
+      "official_source_url": "https://www.pref.kumamoto.jp/soshiki/27/275523.html",
+      "result": "募集終了",
+      "source": "最新ボランティア一次情報監査"
+    },
+    {
+      "municipality": "益城町",
+      "checked_at": "2026-12-04T11:38:25+09:00",
+      "official_source_url": "https://www.mashiki-shakyo.or.jp/news/2111/",
+      "result": "募集終了",
       "source": "最新ボランティア一次情報監査"
     },
     {
       "municipality": "甲佐町",
-      "checked_at": "2026-09-25T16:11:00+09:00",
-      "official_source_url": "https://www.city.kumamoto.jp/kiji00372213/index.html",
-      "result": "募集終了（9月12日まで。以降の新しい募集日程を確認できず）",
+      "checked_at": "2026-12-04T11:38:25+09:00",
+      "official_source_url": "https://www.town.kosa.lg.jp/q/aview/51/13538.html",
+      "result": "募集終了",
+      "source": "最新ボランティア一次情報監査"
+    },
+    {
+      "municipality": "芦北町",
+      "checked_at": "2026-12-04T11:38:25+09:00",
+      "official_source_url": "https://www.pref.kumamoto.jp/soshiki/27/275523.html",
+      "result": "募集終了",
+      "source": "最新ボランティア一次情報監査"
+    },
+    {
+      "municipality": "宇土市",
+      "checked_at": "2026-12-04T11:38:25+09:00",
+      "official_source_url": "https://www.utoshakyou.jp/volunteer_2026.html",
+      "result": "第9期は終了・後続の募集は要確認",
+      "source": "最新ボランティア一次情報監査"
+    },
+    {
+      "municipality": "宇城市",
+      "checked_at": "2026-12-04T11:38:25+09:00",
+      "official_source_url": "https://www.shakyou-uki.jp/oshirase/12239-2-2-2-2-2-2/",
+      "result": "一時休止",
+      "source": "最新ボランティア一次情報監査"
+    },
+    {
+      "municipality": "八代市",
+      "checked_at": "2026-12-04T11:38:25+09:00",
+      "official_source_url": "https://www.yatsushiro-shakyo.jp/homepage_new/R08_saigai_vc_volunteer.html",
+      "result": "募集告知あり・空き枠は詳細要確認",
       "source": "最新ボランティア一次情報監査"
     },
     {
       "municipality": "氷川町",
-      "checked_at": "2026-09-25T16:11:00+09:00",
-      "official_source_url": "https://www.city.kumamoto.jp/kiji00372213/index.html",
-      "result": "募集中（9月15日更新の県内公式一覧で募集継続を確認）",
+      "checked_at": "2026-12-04T11:38:25+09:00",
+      "official_source_url": "https://hikawa-syakyo.jp/news/%E3%80%90%E6%B0%B7%E5%B7%9D%E7%94%BA%E7%81%BD%E5%AE%B3%EF%BD%96%EF%BD%83%E3%80%91%E7%81%BD%E5%AE%B3%E3%83%9C%E3%83%A9%E3%83%B3%E3%83%86%E3%82%A3%E3%82%A2%E5%8B%9F%E9%9B%86%E3%81%AE%E3%81%8A-15/",
+      "result": "募集告知あり・空き枠は詳細要確認",
       "source": "最新ボランティア一次情報監査"
     }
   ],
@@ -7166,114 +5924,114 @@ globalThis.VOLUNTEER_DATA = Object.freeze({
   ],
   "update_history": [
     {
-      "changed_at": "2026-09-25T16:11:00+09:00",
+      "changed_at": "2026-12-04T11:38:25+09:00",
       "municipality": "氷川町",
       "before": null,
-      "after": "募集中（9月15日更新の県内公式一覧で募集継続を確認）",
+      "after": "募集告知あり・空き枠は詳細要確認",
       "change_type": "時点修正",
-      "publisher": "熊本市（県内災害ボランティア募集情報）",
-      "official_updated_at": "2026-09-15",
-      "official_url": "https://www.city.kumamoto.jp/kiji00372213/index.html"
+      "publisher": "氷川町社会福祉協議会",
+      "official_updated_at": "2026-12-01",
+      "official_url": "https://hikawa-syakyo.jp/news/%E3%80%90%E6%B0%B7%E5%B7%9D%E7%94%BA%E7%81%BD%E5%AE%B3%EF%BD%96%EF%BD%83%E3%80%91%E7%81%BD%E5%AE%B3%E3%83%9C%E3%83%A9%E3%83%B3%E3%83%86%E3%82%A3%E3%82%A2%E5%8B%9F%E9%9B%86%E3%81%AE%E3%81%8A-15/"
     },
     {
-      "changed_at": "2026-09-25T16:11:00+09:00",
-      "municipality": "甲佐町",
-      "before": null,
-      "after": "募集終了（9月12日まで。以降の新しい募集日程を確認できず）",
-      "change_type": "時点修正",
-      "publisher": "熊本市（県内災害ボランティア募集情報）",
-      "official_updated_at": "2026-09-15",
-      "official_url": "https://www.city.kumamoto.jp/kiji00372213/index.html"
-    },
-    {
-      "changed_at": "2026-09-25T16:11:00+09:00",
-      "municipality": "嘉島町",
-      "before": null,
-      "after": "募集終了・災害ボランティアセンター閉所（8月31日）",
-      "change_type": "時点修正",
-      "publisher": "嘉島町",
-      "official_updated_at": "2026-09-15",
-      "official_url": "https://www.town.kumamoto-kashima.lg.jp/q/aview/55/6035.html"
-    },
-    {
-      "changed_at": "2026-09-25T16:11:00+09:00",
-      "municipality": "御船町",
-      "before": null,
-      "after": "募集中（センター開設継続。最新の具体的活動日は公式案内で要確認）",
-      "change_type": "時点修正",
-      "publisher": "御船町社会福祉協議会",
-      "official_updated_at": "2026-09-10",
-      "official_url": "https://mifune-shakyo.jp/pages/51/detail=1/b_id=269/r_id=61"
-    },
-    {
-      "changed_at": "2026-09-25T16:11:00+09:00",
-      "municipality": "芦北町",
-      "before": null,
-      "after": "募集終了・災害ボランティアセンター閉所（8月31日）",
-      "change_type": "時点修正",
-      "publisher": "芦北町社会福祉協議会",
-      "official_updated_at": "2026-08-31",
-      "official_url": "https://www.ashikita-shakyo.com/news/"
-    },
-    {
-      "changed_at": "2026-09-25T16:11:00+09:00",
-      "municipality": "益城町",
-      "before": null,
-      "after": "現況要確認（9月6日分は受付終了、以降の新募集を確認できず）",
-      "change_type": "時点修正",
-      "publisher": "益城町社会福祉協議会",
-      "official_updated_at": "2026-09-03",
-      "official_url": "https://www.mashiki-shakyo.or.jp/news/"
-    },
-    {
-      "changed_at": "2026-09-25T16:11:00+09:00",
-      "municipality": "美里町",
-      "before": null,
-      "after": "募集中（事前登録受付・公式ページで人手不足を案内）",
-      "change_type": "時点修正",
-      "publisher": "美里町社会福祉協議会",
-      "official_updated_at": null,
-      "official_url": "https://misatoshakyo.or.jp/pages/455/"
-    },
-    {
-      "changed_at": "2026-09-25T16:11:00+09:00",
+      "changed_at": "2026-12-04T11:38:25+09:00",
       "municipality": "八代市",
       "before": null,
-      "after": "募集中（個人第6弾9月14日～30日／個人第7弾10月1日～14日／団体第6弾10月15日～28日）",
+      "after": "募集告知あり・空き枠は詳細要確認",
       "change_type": "時点修正",
       "publisher": "八代市社会福祉協議会",
-      "official_updated_at": "2026-09-24",
+      "official_updated_at": "2026-12-03",
       "official_url": "https://www.yatsushiro-shakyo.jp/homepage_new/R08_saigai_vc_volunteer.html"
     },
     {
-      "changed_at": "2026-09-25T16:11:00+09:00",
+      "changed_at": "2026-12-04T11:38:25+09:00",
       "municipality": "宇城市",
       "before": null,
-      "after": "募集中（日別事前申込。9月25日以降の申込フォームを確認）",
+      "after": "一時休止",
       "change_type": "時点修正",
       "publisher": "宇城市社会福祉協議会",
-      "official_updated_at": "2026-09-24",
-      "official_url": "https://www.shakyou-uki.jp/oshirase/12239-2/"
+      "official_updated_at": "2026-11-26",
+      "official_url": "https://www.shakyou-uki.jp/oshirase/12239-2-2-2-2-2-2/"
     },
     {
-      "changed_at": "2026-09-25T16:11:00+09:00",
+      "changed_at": "2026-12-04T11:38:25+09:00",
       "municipality": "宇土市",
       "before": null,
-      "after": "募集中（第8期・9月28日～10月4日、9月29日活動休止）",
+      "after": "第9期は終了・後続の募集は要確認",
       "change_type": "時点修正",
       "publisher": "宇土市社会福祉協議会",
-      "official_updated_at": "2026-09-24",
+      "official_updated_at": null,
       "official_url": "https://www.utoshakyou.jp/volunteer_2026.html"
     },
     {
-      "changed_at": "2026-09-25T16:11:00+09:00",
+      "changed_at": "2026-12-04T11:38:25+09:00",
+      "municipality": "芦北町",
+      "before": null,
+      "after": "募集終了",
+      "change_type": "時点修正",
+      "publisher": "熊本県",
+      "official_updated_at": null,
+      "official_url": "https://www.pref.kumamoto.jp/soshiki/27/275523.html"
+    },
+    {
+      "changed_at": "2026-12-04T11:38:25+09:00",
+      "municipality": "甲佐町",
+      "before": null,
+      "after": "募集終了",
+      "change_type": "時点修正",
+      "publisher": "甲佐町",
+      "official_updated_at": null,
+      "official_url": "https://www.town.kosa.lg.jp/q/aview/51/13538.html"
+    },
+    {
+      "changed_at": "2026-12-04T11:38:25+09:00",
+      "municipality": "益城町",
+      "before": null,
+      "after": "募集終了",
+      "change_type": "時点修正",
+      "publisher": "益城町社会福祉協議会",
+      "official_updated_at": null,
+      "official_url": "https://www.mashiki-shakyo.or.jp/news/2111/"
+    },
+    {
+      "changed_at": "2026-12-04T11:38:25+09:00",
+      "municipality": "嘉島町",
+      "before": null,
+      "after": "募集終了",
+      "change_type": "時点修正",
+      "publisher": "熊本県",
+      "official_updated_at": null,
+      "official_url": "https://www.pref.kumamoto.jp/soshiki/27/275523.html"
+    },
+    {
+      "changed_at": "2026-12-04T11:38:25+09:00",
+      "municipality": "御船町",
+      "before": null,
+      "after": "募集終了",
+      "change_type": "時点修正",
+      "publisher": "熊本県",
+      "official_updated_at": null,
+      "official_url": "https://www.pref.kumamoto.jp/soshiki/27/275523.html"
+    },
+    {
+      "changed_at": "2026-12-04T11:38:25+09:00",
+      "municipality": "美里町",
+      "before": null,
+      "after": "募集終了",
+      "change_type": "時点修正",
+      "publisher": "熊本県",
+      "official_updated_at": null,
+      "official_url": "https://www.pref.kumamoto.jp/soshiki/27/275523.html"
+    },
+    {
+      "changed_at": "2026-12-04T11:38:25+09:00",
       "municipality": "熊本市",
       "before": null,
-      "after": "第7期（9月21日～27日）。9月25日はニーズ調査のため一般ボランティア募集なし",
+      "after": "募集終了",
       "change_type": "時点修正",
-      "publisher": "熊本市社会福祉協議会",
-      "official_updated_at": "2026-09-15",
-      "official_url": "https://www.kumamoto-city-csw.or.jp/%E3%80%90%E7%AC%AC%EF%BC%97%E6%9C%9F%E3%80%80%E3%83%9C%E3%83%A9%E3%83%B3%E3%83%86%E3%82%A3%E3%82%A2%E5%8B%9F%E9%9B%86%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E3%80%91/"
+      "publisher": "熊本市",
+      "official_updated_at": null,
+      "official_url": "https://www.city.kumamoto.jp/kiji00373157/index.html"
     },
     {
       "changed_at": "2026-09-15T01:05:48+09:00",
@@ -8038,43 +6796,43 @@ globalThis.VOLUNTEER_DATA = Object.freeze({
       "used_for_this_event": true
     },
     {
-      "publisher": "熊本市社会福祉協議会",
-      "title": "第7期ボランティア募集について",
-      "url": "https://www.kumamoto-city-csw.or.jp/%E3%80%90%E7%AC%AC%EF%BC%97%E6%9C%9F%E3%80%80%E3%83%9C%E3%83%A9%E3%83%B3%E3%83%86%E3%82%A3%E3%82%A2%E5%8B%9F%E9%9B%86%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E3%80%91/",
-      "published_at": "2026-09-15",
-      "checked_at": "2026-09-25T16:11:00+09:00",
+      "publisher": "熊本市",
+      "title": "災害ボランティアセンターの閉所",
+      "url": "https://www.city.kumamoto.jp/kiji00373157/index.html",
+      "published_at": null,
+      "checked_at": "2026-12-04T11:38:25+09:00",
       "category": "municipal_current"
     },
     {
       "publisher": "益城町社会福祉協議会",
-      "title": "災害ボランティアセンターお知らせ",
-      "url": "https://www.mashiki-shakyo.or.jp/news/",
-      "published_at": "2026-09-03",
-      "checked_at": "2026-09-25T16:11:00+09:00",
+      "title": "災害ボランティアセンターの閉所",
+      "url": "https://www.mashiki-shakyo.or.jp/news/2111/",
+      "published_at": null,
+      "checked_at": "2026-12-04T11:38:25+09:00",
       "category": "municipal_current"
     },
     {
-      "publisher": "御船町社会福祉協議会",
-      "title": "急募！！御船町災害ボランティアセンターよりお知らせです（9/11以降の活動について）",
-      "url": "https://mifune-shakyo.jp/pages/51/detail=1/b_id=269/r_id=61",
-      "published_at": "2026-09-10",
-      "checked_at": "2026-09-25T16:11:00+09:00",
+      "publisher": "甲佐町",
+      "title": "災害ボランティアセンターの閉所",
+      "url": "https://www.town.kosa.lg.jp/q/aview/51/13538.html",
+      "published_at": null,
+      "checked_at": "2026-12-04T11:38:25+09:00",
       "category": "municipal_current"
     },
     {
-      "publisher": "嘉島町",
-      "title": "令和8年熊本地震に関する情報（嘉島町災害ボランティアセンター閉所）",
-      "url": "https://www.town.kumamoto-kashima.lg.jp/q/aview/55/6035.html",
-      "published_at": "2026-09-15",
-      "checked_at": "2026-09-25T16:11:00+09:00",
+      "publisher": "宇城市社会福祉協議会",
+      "title": "災害ボランティアセンター一時休止のお知らせ",
+      "url": "https://www.shakyou-uki.jp/oshirase/12239-2-2-2-2-2-2/",
+      "published_at": "2026-11-26",
+      "checked_at": "2026-12-04T11:38:25+09:00",
       "category": "municipal_current"
     },
     {
-      "publisher": "熊本市（県内災害ボランティア募集情報）",
-      "title": "「くまもとアプリ」に熊本県内の災害ボランティア募集情報を掲載",
-      "url": "https://www.city.kumamoto.jp/kiji00372213/index.html",
-      "published_at": "2026-09-15",
-      "checked_at": "2026-09-25T16:11:00+09:00",
+      "publisher": "氷川町社会福祉協議会",
+      "title": "災害ボランティア募集 12月5日",
+      "url": "https://hikawa-syakyo.jp/news/%E3%80%90%E6%B0%B7%E5%B7%9D%E7%94%BA%E7%81%BD%E5%AE%B3%EF%BD%96%EF%BD%83%E3%80%91%E7%81%BD%E5%AE%B3%E3%83%9C%E3%83%A9%E3%83%B3%E3%83%86%E3%82%A3%E3%82%A2%E5%8B%9F%E9%9B%86%E3%81%AE%E3%81%8A-15/",
+      "published_at": "2026-12-01",
+      "checked_at": "2026-12-04T11:38:25+09:00",
       "category": "municipal_current"
     }
   ]

@@ -12,15 +12,20 @@
     "current-shelters.json",
     "ehime_kumamoto_support_geocoded_shelters_20260802.html",
     "operations/audits/needs-kpi-source-recheck-20261204-1107.json",
+    "operations/audits/volunteer-source-recheck-20261204-1107.json",
     "operations/drafts/current-shelters-candidate-20261204.json",
     "operations/drafts/kumamoto-municipal-damage-report-74.json",
+    "operations/drafts/recipient-source-discovery-20261204.json",
     "operations/drafts/sender-discovery-20261204-partial.json",
     "operations/drafts/timepoint-20261204-preliminary.json",
     "operations/ledgers/refresh-20261204-1107.json",
     "public/dashboard.html",
     "scripts/sync-current-overview-summary.mjs",
     "scripts/sync-executive-summary.mjs",
-    "scripts/sync-needs-kpis.mjs"
+    "scripts/sync-needs-kpis.mjs",
+    "scripts/validate-current-state-audit.mjs",
+    "scripts/validate-volunteer-data.mjs",
+    "volunteer-data.js"
   ],
   "sources": [
     {
@@ -53,7 +58,10 @@
       "pages_deploy": "pending",
       "desktop_smoke": "pending",
       "mobile_smoke": "pending"
-    }
+    },
+    "recipient_damage_report_municipalities": 45,
+    "recipient_initial_sources_searched": 45,
+    "known_volunteer_centers_rechecked": 11
   },
   "snapshots": {
     "damage_report": 74,
@@ -69,9 +77,9 @@
     "全国47都道府県の初期個別検索を実施済み。横断資料全件精読・全支援分野・全sender裁定未完了",
     "Institution CoverageおよびSource Mention Closure全パス未完了",
     "municipal/national旧名簿の全主体・各指標再裁定未完了",
-    "ボランティア各主体の全数調査・募集フォーム容量未確認",
     "Pages deployとDesktop/Mobile smoke未実施",
-    "全体ビルドは市町村・国の監査時点が旧時点のため停止。全体 validator、Release Gate 最終合格、final-head CI 未完了。"
+    "全体ビルドは市町村・国の監査時点が旧時点のため停止。全体 validator、Release Gate 最終合格、final-head CI 未完了。",
+    "八代市・氷川町の募集告知と申込導線は確認済み。空き枠は未確認で、現行受入数へ算入していない。"
   ],
   "accepted_unresolved": []
 }

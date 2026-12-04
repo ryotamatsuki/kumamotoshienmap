@@ -31,7 +31,10 @@ assert.ok(metaMatch, 'PAGE_RECHECK_META missing');
 const meta = JSON.parse(metaMatch[1]);
 assertCurrentPageMetadataSynced(html, meta);
 assert.equal(meta.checkedAt, national.reference_at, 'PAGE_RECHECK_META.checkedAt must match page-wide national/municipal reference_at');
-assert.equal(meta.volunteerCheckedAt, national.reference_at, 'PAGE_RECHECK_META.volunteerCheckedAt mismatch');
+const volunteerAuditName = auditNames.filter((name) => /^volunteer-source-recheck-\d{8}-\d{4}\.json$/u.test(name)).sort().at(-1);
+assert.ok(volunteerAuditName, 'latest official volunteer audit missing');
+const volunteerAudit = JSON.parse(await readFile(resolve(root, 'operations', 'audits', volunteerAuditName), 'utf8'));
+assert.equal(meta.volunteerCheckedAt, volunteerAudit.checked_at, 'PAGE_RECHECK_META.volunteerCheckedAt mismatch');
 
 assert.equal(shelters.meta.current_count, shelters.shelters.length, 'current shelter count mismatch');
 assert.ok(shelters.shelters.length > 0, 'current shelters must not be empty');

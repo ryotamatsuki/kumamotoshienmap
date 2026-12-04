@@ -25,6 +25,9 @@ const ehimeAuditName = auditFiles.filter((name) => /^ehime-source-recheck-\d{8}-
 if (!needsAuditName || !ehimeAuditName) throw new Error("latest needs/ehime audit file missing");
 const needsAudit = JSON.parse(await readFile(resolve(auditDir, needsAuditName), "utf8"));
 const ehimeAudit = JSON.parse(await readFile(resolve(auditDir, ehimeAuditName), "utf8"));
+const volunteerAuditName = auditFiles.filter((name) => /^volunteer-source-recheck-\d{8}-\d{4}\.json$/u.test(name)).sort().at(-1);
+if (!volunteerAuditName) throw new Error("latest volunteer audit file missing");
+const volunteerAudit = JSON.parse(await readFile(resolve(auditDir, volunteerAuditName), "utf8"));
 const damage = needsAudit.prefectural_snapshot;
 const prefSource = needsAudit.sources.find((source) => source.source_id === damage.source_id);
 if (!damage || !prefSource) throw new Error("prefectural snapshot/source missing");
@@ -135,7 +138,7 @@ const rows = [
   },
   {
     section: "災害ボランティア", status: "再確認",
-    current: `${mdhm(pageCheckedAt)}基準で県社協・市町社協の募集状況を再確認。現在形を直接確認できたものだけ現行表示。`,
+    current: `${mdhm(volunteerAudit.checked_at)}に災害ボランティアセンターの募集・活動状況を再確認。`,
     previous: "9月7日以前の確認表示",
     difference: "未確認の予定・過去募集をCURRENTとして推定しない。",
     source: "熊本県社会福祉協議会・各市町社会福祉協議会", url: "https://www.fukushi-kumamoto.or.jp/kvc/",
@@ -187,13 +190,13 @@ html = replaceOnce(html, /<button class="overview-actor" data-overview-provider=
 
 html = replaceJsonConst(html, "PAGE_RECHECK_META", (meta) => {
   meta.checkedAt = pageCheckedAt;
-  meta.volunteerCheckedAt = pageCheckedAt;
+  meta.volunteerCheckedAt = volunteerAudit.checked_at;
   meta.rows = rows;
 });
 if (/const\s+MUNICIPAL_SUPPORT_PAGE_META\s*=\s*\{/u.test(html)) {
   html = replaceJsonConst(html, "MUNICIPAL_SUPPORT_PAGE_META", (meta) => {
     meta.checkedAt = pageCheckedAt;
-    meta.volunteerCheckedAt = pageCheckedAt;
+    meta.volunteerCheckedAt = volunteerAudit.checked_at;
     meta.rows = rows.filter((row) => row.section !== "国・関係機関");
   });
 }

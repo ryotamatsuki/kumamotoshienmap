@@ -34,7 +34,8 @@
       "url": "https://www.pref.ehime.jp/uploaded/attachment/195652.pdf",
       "index_url": "https://www.pref.ehime.jp/page/154856.html",
       "source_as_of": "2026-11-27T12:00:00+09:00",
-      "note": "全5ページ目視。次回以降毎週金曜公表。12/4版は確認できていない。"
+      "note": "公式索引を再取得し11月27日12時版が掲載上の最新であることを確認。資料の人的支援7区分を合計と照合。別掲の中長期派遣2人を合算しない。",
+      "checked_at": "2026-12-04T11:40:19+09:00"
     },
     "volunteer_index": {
       "publisher": "熊本市",
@@ -69,12 +70,19 @@
     "national": {
       "publisher": "防災庁",
       "url": "https://www.bousai.go.jp/updates/r8kumamoto_jishin/",
-      "note": "横断資料入口確認のみ、全機関監査未完了。"
+      "note": "横断資料入口確認のみ、全機関監査未完了。",
+      "latest_status_report": {
+        "url": "https://www.bousai.go.jp/updates/r8kumamoto_jishin/status/pdf/r8kumamoto_jishin_20261005.pdf",
+        "source_as_of": "2026-10-05T12:00:00+09:00",
+        "review_status": "候補・各章の主体裁定未完了"
+      }
     },
     "mlit": {
       "publisher": "国土交通省",
-      "url": "https://www.mlit.go.jp/saigai/saigai_260728.html",
-      "note": "10/5第53報掲載を確認。本文・各機関裁定未完了。"
+      "url": "https://www.mlit.go.jp/common/002025725.pdf",
+      "note": "第53報のTEC-FORCE欄で10月5日現在2人、累計6,314人日（予定含む）。12月4日の実働人数に転用しない。同報に航空局派遣終了の記載があるが、TEC-FORCE全体の終了とは区別する。",
+      "source_as_of": "2026-10-05T12:00:00+09:00",
+      "checked_at": "2026-12-04T11:40:19+09:00"
     },
     "shelter_json": {
       "url": "https://portal.bousai.pref.kumamoto.jp/data/shelter/shelter.json",
@@ -91,6 +99,27 @@
       "note": "公式JSONを直接再取得し、GitHub Actions保存済みの17行と完全一致。作業ブランチのcurrent-shelters.jsonへ反映。第74報とは別時点・別定義。",
       "independent_revalidation_at": "2026-12-04T11:30:27+09:00",
       "independent_observation_matches_candidate": true
+    },
+    "mhlw": {
+      "publisher": "厚生労働省",
+      "url": "https://www.mhlw.go.jp/content/10600000/001768957.pdf",
+      "source_as_of_date": "2026-11-13",
+      "checked_at": "2026-12-04T11:40:19+09:00",
+      "note": "雇用維持、心のケア、在宅等への訪問、医療・社会福祉施設復旧支援を確認。各職種の12月実働全国計とは別の時点・定義。"
+    },
+    "nga": {
+      "publisher": "全国知事会",
+      "url": "https://www.nga.gr.jp/committee_pt/item/chuchokihaken_1016.pdf",
+      "source_as_of_date": "2026-10-16",
+      "checked_at": "2026-12-04T11:40:19+09:00",
+      "note": "広域応援協定による第2弾は要請35人、決定19人。11月1日以降順次～3月31日の決定情報で、12月4日の実派遣人数ではない。"
+    },
+    "kyushu": {
+      "publisher": "九州・山口9県被災地支援対策本部",
+      "url": "https://kyushuchijikai.jp/kiji003105/3_105_785_up_jop2upqt.pdf",
+      "source_as_of_date": "2026-09-30",
+      "checked_at": "2026-12-04T11:40:19+09:00",
+      "note": "中長期の派遣調整結果は熊本県向け32人、県内市町村向け26人。各表の派遣可能数であり、当日の実働人数ではない。"
     }
   },
   "candidate": {
@@ -215,7 +244,11 @@
         "period": "8/1～終期未定",
         "current_headcount": null,
         "dispatch_round": 20,
-        "prepared_round": 21
+        "prepared_round": 21,
+        "prefecture_persons": 95,
+        "municipal_persons": 190,
+        "prefecture_person_days": 554,
+        "municipal_person_days": 1109
       },
       "dmat": {
         "persons": 39,
@@ -262,7 +295,7 @@
             1
           ]
         ],
-        "note": "別掲。人的支援総計に合算しない。"
+        "note": "資料上の中長期派遣2人は別掲。人的支援総計に合算しない。派遣先・派遣期間を公式資料で確認。"
       },
       "donations": {
         "amount_yen": 38763793,
@@ -372,9 +405,9 @@
     "全国47都道府県の初期個別検索を実施済み。横断資料全件精読・全支援分野・全sender裁定未完了",
     "Institution CoverageおよびSource Mention Closure全パス未完了",
     "municipal/national旧名簿の全主体・各指標再裁定未完了",
-    "ボランティア各主体の全数調査・募集フォーム容量未確認",
     "Pages deployとDesktop/Mobile smoke未実施",
-    "全体ビルドは市町村・国の監査時点が旧時点のため停止。全体 validator、Release Gate 最終合格、final-head CI 未完了。"
+    "全体ビルドは市町村・国の監査時点が旧時点のため停止。全体 validator、Release Gate 最終合格、final-head CI 未完了。",
+    "八代市・氷川町の募集告知と申込導線は確認済み。空き枠は未確認で、現行受入数へ算入していない。"
   ],
   "release_policy": "canonical audit/ledgerではない。reference_atを更新せず、mainへのmerge・公開は全Gate合格まで禁止。",
   "additional_audit_path": "operations/drafts/sender-discovery-20261204-partial.json",
@@ -393,5 +426,7 @@
     "幹部サマリーの県計・避難所",
     "PAGE_RECHECK_METAの県計・避難所",
     "source/public HTML"
-  ]
+  ],
+  "volunteer_audit": "operations/audits/volunteer-source-recheck-20261204-1107.json",
+  "recipient_initial_source_discovery": "operations/drafts/recipient-source-discovery-20261204.json"
 }
