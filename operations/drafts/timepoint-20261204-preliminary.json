@@ -78,8 +78,17 @@
     },
     "shelter_json": {
       "url": "https://portal.bousai.pref.kumamoto.jp/data/shelter/shelter.json",
-      "result": "ACCESS_FAILED",
-      "note": "今回の取得経路でアクセス不可。県報の17か所で置換・推計しない。"
+      "result": "VALIDATED_CANDIDATE",
+      "source_updated_at": "2026-12-04T08:40:40+09:00",
+      "fetched_at": "2026-12-04T11:14:52+09:00",
+      "candidate_path": "operations/drafts/current-shelters-candidate-20261204.json",
+      "workflow_run_id": 47250065268,
+      "previous_validation_run_id": 47249927648,
+      "current_count": 17,
+      "official_coordinates": 17,
+      "unresolved": 0,
+      "conflicts": 0,
+      "note": "GitHub Actionsの公開公式JSON直接取得と既存candidate validatorが成功。県報17か所と別時点・別定義のまま保持。canonical current-shelters.jsonへの採用・全派生表示同期は未実施。"
     }
   },
   "candidate": {
@@ -357,15 +366,15 @@
   },
   "blocking_unresolved": [
     "熊本県内45市町村の支援・受援状況個別監査未完了（第74報の市町別被害表確認のみ）",
-    "愛媛20市町の各公式チャネル個別探索・裁定未完了",
-    "全国47都道府県sender discovery・発見済み全sender裁定未完了",
+    "愛媛20市町の個別検索は実施済み。全支援分野・直接一次情報の精査と最終裁定は未完了",
+    "全国47都道府県sender discoveryのうち10道県の初期検索実施。残り37都府県・横断資料全件精読・全sender裁定未完了",
     "Institution CoverageおよびSource Mention Closure全パス未完了",
     "municipal/national旧名簿の全主体・各指標再裁定未完了",
-    "避難所公式JSON候補生成・座標検証未完了",
     "ボランティア各主体の全数調査・募集フォーム容量未確認",
     "Needs・Overview・幹部サマリー・Map・Timeline・PAGE_RECHECK_META等の生成同期未実施",
     "全validator、Release Gate、自壊テスト、final-head CI未実施",
     "Pages deployとDesktop/Mobile smoke未実施"
   ],
-  "release_policy": "このファイルは未完了の候補監査でありcanonical audit/ledgerではない。reference_atを更新せず、mainへのmerge・公開は全Gate合格まで禁止。"
+  "release_policy": "canonical audit/ledgerではない。reference_atを更新せず、mainへのmerge・公開は全Gate合格まで禁止。",
+  "additional_audit_path": "operations/drafts/sender-discovery-20261204-partial.json"
 }
